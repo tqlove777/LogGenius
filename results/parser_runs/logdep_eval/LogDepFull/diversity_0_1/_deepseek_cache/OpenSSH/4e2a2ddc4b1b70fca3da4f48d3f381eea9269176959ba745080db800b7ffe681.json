@@ -1,0 +1,9 @@
+{
+  "seed": "input_userauth_request: invalid user aaalpha [preauth]",
+  "variants": [
+    "input_userauth_request: invalid user betauser [preauth]",
+    "input_userauth_request: invalid user gamma_user [preauth]",
+    "input_userauth_request: invalid user user123 [preauth]",
+    "input_userauth_request: invalid user admin_test [preauth]"
+  ]
+}

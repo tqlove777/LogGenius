@@ -1,0 +1,9 @@
+{
+  "seed": "message repeated aaalpha times: [ Failed password for bbalpha from ccalpha port ddalpha]",
+  "variants": [
+    "message repeated 3 times: [ Failed password for admin from 192.168.1.100 port 22]",
+    "message repeated 7 times: [ Failed password for user1 from 10.0.0.5 port 443]",
+    "message repeated 12 times: [ Failed password for root from 172.16.0.50 port 8080]",
+    "message repeated 1 time: [ Failed password for test from 203.0.113.42 port 2222]"
+  ]
+}

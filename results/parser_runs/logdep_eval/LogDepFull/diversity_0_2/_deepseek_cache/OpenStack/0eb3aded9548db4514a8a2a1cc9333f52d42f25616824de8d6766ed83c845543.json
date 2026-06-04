@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Total memory: bbalpha MB, used: ccalpha MB",
+  "variants": [
+    "[instance: betabeta] Total memory: gammabeta MB, used: deltabeta MB",
+    "[instance: gamma001] Total memory: delta001 MB, used: epsilon001 MB",
+    "[instance: deltaX] Total memory: epsilonX MB, used: zetaX MB",
+    "[instance: omega7] Total memory: psi7 MB, used: chi7 MB"
+  ]
+}

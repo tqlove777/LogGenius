@@ -1,0 +1,2000 @@
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=7163Calories:153367Floor:240Distance:5112
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=5540Ctnaxhks:452124Ctaze:159Irlfmxet:7657
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=1742Xuzmljlk:752713Hckvx:691Uxtclxsb:6405
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=0785Lnvqayfk:070629Xaknd:410Ewmazdlp:4877
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=5830Ompfrkgu:296149Gfltl:255Wostphmf:8556
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=5606Vmessoqg:034795Ttush:217Agynrbtf:8854
+20171223-22:19:58:366|Step_LSC|30002312|Alarm uploadStaticsToDB totalSteps=6879Qkthusfq:083792Qzfhg:913Iaucyzqf:2832
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_HGNH|30002312|closeNotification...
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification() 
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification()
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification()
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification()
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification()
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification()
+20171224-0:0:0:240|Step_NotificationUtil|30002312|deleteHealthNotification()
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:15:29:635|Step_StandStepCounter|30002312|flush sensor data
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:508|Step_LSC|30002312|flush2DB result success
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:363|Step_LSC|30002312|flushTempCacheToDB by stand
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = com.huawei.health
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = cod.pgaxtb.kviqtq
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = qeh.hxxglw.ishowl
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = ffv.toypzm.ikfxgc
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = mzc.acvdnj.vvrrjd
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = qab.lkyhhw.hbddia
+20171223-22:19:58:371|HiH_HiHealthBinder|30002312|getAppContext() isAppValid health or wear, packageName = qfs.fylxzc.yhnzch
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171223-22:19:58:369|HiH_HiAppUtil|30002312|getBinderPackageName packageName = com.huawei.health
+20171224-0:0:0:229|Step_SPUtils|30002312| getDiffTotalSteps= 1513958400215##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getDiffTotalSteps= 1514044800231##0
+20171224-0:0:0:229|Step_SPUtils|30002312| getDiffTotalSteps= 1513958400215##0
+20171224-0:0:0:229|Step_SPUtils|30002312| getDiffTotalSteps= 1513958400215##0
+20171224-0:0:0:229|Step_SPUtils|30002312| getDiffTotalSteps= 1513958400215##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getDiffTotalSteps= 1514044800231##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getDiffTotalSteps= 1514044800231##0
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312|getStepCounterStatus
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171224-0:0:0:218|Step_SPUtils|30002312| getStepCounterStatus= true
+20171223-22:19:58:406|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 4,totalTime = 30
+20171223-22:19:58:453|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 20,totalTime = 34
+20171223-22:19:58:453|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 95,totalTime = 10
+20171223-22:19:58:406|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 0,totalTime = 83
+20171223-22:19:58:453|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 50,totalTime = 52
+20171223-22:19:58:406|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 8,totalTime = 49
+20171223-22:19:58:406|HiH_HiHealthDataInsertStore|30002312|bulkSaveDetailHiHealthData() size = 2,totalTime = 76
+20171224-0:0:0:228|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514018661124##0##3428
+20171224-0:0:0:233|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514044800223##3786##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514044800223##3786##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514044800223##3786##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514044800223##3786##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514044800223##3786##0
+20171224-0:0:0:233|Step_SPUtils|30002312| getTodayBasicStandardSteps= 1514044800223##3786##0
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=cau.dffxph.dsfgfn.s.p@0s8w367
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=htj.gpmtas.nedzoy.l.t@1g5o699
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=nkm.iaqpke.nwgbkt.r.q@4o8k202
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=aru.vknamr.eltiyh.v.y@7t6a496
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=tfg.zcyojp.kawtkp.i.p@6g2w271
+20171223-23:7:50:264|Step_LSC|30002312|getTodaySportData mStepsRecordManager=osb.bwtbkx.ankdvl.x.a@1k6o873
+20171223-22:15:29:635|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##6993##548365##8661##12266##27164404
+20171223-22:15:29:950|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##7007##548365##8661##12361##27173954
+20171223-22:15:30:632|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##7008##548365##8661##12456##27174269
+20171223-22:15:31:142|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##7009##548365##8661##12551##27174951
+20171223-22:15:32:145|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##7011##548365##8661##12646##27175461
+20171223-22:15:32:647|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##7012##548365##8661##12741##27176464
+20171223-22:15:33:144|Step_SPUtils|30002312| getTodayTotalDetailSteps = 1514038440000##7013##548365##8661##12836##27176966
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|ifCanSync not! no cloud version
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is true
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is mglx
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is ggfr
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is lgry
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is dqwo
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is hnnt
+20171223-22:19:58:424|HiH_|30002312|initDataPrivacy the dataPrivacy is khzr
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171223-22:19:58:424|HiH_HiSyncControl|30002312|initDataPrivacy the dataPrivacy switch is open, start push health data!
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171224-0:0:0:218|Step_StandStepDataManager|30002312|initEnviroument
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is true
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is ojtw
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is yisr
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is xywl
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is pmeb
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is jsqj
+20171223-22:19:58:428|HiH_|30002312|initUserPrivacy the userPrivacy is tkmh
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:428|HiH_HiSyncControl|30002312|initUserPrivacy the userPrivacy switch is open, start push user data!
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertCallBack() onSuccess  type = 0 data=true
+20171223-22:15:29:648|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=240
+20171224-0:0:0:235|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=0
+20171223-22:15:29:648|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=666
+20171224-0:0:0:235|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=6
+20171223-22:15:29:648|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=660
+20171223-22:15:29:648|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=944
+20171223-22:15:29:648|Step_ExtSDM|30002312|calculateAltitudeWithCache totalAltitude=411
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:25233975 end:25233979
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:87963219 end:69694629
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:96667050 end:95148156
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:99218147 end:99265990
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:61181779 end:07431441
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:53442062 end:36745302
+20171223-22:19:58:505|Step_FlushableStepDataCache|30002312|InsertEvent success begin:56121774 end:41098463
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 4,errorMessage = ERR_DATA_INSERT 
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 5,errorMessage = ERR_DATA_INSERT
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 9,errorMessage = ERR_DATA_INSERT
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 6,errorMessage = ERR_DATA_INSERT
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 5,errorMessage = ERR_DATA_INSERT
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 8,errorMessage = ERR_DATA_INSERT
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 9,errorMessage = ERR_DATA_INSERT
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  0 appID = 1
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  6 appID = 5
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  1 appID = 0
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  1 appID = 1
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  6 appID = 8
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  0 appID = 2
+20171223-22:19:58:375|HiH_HiHealthBinder|30002312|insertHiHealthData() checkAppType  6 appID = 9
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 45
+20171223-22:19:58:505|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 94
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 57
+20171223-22:19:58:505|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 63
+20171223-22:19:58:505|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 44
+20171223-22:19:58:411|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 82
+20171223-22:19:58:505|HiH_HiHealthBinder|30002312|insertHiHealthData() end totalTime = 91
+20171223-22:19:58:376|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 4,app = 1,One Data Type = 40002,packageName = com.huawei.health,writeStatType = 0
+20171223-22:19:58:419|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 20,app = 1,One Data Type = 2,packageName = com.huawei.health,writeStatType = 0
+20171223-22:19:58:376|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 1,app = 5,One Data Type = 65643,packageName = kuw.bdmywi.bqyjtq,writeStatType = 6
+20171223-22:19:58:376|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 4,app = 7,One Data Type = 91033,packageName = mug.pnjqkj.uuonwx,writeStatType = 2
+20171223-22:19:58:419|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 79,app = 8,One Data Type = 9,packageName = mzz.zfykbr.bqokzs,writeStatType = 1
+20171223-22:19:58:419|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 24,app = 7,One Data Type = 5,packageName = ldo.deoiyn.tvvqyj,writeStatType = 2
+20171223-22:19:58:376|HiH_HiHealthBinder|30002312|insertHiHealthData() size = 6,app = 2,One Data Type = 07175,packageName = pmk.njvove.cheilc,writeStatType = 4
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn true
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn osco
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn dgwq
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn anys
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn shnm
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn dthj
+20171223-22:15:35:23|Step_ScreenUtil|30002312|isScreenOn llfj
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:423|HiH_HiSyncControl|30002312|needAutoSync autoSyncSwitch is open
+20171223-22:19:58:378|HiH_DataStatManager|30002312|new date =20171223, type=40002,7163.0,old=6983.0
+20171223-22:19:58:380|HiH_DataStatManager|30002312|new date =20171223, type=40003,153367.0,old=210654.54000000004
+20171223-22:19:58:381|HiH_DataStatManager|30002312|new date =20171223, type=40005,240.0,old=330.0
+20171223-22:19:58:382|HiH_DataStatManager|30002312|new date =20171223, type=40004,5112.0,old=4985.0
+20171223-22:19:58:466|HiH_DataStatManager|30002312|new date =20171223, type=40002,6724.0,old=7163.0
+20171223-22:19:58:468|HiH_DataStatManager|30002312|new date =20171223, type=40004,4800.935999999999,old=5112.0
+20171223-22:19:58:469|HiH_DataStatManager|30002312|new date =20171223, type=40003,214445.88000000006,old=210654.54000000004
+20171224-0:0:0:237|Step_HGNH|30002312|next day:steps0mLastReport7214
+20171224-0:0:0:237|Step_HGNH|30002312|next day:zyckk9vRqqkWdngfn3749
+20171224-0:0:0:237|Step_HGNH|30002312|next day:auehm4vJfnnIhczkv7909
+20171224-0:0:0:237|Step_HGNH|30002312|next day:ponwl1hMqgbSxrqod7083
+20171224-0:0:0:237|Step_HGNH|30002312|next day:grzyk2hTfwpPnqqpo6047
+20171224-0:0:0:237|Step_HGNH|30002312|next day:glnyq2wSadbUguhdc2125
+20171224-0:0:0:237|Step_HGNH|30002312|next day:bpxcp8rHgajGnhrtw6595
+20171223-22:15:29:615|Step_LSC|30002312|onExtend:1514038530000 14 0 4
+20171223-22:15:29:737|Step_LSC|30002312|onExtend:1514038530000 0 0 4
+20171223-22:15:29:800|Step_LSC|30002312|onExtend:1514038530000 1 0 4
+20171223-22:15:30:335|Step_LSC|30002312|onExtend:1514038531000 1 0 4
+20171223-22:15:30:858|Step_LSC|30002312|onExtend:1514038531000 2 0 4
+20171223-22:15:31:862|Step_LSC|30002312|onExtend:1514038532000 1 0 4
+20171223-22:15:32:354|Step_LSC|30002312|onExtend:1514038533000 1 0 4
+20171223-22:15:29:645|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126775
+20171223-22:15:29:959|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126797
+20171223-22:15:30:639|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126818
+20171223-22:15:31:157|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126861
+20171223-22:15:32:156|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126882
+20171223-22:15:32:656|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126904
+20171223-22:15:33:148|Step_ExtSDM|30002312|calculateCaloriesWithCache totalCalories=126925
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:34:723|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_OFF
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:633|Step_StandReportReceiver|30002312|onReceive action: android.intent.action.SCREEN_ON
+20171223-22:15:29:606|Step_LSC|30002312|onStandStepChanged 3579
+20171223-22:15:29:792|Step_LSC|30002312|onStandStepChanged 3580
+20171223-22:15:30:331|Step_LSC|30002312|onStandStepChanged 3581
+20171223-22:15:30:841|Step_LSC|30002312|onStandStepChanged 3583
+20171223-22:15:31:841|Step_LSC|30002312|onStandStepChanged 3584
+20171223-22:15:32:340|Step_LSC|30002312|onStandStepChanged 3585
+20171223-22:15:32:840|Step_LSC|30002312|onStandStepChanged 3586
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:15:29:635|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171223-22:16:0:119|Step_LSC|30002312|processHandleBroadcastAction action:android.intent.action.TIME_TICK
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: true
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: esgx
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: nzyw
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: bgjx
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: thas
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: eors
+20171224-0:0:0:226|Step_StandStepCounter|30002312|registersensorsuccess: xktm
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 3786 restar 0
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 6614 restar 8
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 7953 restar 8
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 0317 restar 6
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 3860 restar 9
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 9017 restar 8
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|reload : 3591 restar 6
+20171223-22:15:29:649|Step_StandReportReceiver|30002312|REPORT : 7007 5002 150089 240
+20171223-22:15:29:962|Step_StandReportReceiver|30002312|REPORT : 7008 5003 150111 240
+20171223-22:15:30:642|Step_StandReportReceiver|30002312|REPORT : 7009 5004 150132 240
+20171223-22:15:31:160|Step_StandReportReceiver|30002312|REPORT : 7011 5005 150175 240
+20171223-22:15:32:163|Step_StandReportReceiver|30002312|REPORT : 7012 5006 150197 240
+20171223-22:15:32:659|Step_StandReportReceiver|30002312|REPORT : 7013 5007 150218 240
+20171223-22:15:33:149|Step_StandReportReceiver|30002312|REPORT : 7014 5007 150239 240
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171224-0:0:0:218|Step_StandStepCounter|30002312|reStartStepCounter
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 2,clientID=1,id=1
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 3,clientID=9,id=8
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 5,clientID=3,id=2
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 7,clientID=8,id=9
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 1,clientID=4,id=0
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 8,clientID=5,id=9
+20171223-22:19:58:377|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() deviceID = 4,clientID=0,id=7
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 20171224 oldDay is 20171223
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 09568821 oldDay is 69897132
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 14023195 oldDay is 30859926
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 05536440 oldDay is 37315724
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 62742960 oldDay is 33337078
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 11836483 oldDay is 75379726
+20171224-0:32:28:799|HiH_HiSyncControl|30002312|checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 74453569 oldDay is 21253122
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 1513958400000,type = 40003
+20171223-22:19:58:381|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 1513958400000,type = 40005
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 0288872726765,type = 83521
+20171223-22:19:58:381|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 2098924465523,type = 85115
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 5820894698241,type = 57434
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 5467176159802,type = 02055
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveHealthDetailData() saveOneDetailData fail hiHealthData = 7134340425323,type = 70378
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 1,totalTime = 48
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 1,totalTime = 26
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 0,totalTime = 09
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 4,totalTime = 41
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 9,totalTime = 84
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 4,totalTime = 81
+20171223-22:19:58:502|HiH_HiHealthDataInsertStore|30002312|saveRealTimeHealthDatasStat() size = 1,totalTime = 89
+20171223-22:19:58:378|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =40002,time = 1513958400000,statClient = 2,who is 1
+20171223-22:19:58:379|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =40003,time = 1513958400000,statClient = 2,who is 1
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =40005,time = 1513958400000,statClient = 2,who is 1
+20171223-22:19:58:381|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =40004,time = 1513958400000,statClient = 2,who is 1
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =69965,time = 9197673383295,statClient = 0,who is 3
+20171223-22:19:58:380|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =50715,time = 0310947475317,statClient = 4,who is 4
+20171223-22:19:58:381|HiH_HiHealthDataInsertStore|30002312|saveStatData() type =69145,time = 7190072299379,statClient = 1,who is 9
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:15:35:23|Step_StandReportReceiver|30002312|screen status unknown,think screen on
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171223-22:19:58:428|HiH_HiBroadcastUtil|30002312|sendSyncFailedBroadcast
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=3786 restartSteps=0
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=6704 restartSteps=0
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=9918 restartSteps=4
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=8351 restartSteps=1
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=3711 restartSteps=0
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=9897 restartSteps=2
+20171224-0:0:0:229|Step_SPUtils|30002312|setBasicStandardSteps basicStandardStep=9994 restartSteps=8
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=0
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=1
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=6
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=8
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=2
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=0
+20171224-0:0:0:232|Step_SPUtils|30002312|setDiffTotalSteps=0
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 1514044800237 false
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 7577780932093 swloa
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 0137589522601 pabrq
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 8744220090457 oikyk
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 8388941820388 hiqdg
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 6461265211509 xmuna
+20171224-0:0:0:237|Step_SPUtils|30002312|setGoalNotifiShownRecord 9876228073168 sgfja
+20171223-22:15:29:636|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7007##548365##8661##12361##27173954
+20171223-22:15:29:950|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7008##548365##8661##12456##27174269
+20171223-22:15:30:632|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7009##548365##8661##12551##27174951
+20171223-22:15:31:143|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7011##548365##8661##12646##27175461
+20171223-22:15:32:147|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7012##548365##8661##12741##27176464
+20171223-22:15:32:648|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7013##548365##8661##12836##27176966
+20171223-22:15:33:144|Step_SPUtils|30002312|setTodayTotalDetailSteps=1514038440000##7014##548365##8661##12931##27177463
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:508|Step_SPUtils|30002312|setWriteDBLastDataMinute success
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 0 deviceCode is 1
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 9 deviceCode is 2
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 2 deviceCode is 7
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 6 deviceCode is 8
+20171223-22:19:58:417|HiH_HiSyncUtil|30002312|checkFirstSyncByType no such data in db ,type is 3 deviceCode is 8
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=25233979
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=20349546
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=76211377
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=04185621
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=59481500
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=33099668
+20171223-22:19:58:505|Step_SPUtils|30002312|setWriteDBLastDataMinute=45595163
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 500 steps sync,do all sync
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 618 steps sync,do all sync
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 967 steps sync,do all sync
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 573 steps sync,do all sync
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 768 steps sync,do all sync
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 353 steps sync,do all sync
+20171223-22:19:58:417|HiH_HiSyncControl|30002312|startInsertSportSync first 105 steps sync,do all sync
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 1
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 7
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 5
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 1
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 8
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 3
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|startInsertSportSync start auto sync,app is 1
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [1]
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [5]
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [0]
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [6]
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [1]
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [4]
+20171223-22:19:58:407|HiH_ListenerManager|30002312|startListenerChange subscribeList = [9]
+20171223-22:19:58:419|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=2, syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=1, syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+20171223-22:19:58:419|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=6, syncMethod=4, syncScope=4, syncDataType=33388, syncModel=5, pushAction=6},app = 0 who = 5
+20171223-22:19:58:419|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=0, syncMethod=0, syncScope=9, syncDataType=09275, syncModel=9, pushAction=7},app = 1 who = 6
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=9, syncMethod=6, syncScope=7, syncDataType=56522, syncModel=0, pushAction=6},app = 6 who = 0
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=3, syncMethod=3, syncScope=2, syncDataType=71196, syncModel=5, pushAction=2},app = 0 who = 6
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|startSync hiSyncOption = HiSyncOption{syncAction=7, syncMethod=9, syncScope=0, syncDataType=13299, syncModel=8, pushAction=6},app = 7 who = 9
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:791|HiH_HiSyncControl|30002312|startTimer start autoSync
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 0
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 9
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 9
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 4
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 7
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 3
+20171223-22:32:28:796|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 2
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 0, statsyncTimes is 0
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 5, statsyncTimes is 2
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 9, statsyncTimes is 4
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 5, statsyncTimes is 2
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 9, statsyncTimes is 6
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 4, statsyncTimes is 2
+20171223-22:19:58:416|HiH_HiSyncControl|30002312|stepSyncOrNot appSynTimes is 0, statsyncTimes is 2
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 1514044800216
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 4322822336072
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 6774792642841
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 3411408517180
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 9160972047017
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 6088072385485
+20171224-0:0:0:216|Step_StandStepDataManager|30002312|theDayChanged 3275401804551
+20171223-22:31:59:725|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=1514039575000
+20171223-22:39:25:406|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=1514039977000
+20171223-22:53:1:320|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=1514040836000
+20171223-23:14:24:499|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=1514042082000
+20171223-23:17:41:100|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=1514042265000
+20171223-22:31:59:725|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=3636757814772
+20171223-22:31:59:725|Step_LSC|30002312|timeStamp back,extendReportTimeStamp=4951917552081
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171223-22:19:58:415|HiH_HiSyncControl|30002312|checkInsertStatus stepStatSum or calorieStatSum is enough
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite true
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite esjh
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite cuel
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite ppwf
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite lsvf
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite aahi
+20171224-0:0:0:229|Step_StandStepDataManager|30002312|tryToRecordAsBasicStepData bWrite bskz
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|tryToReloadTodayBasicSteps1514044800223|3786|0|0
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|nyqSgYnuhzjRpiotQagukHpbgx5586501467188|5614|7|2
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|yauOhJpwssiBkauuSjngfLjvwf0919186194316|9934|1|9
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|vpeUiVpmsnkQlnqxHcyflUsptn0618366444329|3370|4|5
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|vemInXrsevgLrfxlMdosdCejmv5674199109545|8285|8|9
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|dhuGeIqeuunOupynBluwlEtikq2058732723861|3928|2|7
+20171224-0:0:0:234|Step_StandStepDataManager|30002312|sarRoKgsqojRzjjaSnhqkSugfp3231697445162|1257|6|7
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=25233975,0,93,0,20002
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=25233976,0,1,0,20002
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=25233977,0,55,0,20002
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=25233978,0,5,0,20002
+20171223-22:19:58:367|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=25233979,0,46,0,20002
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=48971081,5,2,5,15624
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|upLoadOneMinuteDataToEngine time=94607708,8,30,7,16773
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=nluy
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=kznr
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=gtom
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=vmtb
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=gekf
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB failed message=ayxb
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:411|Step_LSC|30002312|uploadStaticsToDB() onResult  type = 4 obj=true
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 327
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 697
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 646
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 554
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 944
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 684
+20171223-22:19:58:366|Step_FlushableStepDataCache|30002312|writeDataToDB size 436
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171223-22:19:58:413|HiH_HiSyncControl|30002312|checkInsertStatus stepSum or calorieSum is enough
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()
+20171224-0:0:0:227|Step_DataCache|30002312|clear()

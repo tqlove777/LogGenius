@@ -1,0 +1,40 @@
+EventId,EventTemplate,Occurrences
+E1,"[instance: <*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU",64
+E2,[instance: <*>] Claim successful,64
+E3,[instance: <*>] Creating image,64
+E4,[instance: <*>] Deleting instance files <*>,64
+E5,[instance: <*>] Deletion of <*> complete,64
+E6,"[instance: <*>] disk limit not specified, defaulting to unlimited",64
+E7,[instance: <*>] During sync_power_state the instance has a pending task (<*>). Skip.,64
+E8,[instance: <*>] Instance destroyed successfully.,64
+E9,[instance: <*>] Instance spawned successfully.,64
+E10,"[instance: <*>] memory limit: <*> MB, free: <*> MB",64
+E11,[instance: <*>] Terminating instance,64
+E12,[instance: <*>] Took <*> seconds to build instance.,64
+E13,[instance: <*>] Took <*> seconds to deallocate network for instance.,64
+E14,[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.,64
+E15,[instance: <*>] Took <*> seconds to spawn the instance on the hypervisor.,64
+E16,"[instance: <*>] Total disk: <*> GB, used: <*> GB",64
+E17,"[instance: <*>] Total memory: <*> MB, used: <*> MB",64
+E18,"[instance: <*>] Total vcpu: <*> VCPU, used: <*> VCPU",64
+E19,"[instance: <*>] vcpu limit not specified, defaulting to unlimited",64
+E20,[instance: <*>] VM Paused (Lifecycle Event),64
+E21,[instance: <*>] VM Resumed (Lifecycle Event),64
+E22,[instance: <*>] VM Started (Lifecycle Event),64
+E23,[instance: <*>] VM Stopped (Lifecycle Event),64
+E24,"aaalpha ""<*> <*>"" status: <*> len: <*> time: <*>",192
+E25,Active base files: <*>,64
+E26,Auditing locally available compute resources for node <*>,64
+E27,Base or swap file too young to remove: <*>,64
+E28,Compute_service record updated for <*>,64
+E29,Creating event <*> for instance <*>,64
+E30,Final resource view: name=<*> phys_ram=<*> used_ram=<*> phys_disk=<*> used_disk=<*> total_vcpus=<*> used_vcpus=<*> pci_stats=<*>,64
+E31,image <*> at (<*>): checking,64
+E32,"image <*> at (<*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage",64
+E33,Removable base files: <*>,64
+E34,Removing base or swap file: <*>,64
+E35,Successfully synced instances from host '<*>'.,64
+E36,The instance sync for host <*> did not match. Re-created its InstanceList.,64
+E37,"Total usable vcpus: <*>, total allocated vcpus: <*>",64
+E38,Unknown base file: <*>,64
+E39,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.",64

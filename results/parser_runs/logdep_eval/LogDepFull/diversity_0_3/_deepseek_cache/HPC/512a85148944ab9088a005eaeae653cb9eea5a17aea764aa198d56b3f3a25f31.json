@@ -1,0 +1,9 @@
+{
+  "seed": "NIFF: node node-aaalpha has detected an available network connection on network bbalpha via interface alt0",
+  "variants": [
+    "NIFF: node node-betabeta has detected an available network connection on network gammagamma via interface alt1",
+    "NIFF: node node-deltadelta has detected an available network connection on network epsilonepsilon via interface alt2",
+    "NIFF: node node-zetazeta has detected an available network connection on network etatheta via interface alt3",
+    "NIFF: node node-iotaiota has detected an available network connection on network kappakappa via interface alt4"
+  ]
+}

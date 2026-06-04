@@ -1,0 +1,9 @@
+{
+  "seed": "Failed password for invalid user aaalpha from bbalpha port ccalpha ssh2",
+  "variants": [
+    "Failed password for invalid user admin from 192.168.1.100 port 22 ssh2",
+    "Failed password for invalid user guest from 10.0.0.5 port 2222 ssh2",
+    "Failed password for invalid user test from 172.16.0.1 port 443 ssh2",
+    "Failed password for invalid user root from 203.0.113.50 port 8080 ssh2"
+  ]
+}

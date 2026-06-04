@@ -1,0 +1,9 @@
+{
+  "seed": "ActivityRecord info: ActivityInfo{aaalpha bbalpha}, euid: ccalpha",
+  "variants": [
+    "ActivityRecord info: ActivityInfo{xyz123 uvwbeta}, euid: 1001",
+    "ActivityRecord info: ActivityInfo{delta99 gamma7}, euid: 2050",
+    "ActivityRecord info: ActivityInfo{node5x proc_alpha}, euid: 42",
+    "ActivityRecord info: ActivityInfo{test01 session_id}, euid: 999"
+  ]
+}

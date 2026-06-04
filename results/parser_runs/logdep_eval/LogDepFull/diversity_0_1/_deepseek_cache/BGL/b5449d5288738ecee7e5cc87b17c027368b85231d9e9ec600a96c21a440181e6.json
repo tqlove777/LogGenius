@@ -1,0 +1,9 @@
+{
+  "seed": "CE sym aaalpha, at bbalpha, mask ccalpha",
+  "variants": [
+    "CE sym aabeta, at bbbeta, mask ccbeta",
+    "CE sym aagamma, at bbdelta, mask ccepsilon",
+    "CE sym aadelta, at bbgamma, mask cczeta",
+    "CE sym aaepsilon, at bbzeta, mask cceta"
+  ]
+}

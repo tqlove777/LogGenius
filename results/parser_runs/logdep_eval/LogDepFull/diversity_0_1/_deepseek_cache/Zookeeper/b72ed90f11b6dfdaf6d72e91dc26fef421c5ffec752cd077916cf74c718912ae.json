@@ -1,0 +1,9 @@
+{
+  "seed": "Established session aaalpha with negotiated timeout bbalpha for client ccalpha:ddalpha",
+  "variants": [
+    "Established session xyz123 with negotiated timeout 300 for client 10.0.0.1:8080",
+    "Established session session_42 with negotiated timeout 600 for client 192.168.1.100:443",
+    "Established session abc_xyz with negotiated timeout 120 for client server01:9090",
+    "Established session s1_alpha with negotiated timeout 1800 for client 172.16.0.5:22"
+  ]
+}

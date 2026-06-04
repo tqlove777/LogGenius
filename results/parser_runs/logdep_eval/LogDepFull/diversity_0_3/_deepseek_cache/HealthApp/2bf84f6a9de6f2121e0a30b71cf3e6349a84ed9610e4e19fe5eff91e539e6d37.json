@@ -1,0 +1,9 @@
+{
+  "seed": "insertHiHealthData() size = aaalpha,app = bbalpha,One Data Type = ccalpha,packageName = ddalpha,writeStatType = eealpha",
+  "variants": [
+    "insertHiHealthData() size = aaabeta,app = bbbeta,One Data Type = ccbeta,packageName = ddbeta,writeStatType = eebeta",
+    "insertHiHealthData() size = aaa123,app = bbb456,One Data Type = ccc789,packageName = ddd000,writeStatType = eee111",
+    "insertHiHealthData() size = 1024,app = healthapp,One Data Type = numeric,packageName = com.example.health,writeStatType = aggregated",
+    "insertHiHealthData() size = 0,app = test,One Data Type = string,packageName = com.test.app,writeStatType = raw"
+  ]
+}

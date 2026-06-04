@@ -1,0 +1,9 @@
+{
+  "seed": "getTodayTotalDetailSteps = aaalpha##bbalpha##ccalpha##ddalpha##eealpha##ffalpha",
+  "variants": [
+    "getTodayTotalDetailSteps = aabeta##bbbeta##ccbeta##ddbeta##eebeta##ffbeta",
+    "getTodayTotalDetailSteps = aagamma##bbgamma##ccgamma##ddgamma##eegamma##ffgamma",
+    "getTodayTotalDetailSteps = aadelta##bbdelta##ccdelta##dddelta##eedelta##ffdelta",
+    "getTodayTotalDetailSteps = aaepsilon##bbepsilon##ccepsilon##ddepsilon##eeepsilon##ffepsilon"
+  ]
+}

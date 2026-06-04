@@ -1,0 +1,51 @@
+EventId,EventTemplate,Occurrences
+E1,Alarm uploadStaticsToDB totalSteps=<*>,64
+E2,"bulkSaveDetailHiHealthData() size = <*>,totalTime = <*>",64
+E3,calculateAltitudeWithCache totalAltitude=<*>,64
+E4,calculateCaloriesWithCache totalCalories=<*>,64
+E5,"checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is <*> oldDay is <*>",64
+E6,"checkFirstSyncByType no such data in db ,type is <*> deviceCode is <*>",64
+E7,"getAppContext() isAppValid health or wear, packageName = <*>",64
+E8,getDiffTotalSteps= <*>##<*>,64
+E9,getStepCounterStatus= <*>,64
+E10,getTodayBasicStandardSteps= <*>##<*>##<*>,64
+E11,getTodaySportData mStepsRecordManager=<*>,64
+E12,getTodayTotalDetailSteps = <*>,64
+E13,initDataPrivacy the dataPrivacy is <*>,64
+E14,initUserPrivacy the userPrivacy is <*>,64
+E15,InsertCallBack() onSuccess type = <*> data=<*>,64
+E16,InsertEvent success begin:<*> end:<*>,64
+E17,"insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = <*>,errorMessage = <*>",64
+E18,insertHiHealthData() checkAppType <*> appID = <*>,64
+E19,insertHiHealthData() end totalTime = <*>,64
+E20,"insertHiHealthData() size = <*>,app = <*>,One Data Type = <*>,packageName = <*>,writeStatType = <*>",64
+E21,isScreenOn <*>,64
+E22,"new date =<*>, type=<*>,<*>,old=<*>",64
+E23,next day:<*>,64
+E24,onExtend:<*> <*> <*> <*>,64
+E25,onStandStepChanged <*>,64
+E26,registersensorsuccess: <*>,64
+E27,reload : <*> restar <*>,64
+E28,REPORT : <*> <*> <*> <*>,64
+E29,"saveHealthDetailData() deviceID = <*>,clientID=<*>,id=<*>",64
+E30,"saveHealthDetailData() saveOneDetailData fail hiHealthData = <*>,type = <*>",64
+E31,"saveRealTimeHealthDatasStat() size = <*>,totalTime = <*>",64
+E32,"saveStatData() type =<*>,time =<*>,statClient =<*>,who is <*>",64
+E33,setBasicStandardSteps basicStandardStep=<*> restartSteps=<*>,64
+E34,setDiffTotalSteps=aaalpha,64
+E35,setGoalNotifiShownRecord <*> <*>,64
+E36,setTodayTotalDetailSteps=aaalpha,64
+E37,setWriteDBLastDataMinute=aaalpha,64
+E38,"startInsertSportSync first <*> steps sync,do all sync",64
+E39,"startInsertSportSync start auto sync,app is <*>",64
+E40,startListenerChange subscribeList = [<*>],64
+E41,"startSync hiSyncOption = HiSyncOption{syncAction=<*>, syncMethod=<*>, syncScope=<*>, syncDataType=<*>, syncModel=<*>, pushAction=<*>},app = <*> who = <*>",64
+E42,stepSyncOrNot appSynTimes is <*>,128
+E43,theDayChanged <*>,64
+E44,"timeStamp back,extendReportTimeStamp=<*>",64
+E45,tryToRecordAsBasicStepData bWrite <*>,64
+E46,aaalpha|bbalpha|ccalpha|ddalpha,64
+E47,upLoadOneMinuteDataToEngine time=<*>,64
+E48,uploadStaticsToDB failed message=<*>,64
+E49,uploadStaticsToDB() onResult type = <*> obj=<*>,64
+E50,writeDataToDB size <*>,64

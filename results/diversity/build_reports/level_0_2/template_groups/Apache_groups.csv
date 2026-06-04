@@ -1,0 +1,7 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+Apache,0.2,0.2,E1,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,jk2_init() Found child <*> in scoreboard slot <*>
+Apache,0.2,0.2,E2,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,workerEnv.init() ok <*>
+Apache,0.2,0.2,E3,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,mod_jk child workerEnv in error state <*>
+Apache,0.2,0.2,E4,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,[client <*>] Directory index forbidden by rule: <*>
+Apache,0.2,0.2,E5,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,jk2_init() Can't find child <*> in scoreboard
+Apache,0.2,0.2,E6,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,mod_jk child init <*> <*>

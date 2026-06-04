@@ -1,0 +1,9 @@
+{
+  "seed": "[QL] No sandbox token for request <QLThumbnailRequest vmware-usbarb-aaalpha.log>, it will probably fail",
+  "variants": [
+    "[QL] No sandbox token for request <QLThumbnailRequest vmware-usbarb-bbbravo.log>, it will probably fail",
+    "[QL] No sandbox token for request <QLThumbnailRequest citrix-dc01-cccharlie.log>, it will probably fail",
+    "[QL] No sandbox token for request <QLThumbnailRequest hyperv-node42-dddelta.log>, it will probably fail",
+    "[QL] No sandbox token for request <QLThumbnailRequest aws-ec2-prod-eee foxtrot.log>, it will probably fail"
+  ]
+}

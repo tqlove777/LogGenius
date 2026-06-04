@@ -1,0 +1,23 @@
+﻿Accepted password for <*> from <*> port <*> ssh2 64
+Connection closed by <*> preauth 64
+Did not receive identification string from <*> 64
+Disconnecting Too many authentication failures for <*> preauth 64
+error Received disconnect from <*> Auth fail preauth 64
+error Received disconnect from <*> No more user authentication methods available preauth 64
+Failed password for <*> from <*> port <*> ssh2 64
+pam unix ( sshd auth ) authentication failure logname = uid = <*> euid = <*> tty = ssh ruser = rhost = <*> 64
+pam unix ( sshd auth ) authentication failure logname = uid = <*> euid = <*> tty = ssh ruser = rhost = <*> user = <*> 64
+pam unix ( sshd session ) session closed for user <*> 64
+pam unix ( sshd session ) session opened for user <*> by ( uid = <*> ) 64
+Received disconnect from <*> Bye Bye preauth 64
+Received disconnect from <*> Closed due to user request preauth 64
+Received disconnect from <*> disconnected by user 64
+reverse mapping checking getaddrinfo for <*> failed POSSIBLE BREAK IN ATTEMPT 64
+input userauth request invalid user <*> preauth 64
+Invalid user <*> from <*> 64
+message repeated <*> times Failed password for <*> from <*> port <*> 64
+PAM <*> more authentication failures logname = uid = <*> euid = <*> tty = ssh ruser = rhost = <*> user = <*> 64
+PAM service ( sshd ) ignoring max retries <*> > <*> 64
+Failed <*> for invalid user <*> from <*> port <*> ssh2 128
+PAM <*> more authentication <*> logname = uid = <*> euid = <*> tty = ssh ruser = rhost = <*> 128
+

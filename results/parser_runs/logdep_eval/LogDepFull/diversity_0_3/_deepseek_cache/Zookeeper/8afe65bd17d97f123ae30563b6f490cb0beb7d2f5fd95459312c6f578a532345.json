@@ -1,0 +1,9 @@
+{
+  "seed": "Have quorum of supporters; starting up and setting last processed zxid: aaalpha",
+  "variants": [
+    "Have quorum of supporters; starting up and setting last processed zxid: bbbeta",
+    "Have quorum of supporters; starting up and setting last processed zxid: gammagamma",
+    "Have quorum of supporters; starting up and setting last processed zxid: deltadelta",
+    "Have quorum of supporters; starting up and setting last processed zxid: epsiloneps"
+  ]
+}

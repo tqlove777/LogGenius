@@ -1,0 +1,9 @@
+{
+  "seed": "cancelNotificationLocked:aaalpha|bbalpha|ccalpha|ddalpha|eealpha",
+  "variants": [
+    "cancelNotificationLocked:aaabeta|bbbeta|ccbeta|ddbeta|eebeta",
+    "cancelNotificationLocked:aaagamma|bbgamma|ccgamma|ddgamma|eegamma",
+    "cancelNotificationLocked:aaadelta|bbdelta|ccdelta|dddelta|eedelta",
+    "cancelNotificationLocked:aaaepsilon|bbepsilon|ccepsilon|ddepsilon|eeepsilon"
+  ]
+}

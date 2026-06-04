@@ -1,0 +1,9 @@
+{
+  "seed": "cancelNotification,index:aaalpha",
+  "variants": [
+    "cancelNotification,index:bbbeta",
+    "cancelNotification,index:gammagamma",
+    "cancelNotification,index:delta1",
+    "cancelNotification,index:epsilon_2"
+  ]
+}

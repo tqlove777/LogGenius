@@ -1,0 +1,9 @@
+{
+  "seed": "ActivityManagerService,attachApplication,callingPid = aaalpha",
+  "variants": [
+    "ActivityManagerService,attachApplication,callingPid = 12345",
+    "ActivityManagerService,attachApplication,callingPid = 67890",
+    "ActivityManagerService,attachApplication,callingPid = 54321",
+    "ActivityManagerService,attachApplication,callingPid = 98765"
+  ]
+}

@@ -1,0 +1,236 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+Mac,0.4,0.4,E2,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,(DiskStore.Normal:<*>) <*> <*>
+Mac,0.4,0.4,E3,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,(ImportBailout.Error:<*>) Asked to exit for Diskarb
+Mac,0.4,0.4,E4,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,**** [BroadcomBluetoothHostController][SetupController] -- Delay HCI Reset by <*> ****
+Mac,0.4,0.4,E5,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- <*> ****
+Mac,0.4,0.4,E6,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- <*> -- <*> -- <*> ****
+Mac,0.4,0.4,E7,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- <*> -- <*> -- <*> ****
+Mac,0.4,0.4,E8,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = <*> -- <*> ****
+Mac,0.4,0.4,E9,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,.sdef warning for argument '' of command 'can continue previous list' in suite 'Microsoft Word Suite': '<*>' is not a valid type name.
+Mac,0.4,0.4,E10,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,[<*>/<*>:WARNING:dns_config_service_posix.cc(<*>)] Failed to read DnsConfig.
+Mac,0.4,0.4,E11,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,[<*>:<*>:<*>] (Fig) signalled err=<*>
+Mac,0.4,0.4,E12,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,[<*>:<*>:<*>] <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification
+Mac,0.4,0.4,E13,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,[<*>:<*>:<*>] <<<< CRABS >>>> crabsFlumeHostAvailable: [<*>] Byte flume reports host available again.
+Mac,0.4,0.4,E14,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,[<*>:<*>:<*>] <<<< CRABS >>>> crabsFlumeHostUnavailable: [<*>] Byte flume reports host unavailable.
+Mac,0.4,0.4,E15,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,[<*>:<*>:<*>] <<<< CRABS >>>> crabsWaitForLoad: [<*>] Wait time out - <*> (msRequestTimeout <*>)
+Mac,0.4,0.4,E16,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,[<*>:<*>:<*>] <<<< IQ-CA >>>> piqca_setUsePreQueue: (<*>) rejecting report of layer being serviced - IQ has not yet begun to update
+Mac,0.4,0.4,E17,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,[<*>:<*>:<*>] FigAgglomeratorSetObjectForKey signalled err=<*> (kFigStringConformerError_ParamErr) (<*> key) at <*> line <*>
+Mac,0.4,0.4,E18,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,[<*>:<*>:<*>] itemasync_CopyProperty signalled err=<*> (kFigBaseObjectError_Invalidated) (invalidated) at <*> line <*>
+Mac,0.4,0.4,E19,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,[<*>:<*>:<*>] itemasync_SetProperty signalled err=<*> (kFigBaseObjectError_Invalidated) (invalidated) at <*> line <*>
+Mac,0.4,0.4,E20,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,[<*>:<*>:<*>] mv_LowLevelCheckIfVideoPlayableUsingDecoder signalled err=<*> (kFigMediaValidatorError_VideoCodecNotSupported) (video codec <*>) at line <*>
+Mac,0.4,0.4,E21,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"[Accounts] Current connection, <NSXPCConnection: <*> connection from pid <*>, doesn't have account access."
+Mac,0.4,0.4,E22,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"[Accounts] Failed to update account with identifier <*>-<*>-<*>-<*>-<*>, error: Error Domain=ABAddressBookErrorDomain Code=<*> ""(<*>)"""
+Mac,0.4,0.4,E28,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,[com.apple.calendar.store.log.caldav.coredav] [Refusing to parse response to PROPPATCH because of content-type: [text/html; charset=UTF-<*>].]
+Mac,0.4,0.4,E29,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,[com.apple.calendar.store.log.caldav.queue] [Account <*> timed out when executing operation: <CalDAVAccountRefreshQueueableOperation: <*>; Sequence: <*>]
+Mac,0.4,0.4,E31,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,[com.apple.calendar.store.log.caldav.queue] [Adding [<CalDAVAccountRefreshQueueableOperation: <*>; Sequence: <*>] to failed operations.]
+Mac,0.4,0.4,E33,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (<*>)
+Mac,0.4,0.4,E38,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,[IOBluetoothFamily][staticBluetoothTransportShowsUp] -- Received Bluetooth Controller register service notification -- <*>
+Mac,0.4,0.4,E40,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>.
+Mac,0.4,0.4,E43,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>:<*>
+Mac,0.4,0.4,E45,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"[QL] No sandbox token for request <QLThumbnailRequest vmware-usbarb-<*>.log>, it will probably fail"
+Mac,0.4,0.4,E47,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,-[SOAPParser:<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for ExchangePersonIdGuid (t:ExchangePersonIdGuid)
+Mac,0.4,0.4,E49,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,<*>-[NETClientConnection <*>]_block_invoke CI46 - Hit by torpedo! <*> <*> <*>:<*>
+Mac,0.4,0.4,E50,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<*>-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value <*>
+Mac,0.4,0.4,E51,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<*>(<*>) deny mach-lookup com.apple.networking.captivenetworksupport
+Mac,0.4,0.4,E52,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>(<*>) deny network-outbound <*>
+Mac,0.4,0.4,E53,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,8,<*>/<*>/<*> <*>:<*>:<*> | I | VoipWrapper | DAVEngineImpl.cpp:<*>:Close | close video chat. llFriendUIN = <*>.
+Mac,0.4,0.4,E54,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,<*>::<*> - intel_rp = <*> dlla_reporting_supported = <*>
+Mac,0.4,0.4,E55,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>::<*> - retries = <*>
+Mac,0.4,0.4,E56,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<*>::<*>::postMessage bssid changed
+Mac,0.4,0.4,E57,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<*>::prePCIWake - power up complete - took <*> us
+Mac,0.4,0.4,E58,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<*>::setAwdlAutoMode Resuming AWDL
+Mac,0.4,0.4,E59,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<*>::setAwdlOperatingMode Setting the AWDL operation mode from AUTO to SUSPENDED
+Mac,0.4,0.4,E60,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<*>::setAwdlOperatingMode Setting the AWDL operation mode from SUSPENDED to AUTO
+Mac,0.4,0.4,E61,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"<*>::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(<*>)"
+Mac,0.4,0.4,E62,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,<*>:<*>:<*> : BTLE discovered device with hash <*> <*> <*>
+Mac,0.4,0.4,E63,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : BTLE scanner Powered Off
+Mac,0.4,0.4,E64,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : BTLE scanner Powered On
+Mac,0.4,0.4,E65,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : BTLE scanning started
+Mac,0.4,0.4,E66,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : BTLE scanning stopped
+Mac,0.4,0.4,E67,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : Discoverable mode changed to Off
+Mac,0.4,0.4,E68,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : Finished generating hashes
+Mac,0.4,0.4,E69,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : Purged contact hashes
+Mac,0.4,0.4,E70,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : Scanning mode Contacts Only
+Mac,0.4,0.4,E71,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*>:<*>:<*> : Started generating hashes
+Mac,0.4,0.4,E72,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,<*>:<*>:<*> : Starting AirDrop server for user <*> on wake
+Mac,0.4,0.4,E73,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,8,<*>:<*>:<*> ERROR: <*>: timed out after <*> (<*> <*>); mMajorChangePending=<*>
+Mac,0.4,0.4,E74,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<*>-_continuousScroll is deprecated for NSScrollWheel. Please use -hasPreciseScrollingDeltas.
+Mac,0.4,0.4,E75,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<*>: IPv6 address <*> has no prefix
+Mac,0.4,0.4,E97,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,<*>-<*>-<*> <*>:<*>:<*> PM [AirPlayUIAgent] BecomingInactive: NSWorkspaceWillSleepNotification
+Mac,0.4,0.4,E98,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<*>-deviceDeltaY is deprecated for NSScrollWheel. Please use -scrollingDeltaY.
+Mac,0.4,0.4,E99,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,"<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of <*> bytes @ <*> took <*> <*> to complete, <*> reads >= <*> sec."
+Mac,0.4,0.4,E100,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<<<< MediaValidator >>>> <*>: Unrecognized codec <*>.(<*>). Failed codec specific check.
+Mac,0.4,0.4,E101,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<<<< MediaValidator >>>> mv_LookupCodecSupport: Unrecognized codec <*>
+Mac,0.4,0.4,E102,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<IMMacNotificationCenterManager: <*>: NC Disabled: NO
+Mac,0.4,0.4,E103,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<IMMacNotificationCenterManager: <*>: DND Enabled: NO
+Mac,0.4,0.4,E104,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<IMMacNotificationCenterManager: <*>: DND Enabled: YES
+Mac,0.4,0.4,E105,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<IMMacNotificationCenterManager: <*>: notification observer: com.apple.FaceTime notification: __CFNotification <*> {name = _NSDoNotDisturbEnabledNotification}
+Mac,0.4,0.4,E106,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,<IMMacNotificationCenterManager: <*>: Updating enabled: NO (Topics: ( ))
+Mac,0.4,0.4,E107,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,<IMMacNotificationCenterManager: <*>: Updating enabled: YES (Topics: (<*>))
+Mac,0.4,0.4,E108,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,after trim url = https://www.google.com/_/chrome/newtab?rlz=<*>&espv=<*>&ie=UTF-<*>
+Mac,0.4,0.4,E109,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,AirPort: Link Down on awdl0. Reason <*> (Unspecified).
+Mac,0.4,0.4,E110,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,AirPort: Link Down on en0. Reason <*> (Disassociated because station leaving).
+Mac,0.4,0.4,E120,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,AppleCamIn::systemWakeCall - messageType = <*>
+Mac,0.4,0.4,E122,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds
+Mac,0.4,0.4,E123,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"arp_client_transmit(<*>) failed, Network is down (<*>)"
+Mac,0.4,0.4,E124,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: <*>::platformWoWEnable: WWEN[disable]
+Mac,0.4,0.4,E125,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: <*>::platformWoWEnable: WWEN[enable]
+Mac,0.4,0.4,E126,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: <*>::powerChange: System Sleep
+Mac,0.4,0.4,E127,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: <*>::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+Mac,0.4,0.4,E128,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: <*>::syncPowerState: WWEN[enabled]
+Mac,0.4,0.4,E129,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,6,ARPT: <*>: AQM agg params <*> maxlen hi/lo <*> <*> minlen <*> adjlen <*>
+Mac,0.4,0.4,E130,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,ARPT: <*>: AQM agg results <*> len hi/lo: <*> <*> BAbitmap(<*>-<*>) <*>
+Mac,0.4,0.4,E131,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,ARPT: <*>: ARPT: Wake Reason: Wake on Scan offload
+Mac,0.4,0.4,E132,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,ARPT: <*>: ARPT: Wake Reason: Wake on TCP Timeout
+Mac,0.4,0.4,E133,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,ARPT: <*>: framerdy <*> bmccmd <*> framecnt <*>
+Mac,0.4,0.4,E134,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"ARPT: <*>: IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': No, 'TimeRemaining': <*>,"
+Mac,0.4,0.4,E135,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"ARPT: <*>: IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': <*>,"
+Mac,0.4,0.4,E136,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"ARPT: <*>: IOPMPowerSource Information: onSleep, SleepType: Standby, 'ExternalConnected': No, 'TimeRemaining': <*>,"
+Mac,0.4,0.4,E137,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"ARPT: <*>: IOPMPowerSource Information: onWake, SleepType: Normal Sleep, 'ExternalConnected': No, 'TimeRemaining': <*>,"
+Mac,0.4,0.4,E138,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"ARPT: <*>: IOPMPowerSource Information: onWake, SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': <*>,"
+Mac,0.4,0.4,E139,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,ARPT: <*>: wl0: leaveModulePoweredForOffloads: Wi-Fi will stay on.
+Mac,0.4,0.4,E140,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,"ARPT: <*>: wl0: MDNS: <*> SRV Recs, <*> TXT Recs"
+Mac,0.4,0.4,E141,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: wl0: MDNS: IPV4 Addr: <*>
+Mac,0.4,0.4,E142,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: wl0: MDNS: IPV6 Addr: <*>
+Mac,0.4,0.4,E143,1,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"ARPT: <*>: wl0: Roamed or switched channel, reason #<*>, bssid <*>:<*>:<*>:<*>, last RSSI <*>"
+Mac,0.4,0.4,E144,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"ARPT: <*>: wl0: setup_keepalive: interval <*>, retry_interval <*>, retry_count <*>"
+Mac,0.4,0.4,E145,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: wl0: setup_keepalive: Local IP: <*>
+Mac,0.4,0.4,E146,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,"ARPT: <*>: wl0: setup_keepalive: Local port: <*>, Remote port: <*>"
+Mac,0.4,0.4,E147,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ARPT: <*>: wl0: setup_keepalive: Remote IP: <*>
+Mac,0.4,0.4,E148,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"ARPT: <*>: wl0: setup_keepalive: Seq: <*>, Ack: <*>, Win size: <*>"
+Mac,0.4,0.4,E149,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"ARPT: <*>: wl0: wl_update_tcpkeep_seq: Original Seq: <*>, Ack: <*>, Win size: <*>"
+Mac,0.4,0.4,E150,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"ARPT: <*>: wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq <*>, Ack <*>, Win size <*>"
+Mac,0.4,0.4,E151,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,ARPT: <*>: wlc_dump_aggfifo:
+Mac,0.4,0.4,E152,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"Arranged view frame: {{<*>, <*>}, {<*>, <*>}}"
+Mac,0.4,0.4,E154,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,assertion failed: <*> [<*>-<*>-<*>-<*>-<*>]: <*>
+Mac,0.4,0.4,E155,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,ASSERTION FAILED: dvcAddrRef != ((void *)<*>) -[DriverServices getDeviceAddress:] line: <*>
+Mac,0.4,0.4,E156,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"bitmap_size <*>, previewSize <*>, writing <*> pages @ <*>"
+Mac,0.4,0.4,E161,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,button report: <*>
+Mac,0.4,0.4,E162,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Captive: [CNInfoNetworkActive:<*>] en0: SSID 'CalVisitor' making interface primary (cache indicates network not captive)
+Mac,0.4,0.4,E166,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"CCDataTap::profileRemoved, Owner: <*>, Name: <*>"
+Mac,0.4,0.4,E168,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"CCFile::captureLog Received Capture notice id: <*>, reason = RoamFail:sts:<NUM>_rsn:<NUM>"
+Mac,0.4,0.4,E169,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"CCFile::captureLog Received Capture notice id: <*>, reason = AssocFail:sts:<NUM>_rsn:<NUM>"
+Mac,0.4,0.4,E170,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"CCFile::captureLog Received Capture notice id: <*>, reason = DeauthInd:sts:<NUM>_rsn:<NUM>"
+Mac,0.4,0.4,E171,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"CCFile::captureLog Received Capture notice id: <*>, reason = AuthFail:sts:<NUM>_rsn:<NUM>"
+Mac,0.4,0.4,E174,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,8,"CCFile::copyFile fileName is [<*>-<*>-<*>,<*>,<*>]-<*>, source path:<*>, dest path:<*>"
+Mac,0.4,0.4,E175,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,CCIOReporterFormatter::addRegistryChildToChannelDictionary streams <*>
+Mac,0.4,0.4,E177,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"CCLogTap::profileRemoved, Owner: com.apple.iokit.<*>, Name: <*>"
+Mac,0.4,0.4,E182,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,CFNetwork SSLHandshake failed (<*>)
+Mac,0.4,0.4,E184,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,CGXDisplayDidWakeNotification [<*>]: posting kCGSDisplayDidWake
+Mac,0.4,0.4,E185,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,Checking iCDP status for DSID <*> (checkWithServer=<*>)
+Mac,0.4,0.4,E186,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,ChromeExistion main isUndetectWithCommand = <*>
+Mac,0.4,0.4,E187,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,"ChromeExistion main strSendMsg = {""websitekey"":<*>,""commandkey"":<*>,""browserkey"":<*>}"
+Mac,0.4,0.4,E188,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Cocoa scripting error for '<*>': four character codes must be four characters long.
+Mac,0.4,0.4,E189,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"com.apple.<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring."
+Mac,0.4,0.4,E190,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"Configuration Notice: ASL Module ""<*>"" claims selected messages. Those messages may not appear in standard system log files or in the ASL database."
+Mac,0.4,0.4,E192,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,CoreAnimation: timed out fence <*>
+Mac,0.4,0.4,E193,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS=<*> in environment to log backtraces."
+Mac,0.4,0.4,E194,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,could discard act <*> inact <*> purgeable <*> spec <*> cleaned <*>
+Mac,0.4,0.4,E195,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,Could not get event name for stream/token: com.apple.xpc.activity/<*>: <*>: Request for stale data
+Mac,0.4,0.4,E197,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"DB Error: <*> ""no such table: <*>"""
+Mac,0.4,0.4,E198,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,DB Path: <*>
+Mac,0.4,0.4,E199,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"device_generate_desktop_screenshot: authw <*>(<*>), shield <*>(<*>)"
+Mac,0.4,0.4,E201,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,did discard act <*> inact <*> purgeable <*> spec <*> cleaned <*>
+Mac,0.4,0.4,E202,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,dnssd_clientstub ConnectToServer: connect() failed path:<*> Socket:<*> Err:<*> Errno:<*> Operation not permitted
+Mac,0.4,0.4,E203,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>
+Mac,0.4,0.4,E204,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,doSaveChannels@<*>: Will write to: <*>
+Mac,0.4,0.4,E205,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,efi pagecount <*>
+Mac,0.4,0.4,E206,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,en0: <*> country code set to '<*>'.
+Mac,0.4,0.4,E207,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,en0: BSSID changed to <*>
+Mac,0.4,0.4,E208,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,en0: channel changed to <*>
+Mac,0.4,0.4,E210,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,en0: Supported channels <*>
+Mac,0.4,0.4,E211,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,8,enabling pid=<*> for plug-in com.apple.ncplugin.weather(<*>) <*>-<*>-<*>-<*>-<*> <*>
+Mac,0.4,0.4,E212,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Error in CoreDragRemoveReceiveHandler: <*>
+Mac,0.4,0.4,E213,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Error in CoreDragRemoveTrackingHandler: <*>
+Mac,0.4,0.4,E214,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Error returned from iconservicesagent: (<*>)
+Mac,0.4,0.4,E215,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,extension com.apple.ncplugin.WorldClock -> (<*>)
+Mac,0.4,0.4,E216,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,FA||Url||taskID[<*>] dealloc
+Mac,0.4,0.4,E219,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Failed to stop a scan - central is not powered on: <*>
+Mac,0.4,0.4,E220,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,full wake promotion (reason <*>) <*> ms
+Mac,0.4,0.4,E221,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,full wake request (reason <*>) <*> ms
+Mac,0.4,0.4,E222,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"Google Chrome He[<*>] triggered unnest of range <*>-<*> of DYLD shared region in VM map <*>. While not abnormal for debuggers, this increases system memory footprint until the target exits."
+Mac,0.4,0.4,E224,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,handle_will_sleep_auth_and_shield_windows: Reordering authw <*>(<*>) (lock state: <*>)
+Mac,0.4,0.4,E225,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hciControllerOnline; HID devices? <*>
+Mac,0.4,0.4,E226,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate image path: <*>
+Mac,0.4,0.4,E227,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"hibernate_alloc_pages act <*>, inact <*>, anon <*>, throt <*>, spec <*>, wire <*>, wireinit <*>"
+Mac,0.4,0.4,E228,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_flush_memory: buffer_cache_gc freed up <*> wired pages
+Mac,0.4,0.4,E231,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"hibernate_machine_init: state <*>, image pages <*>, sum was <*>, imageSize <*>, image1Size <*>, conflictCount <*>, nextFree <*>"
+Mac,0.4,0.4,E232,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"hibernate_newruntime_map time: <*> ms, IOPolledFilePollersOpen(), ml_get_interrupts_enabled <*>"
+Mac,0.4,0.4,E233,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_page_list_setall found pageCount <*>
+Mac,0.4,0.4,E234,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_page_list_setall time: <*> ms
+Mac,0.4,0.4,E235,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_page_list_setall(preflight <*>) start
+Mac,0.4,0.4,E236,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_rebuild completed - took <*> msecs
+Mac,0.4,0.4,E238,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_rebuild_pmap_structs done: last_valid_compact_indx <*>
+Mac,0.4,0.4,E239,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,hibernate_setup(<*>) took <*> ms
+Mac,0.4,0.4,E240,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_teardown completed - discarded <*>
+Mac,0.4,0.4,E241,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"hibernate_teardown: wired_pages <*>, free_pages <*>, active_pages <*>, inactive_pages <*>, speculative_pages <*>, cleaned_pages <*>, compressor_pages <*>"
+Mac,0.4,0.4,E242,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,hibernate_teardown_pmap_structs done: last_valid_compact_indx <*>
+Mac,0.4,0.4,E243,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,host connection <NSXPCConnection: <*> connection from pid <*> invalidated
+Mac,0.4,0.4,E245,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"hostControllerOnline - Number of Paired devices = <*>, List of Paired devices = ( ""<*>-<*>-<*>-<*>-<*>-<*>"" )"
+Mac,0.4,0.4,E249,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,IOHibernatePollerOpen(<*>)
+Mac,0.4,0.4,E250,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"IOPMrootDomain: idle cancel, state <*>"
+Mac,0.4,0.4,E251,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,IOPolledFilePollersOpen(<*>) <*> ms
+Mac,0.4,0.4,E252,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,<*>(<*>)::listenerCallback - Thunderbolt HPD packet for route = <*> port = <*> unplug = <*>
+Mac,0.4,0.4,E254,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,kern_open_file_for_direct_io took <*> ms
+Mac,0.4,0.4,E255,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,kern_open_file_for_direct_io(<*>)
+Mac,0.4,0.4,E256,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,KeychainGetICDPStatus: keychain: <*>
+Mac,0.4,0.4,E260,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,mDNS_DeregisterInterface: Frequent transitions for interface awdl0 (<*>)
+Mac,0.4,0.4,E261,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,mDNS_DeregisterInterface: Frequent transitions for interface en0 (<*>)
+Mac,0.4,0.4,E262,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,mDNS_RegisterInterface: Frequent transitions for interface awdl0 (<*>)
+Mac,0.4,0.4,E263,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,mDNS_RegisterInterface: Frequent transitions for interface en0 (<*>)
+Mac,0.4,0.4,E264,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,network changed: <*>(<*>!:<*>) DNS+ Proxy+ SMB
+Mac,0.4,0.4,E265,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,network changed: <*>(<*>) DNS- Proxy-
+Mac,0.4,0.4,E266,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,network changed: <*>(<*>:<*>) <*>(<*>) DNS Proxy SMB
+Mac,0.4,0.4,E267,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,network changed: <*>(<*>:<*>) <*>(<*>) DNS! Proxy SMB
+Mac,0.4,0.4,E270,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"NETWORK: no response from server, reachability, <*>, queryRetries, <*>"
+Mac,0.4,0.4,E271,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,7,"NETWORK: requery, <*>, <*>, <*>, <*>, <*>, items, fQueryRetries, <*>, fLastRetryTimestamp, <*>"
+Mac,0.4,0.4,E273,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"no application identifier provided, can't use provisioning profiles [pid=<*>]"
+Mac,0.4,0.4,E275,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, <*>)"
+Mac,0.4,0.4,E276,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,<*> successfully changed NAT64 ifstate from <*> to <*>
+Mac,0.4,0.4,E278,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,objc[<*>]: Class TSUAtomicLRUCache is implemented in both <*> and <*> One of the two will be used. Which one is undefined.
+Mac,0.4,0.4,E279,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,objc[<*>]: Class TSUCustomFormatData is implemented in both <*> and <*> One of the two will be used. Which one is undefined.
+Mac,0.4,0.4,E280,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,"Opened file <*>, size <*>, extents <*>, maxio <*> ssd <*>"
+Mac,0.4,0.4,E281,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"Page bounds {{<*>, <*>}, {<*>, <*>}}"
+Mac,0.4,0.4,E283,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,"Path not allowed in target domain: type = pid, path = <*> error = <*>: The specified service did not ship in the requestor's bundle, origin = <*>"
+Mac,0.4,0.4,E284,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,payload Data <*> <*>
+Mac,0.4,0.4,E288,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"PM response took <*> ms (<*>, powerd)"
+Mac,0.4,0.4,E289,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"PM response took <*> ms (<*>, QQ)"
+Mac,0.4,0.4,E290,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"PM response took <*> ms (<*>, WeChat)"
+Mac,0.4,0.4,E291,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,PMStats: Hibernate read took <*> ms
+Mac,0.4,0.4,E292,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,"polled file major <*>, minor <*>, blocksize <*>, pollers <*>"
+Mac,0.4,0.4,E293,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Previous sleep cause: <*>
+Mac,0.4,0.4,E297,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,Sandbox: <*>(<*>) deny(<*>) file-read-data <*>
+Mac,0.4,0.4,E298,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,Sandbox: <*>(<*>) deny(<*>) ipc-posix-shm-read-data CFPBS:<*>:
+Mac,0.4,0.4,E299,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,Sandbox: <*>(<*>) deny(<*>) mach-lookup <*>
+Mac,0.4,0.4,E300,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,4,Sandbox: <*>(<*>) deny(<*>) network-outbound <*>
+Mac,0.4,0.4,E301,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Saw change in network reachability (isReachable=<*>)
+Mac,0.4,0.4,E302,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"schedule invalidation <DYTransport <*>, error: lost transport connection (<*>)>"
+Mac,0.4,0.4,E303,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"SecOSStatusWith error:[<*>] Error Domain=NSOSStatusErrorDomain Code=<*> ""query missing class name"" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}"
+Mac,0.4,0.4,E304,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"securityd_xpc_dictionary_handler cloudd[<*>] copy_matching Error Domain=NSOSStatusErrorDomain Code=<*> ""query missing class name"" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}"
+Mac,0.4,0.4,E305,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,send_datagram_available_ping: pid <*> failed to act on a ping it dequeued before timing out.
+Mac,0.4,0.4,E306,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"Service ""com.apple.xpc.launchd.unmanaged.loginwindow.<*>"" tried to hijack endpoint ""com.apple.tsm.uiserver"" from owner: com.apple.SystemUIServer.agent"
+Mac,0.4,0.4,E307,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Service exited with abnormal code: <*>
+Mac,0.4,0.4,E308,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Session <*> created
+Mac,0.4,0.4,E309,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,Session <*> destroyed
+Mac,0.4,0.4,E310,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,8,"Setting BTCoex Config: <*>:<*>, <*>:<*>, <*>:<*>, <*>:<*>"
+Mac,0.4,0.4,E311,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"setting hostname to ""<*>"""
+Mac,0.4,0.4,E312,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,sigio_handler: sigio_handler_active != <*>
+Mac,0.4,0.4,E313,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,"SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=com.apple.security.sos.error Code=<*> ""Account identity not set"" UserInfo={NSDescription=Account identity not set}"
+Mac,0.4,0.4,E314,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,TBT W (<*>): <*> [x]
+Mac,0.4,0.4,E315,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,tcp_connection_destination_handle_tls_close_notify <*> closing socket due to TLS CLOSE_NOTIFY alert
+Mac,0.4,0.4,E316,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,tcp_connection_destination_perform_socket_connect <*> connectx to <*>:<*>@<*> failed: [<*>] Network is down
+Mac,0.4,0.4,E317,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,5,tcp_connection_destination_perform_socket_connect <*> connectx to <*>:<*>@<*> failed: [<*>] Network is unreachable
+Mac,0.4,0.4,E318,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,tcp_connection_handle_connect_conditions_bad <*> failed: <*> - No network route
+Mac,0.4,0.4,E319,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.<*> error <*>
+Mac,0.4,0.4,E320,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,3,tcp_connection_tls_session_error_callback_imp <*> tcp_connection_tls_session_handle_read_error.<*> error <*>
+Mac,0.4,0.4,E322,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,the url = <*>
+Mac,0.4,0.4,E323,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,Thermal pressure state: <*> Memory pressure state: <*>
+Mac,0.4,0.4,E327,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"Unexpected payload found for message <*>, dataLen <*>"
+Mac,0.4,0.4,E330,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,url host = <*>
+Mac,0.4,0.4,E331,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,USBMSC Identifier (non-unique): <*>
+Mac,0.4,0.4,E332,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,"VDCAssistant: Found a camera (<*>) , but was not able to start it up (<*> -- (os/kern) successful)"
+Mac,0.4,0.4,E333,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,2,vm_compressor_fastwake_warmup (<*> - <*>) - starting
+Mac,0.4,0.4,E334,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,vm_compressor_fastwake_warmup completed - took <*> msecs
+Mac,0.4,0.4,E339,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,wake time set <*> s
+Mac,0.4,0.4,E340,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,WARNING: hibernate_page_list_setall skipped <*> xpmapped pages
+Mac,0.4,0.4,E341,0,64,0.515625,0.5156250000000001,32 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1,1,WARNING: Type1 font data isn't in the correct format required by the Adobe Type <*> Font Format specification.

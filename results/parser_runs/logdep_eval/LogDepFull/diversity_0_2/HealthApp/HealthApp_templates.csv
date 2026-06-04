@@ -1,0 +1,51 @@
+Alarm uploadStaticsToDB totalSteps = <*> 64
+bulkSaveDetailHiHealthData () size = <*> totalTime = <*> 64
+calculateAltitudeWithCache totalAltitude = <*> 64
+calculateCaloriesWithCache totalCalories = <*> 64
+checkCurrentDay a new day comes reset basicSyncCondition currentDay is <*> oldDay is <*> 64
+checkFirstSyncByType no such data in db type is <*> deviceCode is <*> 64
+getAppContext () isAppValid health or wear packageName = <*> 64
+getDiffTotalSteps = <*> 64
+getStepCounterStatus = <*> 64
+getTodayBasicStandardSteps = <*> 64
+getTodaySportData mStepsRecordManager = <*> 64
+getTodayTotalDetailSteps = <*> 64
+InsertCallBack () onSuccess type = <*> data = <*> 64
+InsertEvent success begin <*> end <*> 64
+insertHiHealthData () checkAppType <*> appID = <*> 64
+insertHiHealthData () size = <*> app = <*> One Data Type = <*> packageName = <*> writeStatType = <*> 64
+isScreenOn <*> 64
+new date = <*> type = <*> old = <*> 64
+next day <*> 64
+onExtend <*> 64
+onStandStepChanged <*> 64
+registersensorsuccess <*> 64
+reload <*> restar <*> 64
+REPORT <*> 64
+saveHealthDetailData () deviceID = <*> clientID = <*> id = <*> 64
+saveHealthDetailData () saveOneDetailData fail hiHealthData = <*> type = <*> 64
+saveRealTimeHealthDatasStat () size = <*> totalTime = <*> 64
+saveStatData () type = <*> time = <*> statClient = <*> who is <*> 64
+setBasicStandardSteps basicStandardStep = <*> restartSteps = <*> 64
+setDiffTotalSteps = <*> 64
+setGoalNotifiShownRecord <*> 64
+setTodayTotalDetailSteps = <*> 64
+setWriteDBLastDataMinute = <*> 64
+startInsertSportSync first <*> steps sync do all sync 64
+startInsertSportSync start auto sync app is <*> 64
+startListenerChange subscribeList = <*> 64
+startSync hiSyncOption = HiSyncOption syncAction = <*> syncMethod = <*> syncScope = <*> syncDataType = <*> syncModel = <*> pushAction = <*> app = <*> who = <*> 64
+stepSyncOrNot appSynTimes is <*> 64
+stepSyncOrNot appSynTimes is <*> statsyncTimes is <*> 64
+theDayChanged <*> 64
+timeStamp back extendReportTimeStamp = <*> 64
+tryToRecordAsBasicStepData bWrite <*> 64
+<*> | <*> | <*> | <*> 64
+upLoadOneMinuteDataToEngine time = <*> 64
+uploadStaticsToDB failed message = <*> 64
+uploadStaticsToDB () onResult type = <*> obj = <*> 64
+writeDataToDB size <*> 64
+insertHiHealthData () bulkSaveDetailHiHealthData fail errorCode = <*> errorMessage = ERR DATA INSERT 64
+insertHiHealthData () end totalTime = <*> 64
+initDataPrivacy the dataPrivacy is <*> 64
+initUserPrivacy the userPrivacy is <*> 64

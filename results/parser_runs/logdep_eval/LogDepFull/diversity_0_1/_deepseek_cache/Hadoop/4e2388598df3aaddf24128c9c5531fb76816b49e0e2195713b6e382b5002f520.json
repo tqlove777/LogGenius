@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha TaskAttempt Transitioned from NEW to UNASSIGNED",
+  "variants": [
+    "aaalpha TaskAttempt Transitioned from NEW to UNASSIGNED",
+    "bbbbeta TaskAttempt Transitioned from NEW to UNASSIGNED",
+    "cccgamm TaskAttempt Transitioned from NEW to UNASSIGNED",
+    "ddddelta TaskAttempt Transitioned from NEW to UNASSIGNED"
+  ]
+}

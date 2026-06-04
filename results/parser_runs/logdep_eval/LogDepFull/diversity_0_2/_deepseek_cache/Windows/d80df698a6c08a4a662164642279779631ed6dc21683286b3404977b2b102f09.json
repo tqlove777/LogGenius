@@ -1,0 +1,9 @@
+{
+  "seed": "Failed to create backup log cab. [HRESULT = aaalpha - ERROR_INVALID_FUNCTION]",
+  "variants": [
+    "Failed to create backup log cab. [HRESULT = 0x80070001 - ERROR_INVALID_FUNCTION]",
+    "Failed to create backup log cab. [HRESULT = bbbeta - ERROR_INVALID_FUNCTION]",
+    "Failed to create backup log cab. [HRESULT = 0x8007052E - ERROR_INVALID_FUNCTION]",
+    "Failed to create backup log cab. [HRESULT = gammagamma - ERROR_INVALID_FUNCTION]"
+  ]
+}

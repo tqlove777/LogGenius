@@ -1,0 +1,9 @@
+{
+  "seed": "audit(aaalpha:bbalpha): initialized",
+  "variants": [
+    "audit(bbbetal:ccbeta): initialized",
+    "audit(ccgamma:ddgamma): initialized",
+    "audit(dddelta:eedelta): initialized",
+    "audit(eeepsilon:ffepsilon): initialized"
+  ]
+}

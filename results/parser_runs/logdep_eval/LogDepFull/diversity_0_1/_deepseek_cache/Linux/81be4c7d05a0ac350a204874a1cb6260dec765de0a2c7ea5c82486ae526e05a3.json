@@ -1,0 +1,9 @@
+{
+  "seed": "authentication failure; logname= uid=aaalpha euid=bbalpha tty=:ccalpha ruser= rhost=",
+  "variants": [
+    "authentication failure; logname= uid=uid001 euid=euid001 tty=:tty01 ruser= rhost=10.0.0.1",
+    "authentication failure; logname= uid=uid002 euid=euid002 tty=:tty02 ruser= rhost=192.168.1.5",
+    "authentication failure; logname= uid=uid003 euid=euid003 tty=:tty03 ruser= rhost=172.16.0.2",
+    "authentication failure; logname= uid=uid004 euid=euid004 tty=:tty04 ruser= rhost=10.10.10.10"
+  ]
+}

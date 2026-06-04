@@ -1,0 +1,9 @@
+{
+  "seed": "Expiring session aaalpha, timeout of bbalpha exceeded",
+  "variants": [
+    "Expiring session bbdelta, timeout of aabeta exceeded",
+    "Expiring session ccgamma, timeout of bbalpha exceeded",
+    "Expiring session eepsilon, timeout of ccdelta exceeded",
+    "Expiring session zzeta, timeout of eegamma exceeded"
+  ]
+}

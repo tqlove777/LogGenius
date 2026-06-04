@@ -1,0 +1,77 @@
+EventId,EventTemplate,Occurrences
+E1,<*> failures on node <*>,64
+E2,Added <*> to list of failed maps,64
+E3,Adding <*> tokens and <*> secret keys for NM use for launching container,64
+E4,Adding job token for <*> to jobTokenSecretManager,64
+E5,adding path spec: <*>,64
+E6,Address change detected. Old: <*> New: <*>,64
+E7,All maps assigned. Ramping up all remaining reduces:<*>,64
+E8,Assigned container <*> to <*>,64
+E9,<*> TaskAttempt Transitioned from <*> to <*>,512
+E10,ATTEMPT_START <*>,64
+E11,Auth successful for <*> (auth:<*>),64
+E12,blacklistDisablePercent is <*>,64
+E13,Connecting to ResourceManager at <*>,64
+E14,Container complete event for unknown container id <*>,64
+E15,Created MRAppMaster for application <*>,64
+E16,Default file system [hdfs://<*>],64
+E17,DefaultSpeculator.addSpeculativeAttempt -- we are speculating <*>,64
+E18,DFSOutputStream ResponseProcessor exception for block <*>,64
+E19,Diagnostics report from <*>: Container killed by the ApplicationMaster.,64
+E20,Done acknowledgement from <*>,64
+E21,"Error Recovery for block <*> in pipeline <*>, <*>: bad datanode <*>",64
+E22,Error writing History Event: <*>,64
+E23,"Event Writer setup for JobId: <*>, File: <*>",64
+E24,Extract jar:file:<*> to <*>,64
+E25,Failed to renew lease for [<*>] for <*> seconds. Will retry shortly ...,64
+E26,"getResources() for <*>: ask=<*> release=<*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory:<*>, vCores:<*> knownNMs=<*>",64
+E27,Got allocated containers <*>,64
+E28,Input size for job <*> = <*>. Number of splits = <*>,64
+E29,Instantiated MRClientService at <*>,64
+E30,IPC Server listener on <*>: starting,64
+E31,Jetty bound to port <*>,64
+E32,jetty-<*>,64
+E33,<*> Transitioned from <*> to <*>,384
+E34,JOB_CREATE <*>,64
+E35,JVM with ID : <*> asked for a task,64
+E36,JVM with ID: <*> given task: <*>,64
+E37,KILLING <*>,64
+E38,"Kind: <*>, Service: <*>, Ident: (appAttemptId { application_id { id: <*> cluster_timestamp: <*> } attemptId: <*> } keyId: <*>)",64
+E39,Launching <*>,64
+E40,Logging to <*>(<*>) via <*>,64
+E41,"mapResourceRequest:<memory:<*>, vCores:<*>",64
+E42,"maxContainerCapability: <memory:<*>, vCores:<*>",64
+E43,maxTaskFailuresPerNode is <*>,64
+E44,"MRAppMaster launching normal, non-uberized, multi-container job <*>.",64
+E45,nodeBlacklistingEnabled:aaalpha,64
+E46,Not uberizing <*> because: <*>; <*>; <*>;,64
+E47,Num completed Tasks: <*>,64
+E48,Number of reduces for job <*> = <*>,64
+E49,Opening proxy : <*>,64
+E50,OutputCommitter set in config <*>,64
+E51,Processing the event EventType: <*> for container <*> taskAttempt <*>,64
+E52,Progress of TaskAttempt <*> is : <*>,64
+E53,"Recalculating schedule, headroom=<memory:<*>, vCores:<*>",64
+E54,Received completed container <*>,64
+E55,Reduce slow start threshold not met. completedMapsForReduceSlowstart <*>,64
+E56,"reduceResourceRequest:<memory:<*>, vCores:<*>",64
+E57,Registering class <*> for class <*>,64
+E58,Resolved <*> to <*>,64
+E59,"Retrying connect to server: <*>. Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=<*>, sleepTime=<*> MILLISECONDS)",64
+E60,Scheduled snapshot period at <*> second(s).,64
+E61,Scheduling a redundant attempt for task <*>,64
+E62,Shuffle port returned by ContainerManager for <*> : <*>,64
+E63,Size of <*> is <*>,64
+E64,"Slow ReadProcessor read fields took <*> (threshold=<*>); ack: seqno: <*> status: <*> status: <*> downstreamAckTimeNanos: <*>, targets: [<*>, <*>]",64
+E65,Started <*>,64
+E66,Starting Socket Reader <*> for port <*>,64
+E67,Task cleanup failed for attempt <*>,64
+E68,Task succeeded with attempt <*>,64
+E69,TaskAttempt: [<*>] using containerId: [<*>] on NM: [<*>],64
+E70,The job-conf file on the remote FS is <*>,64
+E71,The job-jar file on the remote FS is <*>,64
+E72,"Thread Thread[<*>,<*>,<*>] threw an Exception.",64
+E73,Upper limit on the thread pool size is <*>,64
+E74,We launched <*> speculations. Sleeping <*> milliseconds.,64
+E75,Web app <*> started at <*>,64
+E76,yarn.client.max-cached-nodemanagers-proxies : <*>,64

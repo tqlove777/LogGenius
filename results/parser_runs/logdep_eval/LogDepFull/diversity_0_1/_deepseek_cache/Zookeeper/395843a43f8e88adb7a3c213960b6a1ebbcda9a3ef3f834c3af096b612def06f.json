@@ -1,0 +1,9 @@
+{
+  "seed": "Closed socket connection for client aaalpha:bbalpha (no session established for client)",
+  "variants": [
+    "Closed socket connection for client beta:gamma (no session established for client)",
+    "Closed socket connection for client delta:epsilon (no session established for client)",
+    "Closed socket connection for client zeta:eta (no session established for client)",
+    "Closed socket connection for client theta:iota (no session established for client)"
+  ]
+}

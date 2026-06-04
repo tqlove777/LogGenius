@@ -1,0 +1,9 @@
+{
+  "seed": "Detected aaalpha MHz processor.",
+  "variants": [
+    "Detected 2400 MHz processor.",
+    "Detected 3200 MHz processor.",
+    "Detected 1800 MHz processor.",
+    "Detected 5000 MHz processor."
+  ]
+}

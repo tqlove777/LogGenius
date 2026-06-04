@@ -1,0 +1,39 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+Zookeeper,0.1,0.1,E1,1,64,0.144531,0.14512057260116085,54 4 3 3,2,******* GOODBYE <*>:<*> ********
+Zookeeper,0.1,0.1,E2,1,64,0.144531,0.14512057260116085,54 4 3 3,2,Accepted socket connection from <*>:<*>
+Zookeeper,0.1,0.1,E3,1,64,0.144531,0.14512057260116085,54 4 3 3,1,autopurge.purgeInterval set to <*>
+Zookeeper,0.1,0.1,E4,1,64,0.144531,0.14512057260116085,54 4 3 3,1,autopurge.snapRetainCount set to <*>
+Zookeeper,0.1,0.1,E5,0,64,0.144531,0.14512057260116085,54 4 3 3,3,Cannot open channel to <*> at election address <*>:<*>
+Zookeeper,0.1,0.1,E7,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Client attempting to establish new session at <*>:<*>
+Zookeeper,0.1,0.1,E8,0,64,0.144531,0.14512057260116085,54 4 3 3,3,Client attempting to renew session <*> at <*>:<*>
+Zookeeper,0.1,0.1,E9,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Closed socket connection for client <*>:<*> (no session established for client)
+Zookeeper,0.1,0.1,E10,0,64,0.144531,0.14512057260116085,54 4 3 3,3,Closed socket connection for client <*>:<*> which had sessionid <*>
+Zookeeper,0.1,0.1,E11,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"Connection broken for id <*>, my id = <*>, error ="
+Zookeeper,0.1,0.1,E12,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Connection request from old client <*>:<*>; will be dropped if server is in r-o mode
+Zookeeper,0.1,0.1,E13,0,64,0.144531,0.14512057260116085,54 4 3 3,4,Established session <*> with negotiated timeout <*> for client <*>:<*>
+Zookeeper,0.1,0.1,E14,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Exception causing close of session <*> due to java.io.IOException: ZooKeeperServer not running
+Zookeeper,0.1,0.1,E15,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"Expiring session <*>, timeout of <*> exceeded"
+Zookeeper,0.1,0.1,E16,0,64,0.144531,0.14512057260116085,54 4 3 3,1,First is <*>
+Zookeeper,0.1,0.1,E17,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Follower sid: <*> : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@<*>
+Zookeeper,0.1,0.1,E19,0,64,0.144531,0.14512057260116085,54 4 3 3,1,FOLLOWING - LEADER ELECTION TOOK - <*>
+Zookeeper,0.1,0.1,E21,0,64,0.144531,0.14512057260116085,54 4 3 3,7,Got user-level KeeperException when processing sessionid:<*> type:create cxid:<*> zxid:<*> txntype:<*> reqpath:<*> Error Path:<*> Error:KeeperErrorCode = NodeExists for <*>
+Zookeeper,0.1,0.1,E22,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Have quorum of supporters; starting up and setting last processed zxid: <*>
+Zookeeper,0.1,0.1,E23,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"Have smaller server identifier, so dropping the connection: (<*>, <*>)"
+Zookeeper,0.1,0.1,E27,0,64,0.144531,0.14512057260116085,54 4 3 3,1,maxSessionTimeout set to <*>
+Zookeeper,0.1,0.1,E28,0,64,0.144531,0.14512057260116085,54 4 3 3,1,minSessionTimeout set to <*>
+Zookeeper,0.1,0.1,E29,0,64,0.144531,0.14512057260116085,54 4 3 3,3,My election bind port: <*>/<*>:<*>
+Zookeeper,0.1,0.1,E30,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"New election. My id = <*>, proposed zxid=<*>"
+Zookeeper,0.1,0.1,E31,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Notification time out: <*>
+Zookeeper,0.1,0.1,E32,0,64,0.144531,0.14512057260116085,54 4 3 3,5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), FOLLOWING (n.state), <*> (n.sid), <*> (n.peerEPoch), FOLLOWING (my state)"
+Zookeeper,0.1,0.1,E33,0,64,0.144531,0.14512057260116085,54 4 3 3,5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), FOLLOWING (n.state), <*> (n.sid), <*> (n.peerEPoch), LEADING (my state)"
+Zookeeper,0.1,0.1,E34,0,64,0.144531,0.14512057260116085,54 4 3 3,5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), LEADING (n.state), <*> (n.sid), <*> (n.peerEPoch), LOOKING (my state)"
+Zookeeper,0.1,0.1,E35,0,64,0.144531,0.14512057260116085,54 4 3 3,5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), LOOKING (n.state), <*> (n.sid), <*> (n.peerEPoch), FOLLOWING (my state)"
+Zookeeper,0.1,0.1,E36,0,64,0.144531,0.14512057260116085,54 4 3 3,5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), LOOKING (n.state), <*> (n.sid), <*> (n.peerEPoch), LEADING (my state)"
+Zookeeper,0.1,0.1,E37,0,64,0.144531,0.14512057260116085,54 4 3 3,5,"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), LOOKING (n.state), <*> (n.sid), <*> (n.peerEPoch), LOOKING (my state)"
+Zookeeper,0.1,0.1,E38,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Processed session termination for sessionid: <*>
+Zookeeper,0.1,0.1,E39,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Reading snapshot <*>
+Zookeeper,0.1,0.1,E40,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Received connection request <*>:<*>
+Zookeeper,0.1,0.1,E41,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Revalidating client: <*>
+Zookeeper,0.1,0.1,E44,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Server environment:<*>
+Zookeeper,0.1,0.1,E46,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Snapshotting: <*> to <*>
+Zookeeper,0.1,0.1,E48,0,64,0.144531,0.14512057260116085,54 4 3 3,1,tickTime set to <*>

@@ -1,0 +1,94 @@
+EventId,EventTemplate,Occurrences
+E1,"core.<*> ddr error(s) detected and corrected on rank core.<*>, symbol core.<*> over core.<*> seconds",64
+E2,"core.<*> ddr errors(s) detected and corrected on rank core.<*>, symbol core.<*>, bit core.<*>",64
+E3,core.<*> double-hummer alignment exceptions,64
+E4,core.<*> floating point alignment exceptions,64
+E5,core.<*> L3 EDRAM error(s) (dcr core.<*>) detected and corrected,64
+E6,core.<*> <*> EDRAM error(s) (dcr core.<*>) detected and corrected over core.<*> seconds,64
+E7,core.<*> microseconds spent in the rbs signal handler during core.<*> calls. core.<*> microseconds was the maximum time for a single instance of a correctable ddr.,64
+E8,core.<*> torus receiver x+ input pipe error(s) (dcr core.<*>) detected and corrected,64
+E9,core.<*> torus receiver <*> input pipe error(s) (dcr core.<*>) detected and corrected,128
+E10,core.<*> torus sender <*> retransmission error(s) (dcr core.<*>) detected and corrected over core.<*> seconds,64
+E11,"core.<*> total interrupts. core.<*> critical input interrupts. core.<*> microseconds total spent on critical input interrupts, core.<*> microseconds max time in a critical input interrupt.",64
+E12,core.<*> tree receiver core.<*> in re-synch state event(s) (dcr core.<*>) detected,64
+E13,core.<*> tree receiver core.<*> in re-synch state event(s) (dcr core.<*>) detected over core.<*> seconds,64
+E14,auxiliary processor.........................core.<*>,64
+E15,byte ordering exception.....................core.<*>,64
+E16,"CE sym <*>, at <*>, mask <*>",64
+E17,ciod: cpu core.<*> at treeaddr core.<*> sent unrecognized message core.<*>,64
+E18,ciod: duplicate canonical-rank <*> to logical-rank <*> mapping at line <*> of node map file <*>,64
+E19,ciod: Error creating node map from file <*>: Bad file descriptor,64
+E20,ciod: Error creating node map from file <*>: Block device required,64
+E21,ciod: Error creating node map from file <*>: No child processes,64
+E22,ciod: Error creating node map from file <*>: Permission denied,64
+E23,"ciod: Error loading core.<*>: invalid or missing program image, Exec format error",64
+E24,"ciod: Error loading core.<*>: invalid or missing program image, Permission denied",64
+E25,"ciod: Error loading core.<*>: program image too big, core.<*> > core.<*>",64
+E26,"ciod: Error loading core.<*>: invalid or missing program image, No such file or directory",64
+E27,ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to core.<*>:core.<*>: Link has been severed,64
+E28,"ciod: Error reading message prefix on CioStream socket to core.<*>:core.<*>, Connection reset by peer",64
+E29,"ciod: Error reading message prefix on CioStream socket to core.<*>:core.<*>, Connection timed out",64
+E30,"ciod: Error reading message prefix on CioStream socket to core.<*>:core.<*>, Link has been severed",64
+E31,ciod: failed to read message prefix on control stream (CioStream socket to <*>,64
+E32,ciod: generated core.<*> core files for program core.<*>,64
+E33,ciod: LOGIN chdir(<*>) failed: Input/output error,64
+E34,ciod: LOGIN chdir(<*>) failed: No such file or directory,64
+E35,ciod: Message code <*> is not <*> or <*>,64
+E36,ciod: Missing or invalid fields on line <*> of node map file <*>,64
+E37,"ciod: Received signal <*>, code=<*>, errno=<*>, address=<*>",64
+E38,ciod: Z coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>,64
+E39,core configuration register: core.<*>,64
+E40,critical input interrupt (unit=<*> bit=<*>): warning for torus <*> wire,128
+E41,"critical input interrupt (unit=<*> bit=<*>): warning for <*>, suppressing further interrupts of same type",128
+E42,critical input interrupt enable...core.<*>,64
+E43,data address space................<*>,64
+E44,data address: <*>,64
+E45,data store interrupt caused by <*>,128
+E46,dbcr0=<*> dbsr=<*> ccr0=<*>,64
+E47,debug interrupt enable............<*>,64
+E48,debug wait enable.................aaalpha,64
+E49,disable store gathering..................<*>,64
+E50,exception syndrome register: <*>,64
+E51,floating point instr. enabled.....aaalpha,64
+E52,floating pt ex mode <*> enable......<*>,64
+E53,force load/store alignment...............<*>,64
+E54,fpr29=aaalpha,64
+E55,fraction rounded.........................aaalpha,64
+E56,generating core.<*>,64
+E57,guaranteed data cache block touch........<*>,64
+E58,guaranteed instruction cache block touch.<*>,64
+E59,iar <*> dear <*>,64
+E60,icache prefetch depth....................<*>,64
+E61,icache prefetch threshold................<*>,64
+E62,Ido chip status changed: <*> ip=<*> v=<*> t=<*> status=<*> <*>,64
+E63,idoproxydb hit ASSERT condition: ASSERT expression=<*> Source file=<*> Source line=<*> Function=<*>,64
+E64,instruction address space.........aaalpha,64
+E65,instruction address: <*>,64
+E66,lr:<*> cr:<*> xer:<*> ctr:<*>,64
+E67,Lustre mount FAILED : <*> : block_id : <*>,64
+E68,Lustre mount FAILED : <*> : point <*>,64
+E69,MACHINE CHECK DCR read timeout (mc=aaalpha iar bbalpha lr ccalpha),64
+E70,machine check enable..............<*>,64
+E71,machine check: <*>,64
+E72,machine state register: <*>,64
+E73,Machine State Register: <*>,64
+E74,minus normalized number..................aaalpha,64
+E75,New ido chip inserted into the database: <*> ip=<*> v=<*> t=<*>,64
+E76,"NFS Mount failed on <*>, slept <*> seconds, retrying (<*>)",64
+E77,"Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*>, found <*>",64
+E78,"PrepareForService shutting down Node card(mLctn(<*>), mCardSernum(<*>), mLp(<*>), mIp(<*>), mType(<*>)) as part of Service Action <*>",64
+E79,"PrepareForService shutting down NodeCard(mLctn(<*>), mCardSernum(<*>), mLp(<*>), mIp(<*>), mType(<*>)) as part of Service Action <*>",64
+E80,"problem state (<*>=<*>,<*>=<*>).......<*>",64
+E81,program interrupt: fp cr field .............<*>,64
+E82,program interrupt: fp cr update.............<*>,64
+E83,program interrupt: illegal instruction......<*>,64
+E84,program interrupt: imprecise exception......<*>,64
+E85,program interrupt: <*>,192
+E86,r24=<*> r25=<*> r26=<*> r27=<*>,64
+E87,rts tree/<*> link training failed: wanted: <*> got: <*>,64
+E88,rts: kernel terminated for reason <*>,128
+E89,size of scratchpad portion of L3.........aaalpha (bbalpha),64
+E90,store operation.............................<*>,64
+E91,total of <*> error(s) detected and corrected,64
+E92,total of <*> error(s) detected and corrected over <*> seconds,64
+E93,wait state enable.................<*>,64

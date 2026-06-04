@@ -1,0 +1,9 @@
+{
+  "seed": "isScreenOn aaalpha",
+  "variants": [
+    "isScreenOn alphabeta",
+    "isScreenOn gammagamma",
+    "isScreenOn deltadelta",
+    "isScreenOn epsilonepsilon"
+  ]
+}

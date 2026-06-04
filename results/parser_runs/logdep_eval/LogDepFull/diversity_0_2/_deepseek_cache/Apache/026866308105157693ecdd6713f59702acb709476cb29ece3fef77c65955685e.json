@@ -1,0 +1,9 @@
+{
+  "seed": "mod_jk child workerEnv in error state aaalpha",
+  "variants": [
+    "mod_jk child workerEnv in error state betabeta",
+    "mod_jk child workerEnv in error state gammagamma",
+    "mod_jk child workerEnv in error state deltadelta",
+    "mod_jk child workerEnv in error state epsilonepsilon"
+  ]
+}

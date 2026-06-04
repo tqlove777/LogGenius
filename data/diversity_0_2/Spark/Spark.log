@@ -1,0 +1,1536 @@
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.1: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.2: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.2: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.2: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.2: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.2: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.2: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.3: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.3: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.3: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.3: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.3: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.3: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.4: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.4: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.4: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.4: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.4: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.4: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.5: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.5: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.5: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.5: Committed
+17/06/09 20:10:57 INFO mapred.SparkHadoopMapRedUtil: 10.0.0.5: Committed
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.1 stored as bytes in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.2 stored as bytes in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.2 stored as bytes in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.2 stored as bytes in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.2 stored as bytes in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.2 stored as bytes in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.2 stored as bytes in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.3 stored as bytes in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.3 stored as bytes in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.3 stored as bytes in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.3 stored as bytes in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.3 stored as bytes in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.3 stored as bytes in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.4 stored as bytes in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.4 stored as bytes in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.4 stored as bytes in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.4 stored as bytes in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.4 stored as bytes in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.4 stored as bytes in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.5 stored as bytes in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.5 stored as bytes in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.5 stored as bytes in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.5 stored as bytes in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:45 INFO storage.MemoryStore: Block 10.0.0.5 stored as bytes in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.1 stored as values in memory (estimated size 11.0.0.1, free 12.0.0.1)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.2 stored as values in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.2 stored as values in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.2 stored as values in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.2 stored as values in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.2 stored as values in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.2 stored as values in memory (estimated size 11.0.0.2, free 12.0.0.2)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.3 stored as values in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.3 stored as values in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.3 stored as values in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.3 stored as values in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.3 stored as values in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.3 stored as values in memory (estimated size 11.0.0.3, free 12.0.0.3)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.4 stored as values in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.4 stored as values in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.4 stored as values in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.4 stored as values in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.4 stored as values in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.4 stored as values in memory (estimated size 11.0.0.4, free 12.0.0.4)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.5 stored as values in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.5 stored as values in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.5 stored as values in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.5 stored as values in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:46 INFO storage.MemoryStore: Block 10.0.0.5 stored as values in memory (estimated size 11.0.0.5, free 12.0.0.5)
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing modify acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.1
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.2
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.3
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.4
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.5
+17/06/09 20:10:40 INFO spark.SecurityManager: Changing view acls to: 10.0.0.5
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:42 INFO executor.CoarseGrainedExecutorBackend: Connecting to driver: spark://aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:41 INFO storage.DiskBlockManager: Created local directory at aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: File Output Committer Algorithm version is aaalpha
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:48 INFO executor.Executor: Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:52 INFO storage.BlockManager: Found block aaalpha locally
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:45 INFO executor.CoarseGrainedExecutorBackend: Got assigned task aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:46 INFO rdd.HadoopRDD: Input split: hdfs://aaalpha
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:41 INFO storage.MemoryStore: MemoryStore started with capacity aaalpha GB
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:46 INFO spark.CacheManager: Partition aaalpha not found, computing it
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Reading broadcast variable aaalpha took bbalpha ms
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:41 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://aaalpha]
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:45 INFO executor.Executor: Running task aaalpha in stage bbalpha (TID ccalpha)
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:57 INFO output.FileOutputCommitter: Saved output of task 'aaalpha' to hdfs://bbalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:42 INFO netty.NettyBlockTransferService: Server created on aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:45 INFO broadcast.TorrentBroadcast: Started reading broadcast variable aaalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO executor.Executor: Starting executor ID aaalpha on host bbalpha
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:42 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:41 INFO util.Utils: Successfully started service 'sparkExecutorActorSystem' on port aaalpha.
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha
+17/06/09 20:10:48 INFO python.PythonRunner: Times: total = aaalpha, boot = bbalpha, init = ccalpha, finish = ddalpha

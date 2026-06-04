@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Total disk: bbalpha GB, used: ccalpha GB",
+  "variants": [
+    "[instance: bravobravo] Total disk: charliecharlie GB, used: deltaalpha GB",
+    "[instance: gamma1] Total disk: 250 GB, used: 100 GB",
+    "[instance: node-5] Total disk: 500 GB, used: 320 GB",
+    "[instance: server-x] Total disk: 1024 GB, used: 512 GB"
+  ]
+}

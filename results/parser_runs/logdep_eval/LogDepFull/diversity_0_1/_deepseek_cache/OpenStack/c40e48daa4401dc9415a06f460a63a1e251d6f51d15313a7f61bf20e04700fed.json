@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Took bbalpha seconds to deallocate network for instance.",
+  "variants": [
+    "[instance: bbdelta] Took gammabeta seconds to deallocate network for instance.",
+    "[instance: ccgamma] Took epsilonchi seconds to deallocate network for instance.",
+    "[instance: ddzeta] Took etadelta seconds to deallocate network for instance.",
+    "[instance: eetheta] Took iotalambda seconds to deallocate network for instance."
+  ]
+}

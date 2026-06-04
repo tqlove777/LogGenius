@@ -1,0 +1,9 @@
+{
+  "seed": "DHCPREQUEST for aaalpha (bbalpha) from ccalpha via eth1: unknown lease ddalpha.",
+  "variants": [
+    "DHCPREQUEST for aabeta (bbbeta) from cbbeta via eth1: unknown lease ddbeta.",
+    "DHCPREQUEST for aagamma (bbgamma) from ccgamma via eth1: unknown lease ddgamma.",
+    "DHCPREQUEST for aadelta (bbdelta) from ccdelta via eth1: unknown lease dddelta.",
+    "DHCPREQUEST for aaepsilon (bbepsilon) from ccepsilon via eth1: unknown lease ddepsilon."
+  ]
+}

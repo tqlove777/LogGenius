@@ -1,0 +1,9 @@
+{
+  "seed": "ACTIVITY check resid: aaalpha, size=bbalpha",
+  "variants": [
+    "ACTIVITY check resid: xyz123, size=456789",
+    "ACTIVITY check resid: beta_01, size=1024",
+    "ACTIVITY check resid: gamma_9, size=32768",
+    "ACTIVITY check resid: delta_42, size=65536"
+  ]
+}

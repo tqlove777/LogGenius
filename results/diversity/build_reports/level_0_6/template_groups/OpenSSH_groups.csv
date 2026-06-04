@@ -1,0 +1,25 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+OpenSSH,0.6,0.6,E1,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Accepted password for <*> from <*> port <*> ssh2
+OpenSSH,0.6,0.6,E2,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Connection closed by <*> [preauth]
+OpenSSH,0.6,0.6,E3,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Did not receive identification string from <*>
+OpenSSH,0.6,0.6,E4,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Disconnecting: Too many authentication failures for <*> [preauth]
+OpenSSH,0.6,0.6,E6,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,error: Received disconnect from <*>: <*>: com.jcraft.jsch.JSchException: Auth fail [preauth]
+OpenSSH,0.6,0.6,E7,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,error: Received disconnect from <*>: <*>: No more user authentication methods available. [preauth]
+OpenSSH,0.6,0.6,E8,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Failed none for invalid user <*> from <*> port <*> ssh2
+OpenSSH,0.6,0.6,E9,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Failed password for <*> from <*> port <*> ssh2
+OpenSSH,0.6,0.6,E10,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Failed password for invalid user <*> from <*> port <*> ssh2
+OpenSSH,0.6,0.6,E12,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,input_userauth_request: invalid user <*> [preauth]
+OpenSSH,0.6,0.6,E13,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Invalid user <*> from <*>
+OpenSSH,0.6,0.6,E14,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,4,message repeated <*> times: [ Failed password for <*> from <*> port <*>]
+OpenSSH,0.6,0.6,E15,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,4,PAM <*> more authentication failure; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*>
+OpenSSH,0.6,0.6,E16,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,4,PAM <*> more authentication failures; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*>
+OpenSSH,0.6,0.6,E17,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,5,PAM <*> more authentication failures; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*> user=<*>
+OpenSSH,0.6,0.6,E18,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,PAM service(sshd) ignoring max retries; <*> > <*>
+OpenSSH,0.6,0.6,E19,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,pam_unix(sshd:auth): authentication failure; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*>
+OpenSSH,0.6,0.6,E20,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,4,pam_unix(sshd:auth): authentication failure; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*> user=<*>
+OpenSSH,0.6,0.6,E22,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,pam_unix(sshd:session): session closed for user <*>
+OpenSSH,0.6,0.6,E23,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,pam_unix(sshd:session): session opened for user <*> by (uid=<*>)
+OpenSSH,0.6,0.6,E24,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Received disconnect from <*>: <*>: Bye Bye [preauth]
+OpenSSH,0.6,0.6,E25,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Received disconnect from <*>: <*>: Closed due to user request. [preauth]
+OpenSSH,0.6,0.6,E26,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Received disconnect from <*>: <*>: disconnected by user
+OpenSSH,0.6,0.6,E27,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!

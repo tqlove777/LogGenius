@@ -1,0 +1,14 @@
+<*> Served block <*> to <*> 64
+<*> Starting thread to transfer block <*> to <*> 64
+<*> Got exception while serving <*> to <*> 64
+BLOCK* ask <*> to delete <*> 64
+BLOCK* ask <*> to replicate <*> to datanode ( s ) <*> 64
+BLOCK* NameSystem allocateBlock <*> 64
+Received block <*> of size <*> from <*> 64
+Received block <*> src <*> dest <*> of size <*> 64
+Receiving block <*> src <*> dest <*> 64
+Verification succeeded for <*> 64
+BLOCK* NameSystem addStoredBlock blockMap updated <*> is added to <*> size <*> 64
+BLOCK* NameSystem delete <*> is added to invalidSet of <*> 64
+Deleting block <*> file <*> 64
+PacketResponder <*> for block <*> terminating 64

@@ -1,0 +1,9 @@
+{
+  "seed": "[client aaalpha] Directory index forbidden by rule: bbalpha",
+  "variants": [
+    "[client bbbeta] Directory index forbidden by rule: ccgamma",
+    "[client dddelta] Directory index forbidden by rule: eedelta",
+    "[client ffepsilon] Directory index forbidden by rule: ggzeta",
+    "[client hheta] Directory index forbidden by rule: iitheta"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "getTodaySportData mStepsRecordManager=aaalpha",
+  "variants": [
+    "getTodaySportData mStepsRecordManager=bbbeta",
+    "getTodaySportData mStepsRecordManager=ccgamma",
+    "getTodaySportData mStepsRecordManager=dddelta",
+    "getTodaySportData mStepsRecordManager=eeepsilon"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "Destroying surface Surface(name=aaalpha) called by bbalpha",
+  "variants": [
+    "Destroying surface Surface(name=bbbeta) called by ccdelta",
+    "Destroying surface Surface(name=gggamma) called by hhepsilon",
+    "Destroying surface Surface(name=xxzeta) called by yztheta",
+    "Destroying surface Surface(name=ppeeta) called by rrkappa"
+  ]
+}

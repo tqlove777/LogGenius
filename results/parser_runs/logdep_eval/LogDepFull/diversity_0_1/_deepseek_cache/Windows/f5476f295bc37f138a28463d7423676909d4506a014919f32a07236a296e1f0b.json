@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha Performing bbalpha operations; ccalpha are not lock/unlock and follow:",
+  "variants": [
+    "aaalpha Performing bb001 operations; ccalpha are not lock/unlock and follow:",
+    "aaalpha Performing bb_ops operations; ccalpha are not lock/unlock and follow:",
+    "aaalpha Performing bb-xyz operations; ccalpha are not lock/unlock and follow:",
+    "aaalpha Performing bbtest operations; ccalpha are not lock/unlock and follow:"
+  ]
+}

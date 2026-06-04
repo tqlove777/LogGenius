@@ -1,0 +1,108 @@
+﻿*** register callback for <*> 64
+*** unregister callback for <*> 128
+HSM stayAwake <*> uid <*> pid <*> 64
+PhoneIntfMgr getDataEnabled subId = <*> phoneId = <*> 64
+PhoneIntfMgr getDataEnabled subId = <*> retVal = <*> 64
+<*> cannot be cast to <*> Token 64
+<*> Must execute in UI 64
+acquire lock = <*> flags = <*> tag = <*> name = <*> ws = <*> uid = <*> pid = <*> 64
+ACTION BATTERY CHANGED AMP <*> Volt <*> 64
+ACTION BATTERY CHANGED pluggedType <*> 64
+ACTIVITY check resid <*> size = <*> 64
+ActivityManagerService attachApplication callingPid = <*> 64
+ActivityRecord info ActivityInfo <*> euid <*> 64
+addNotification key = <*> | <*> | <*> | <*> | <*> 64
+animateCollapsePanels flags = <*> force = <*> delayed = <*> mExpandedVisible = <*> 64
+Animating brightness target = <*> rate = <*> 64
+Application requested orientation <*> got rotation <*> which has compatible metrics 64
+applyOptionsLocked Unknown animationType = <*> 64
+ApStaDisabledState what = <*> 64
+Bad activity token <*> 64
+battery changed pluggedType <*> 64
+cancelNotification cancelNotificationLocked callingUid = <*> callingPid = <*> 64
+cancelNotification index <*> 64
+cancelNotificationLocked called tell the app reason = <*> 64
+cancelNotificationLocked remove = <*> 64
+cancelNotificationLocked <*> | <*> | <*> | <*> | <*> 64
+cancelNotificationWithTag pid <*> uid = <*> tag = <*> pkg = <*> id = <*> 64
+cancelPeek <*> 64
+ChargingSpeed Wattage <*> ST <*> > <*> 64
+cleanUpApplicationRecord <*> 64
+cleanUpApplicationRecordLocked pid <*> restart <*> 64
+cleanUpApplicationRecordLocked reset pid <*> euid <*> 64
+DefaultState what = <*> 64
+Destroying surface Surface ( name = <*> ) called by <*> 64
+enqueueNotificationInternal n getKey = <*> 64
+flingToHeight vel = <*> expand = <*> target = <*> collapseSpeedUpFactor = <*> expandBecauseOfFalsing = <*> 64
+getAllCellInfo is blocked by permission manager callingPackage = <*> 64
+getCellLocation is blocked by permission manager uid <*> pid <*> 64
+getDevicesForStream streamType <*> 64
+getLastAudibleStreamVolume treamType <*> 64
+getNeighboringCellInfo calling app is <*> 64
+getRecentTasks num = <*> flags = <*> totalTasks = <*> 64
+getRecentTasks topActivity = ComponentInfo <*> 64
+getRunningAppProcesses caller <*> does not hold REAL GET TASKS limiting output 64
+getStreamVolume treamType <*> 64
+getTasks caller <*> does not hold REAL GET TASKS limiting output 64
+HBM brightnessIn = <*> 64
+HBM brightnessOut = <*> 64
+interceptKeyBeforeQueueing key <*> result <*> 64
+interceptKeyTq keycode = <*> interactive = <*> keyguardActive = <*> policyFlags = <*> down <*> canceled <*> 64
+isSimPinSecure mSimDatas is <*> or empty 64
+Killing <*> ( adj <*> ) empty for <*> 64
+makeExpandedInvisible mExpandedVisible = <*> 64
+Marking notification as seen <*> | <*> | <*> | <*> | <*> 64
+mVisiblity getValue is <*> 64
+new Process app = ProcessRecord <*> name <*> qzone euid <*> 64
+notifyUiVisibilityChanged vis = <*> SystemUiVisibility = <*> 64
+onReceive action <*> 64
+onTouchEvent <*> x = <*> y = <*> 64
+onTrackingStopped <*> 64
+overlapAmount <*> previousNotificationEnd <*> newYTranslation <*> location <*> i <*> getTopPadding <*> getLocationOnScreen () <*> 64
+Pid <*> MediaPlayer destructor 64
+playSoundEffect effectType <*> 64
+Process <*> qzone ( pid <*> ) has died 64
+received broadcast <*> 64
+RefreshBatteryInfo isBatteryLow <*> 64
+release lock = <*> flg = <*> tag = <*> name = <*> ws = <*> uid = <*> pid = <*> 64
+remove ( PendingIntent <*> PendingIntentRecord <*> broadcastIntent ) changed bounds rebatching 64
+removeNotification <*> | <*> | <*> | <*> | <*> 64
+rotationForOrientationLw ( orient = <*> last = <*> ) user = <*> USER ROTATION LOCKED 64
+scheduleTimeTickEvent triggerAtTime = <*> 64
+Scheduling restart of crashed service <*> in <*> 64
+Screen frozen for <*> due to Window <*> u0 <*> 64
+sending alarm Alarm <*> type <*> when <*> PendingIntent <*> PendingIntentRecord <*> broadcastIntent repeatInterval = <*> listenerTag = <*> 64
+sending alarm Alarm <*> type <*> when <*> PendingIntent <*> PendingIntentRecord <*> android broadcastIntent repeatInterval = <*> listenerTag = time tick 64
+Sending non protected broadcast <*> from system <*> pkg <*> 64
+setDataSource ( <*> ) 64
+setLightsOn ( <*> ) 64
+setSpeakerphoneOn on <*> 128
+setWiredDeviceConnectionState type <*> state <*> 64
+shouldBlockLocation ret <*> 64
+Skipping AppWindowToken <*> token = Token <*> ActivityRecord <*> u0 <*> going to hide 64
+Skipping withExcluded <*> tr intent Intent act = <*> dat = <*> flg = <*> cmp = <*> ( has extras ) 64
+Skipping withExcluded <*> tr intent Intent act = <*> dat = <*> typ = <*> flg = <*> cmp = <*> ( has extras ) 64
+Skipping withExcluded <*> tr intent Intent act = <*> flg = <*> cmp = <*> ( has extras ) 64
+Skipping withExcluded <*> tr intent Intent flg = <*> cmp = <*> ( has extras ) 64
+Skipping withExcluded <*> tr intent Intent flg = <*> cmp = <*> bnds = <*> 64
+Start dump calling from pid = <*> uid = <*> 64
+Start proc <*> for service <*> 64
+START u0 act = <*> cat = <*> flg = <*> cmp = <*> bnds = <*> from uid <*> on display <*> 64
+START u0 act = <*> flg = <*> cmp = <*> ( has extras ) from uid <*> on display <*> 64
+START u0 flg = <*> cmp = <*> ( has extras ) from uid <*> on display <*> 64
+startActivity called from non Activity context forcing Intent FLAG ACTIVITY NEW TASK for Intent flg = <*> cmp = <*> ( has extras ) 64
+state clipTopAmount <*> i <*> 64
+stopWifiDisplayScanLocked mWifiDisplayScanRequestCount = <*> 64
+stopWifiDisplayScanLocked record mWifiDisplayScanRequested = <*> 64
+Unable to start service Intent act = <*> cmp = <*> U = <*> not found 64
+updateChargingLocked charging = <*> 64
+updateClipping isOverlap <*> getTopPadding = <*> Translation = <*> 64
+updateDimmedActivatedHideSensitive overlap <*> 64
+updateIsPoweredLocked wasPowered = <*> mIsPowered = <*> oldPlugType = <*> mPlugType = <*> mBatteryLevel = <*> 64
+updateLightsLocked mInCall = <*> mScreenOn = <*> ledNotification == null false 64
+updateLightsLocked mInCall = <*> mScreenOn = <*> ledNotification == null true 64
+updateNotificationShade total = <*> active = <*> 64
+userActivityNoUpdateLocked eventTime = <*> event = <*> flags = <*> uid = <*> 64
+visible is <*> 64
+visible is <*> gt <*> 64
+

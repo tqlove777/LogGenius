@@ -1,0 +1,9 @@
+{
+  "seed": "Animating brightness: target=aaalpha, rate=bbalpha",
+  "variants": [
+    "Animating brightness: target=gamma, rate=delta",
+    "Animating brightness: target=beta, rate=epsilon",
+    "Animating brightness: target=zeta, rate=eta",
+    "Animating brightness: target=theta, rate=iota"
+  ]
+}

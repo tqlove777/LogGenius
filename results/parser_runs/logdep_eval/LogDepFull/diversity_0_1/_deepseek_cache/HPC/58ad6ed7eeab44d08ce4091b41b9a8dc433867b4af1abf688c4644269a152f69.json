@@ -1,0 +1,9 @@
+{
+  "seed": "ClusterFileSystem: ServerFileSystem domain aaalpha is no longer served by node node-bbalpha",
+  "variants": [
+    "ClusterFileSystem: ServerFileSystem domain bbdelta is no longer served by node node-ccgamma",
+    "ClusterFileSystem: ServerFileSystem domain gammabeta is no longer served by node node-epsilon",
+    "ClusterFileSystem: ServerFileSystem domain deltazeta is no longer served by node node-etaomega",
+    "ClusterFileSystem: ServerFileSystem domain theta is no longer served by node node-iota"
+  ]
+}

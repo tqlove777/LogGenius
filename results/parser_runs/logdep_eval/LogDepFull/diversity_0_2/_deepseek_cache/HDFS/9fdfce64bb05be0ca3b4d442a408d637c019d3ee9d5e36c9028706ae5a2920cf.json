@@ -1,0 +1,9 @@
+{
+  "seed": "PacketResponder aaalpha for block bbalpha terminating",
+  "variants": [
+    "PacketResponder bbbrv for block bbbeta terminating",
+    "PacketResponder cccgamma for block cccdelta terminating",
+    "PacketResponder dddecho for block dddecho terminating",
+    "PacketResponder eeezulu for block eeezulu terminating"
+  ]
+}

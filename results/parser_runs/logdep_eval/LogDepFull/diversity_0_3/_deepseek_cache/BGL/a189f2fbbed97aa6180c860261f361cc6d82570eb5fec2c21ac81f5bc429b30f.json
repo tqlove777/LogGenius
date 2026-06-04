@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: failed to read message prefix on control stream (CioStream socket to aaalpha:bbalpha",
+  "variants": [
+    "ciod: failed to read message prefix on control stream (CioStream socket to betabeta:gammagamma)",
+    "ciod: failed to read message prefix on control stream (CioStream socket to deltadelta:epsilonepsilon)",
+    "ciod: failed to read message prefix on control stream (CioStream socket to zetazeta:etatheta)",
+    "ciod: failed to read message prefix on control stream (CioStream socket to iotaiota:kappakappa)"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error creating node map from file aaalpha: Block device required",
+  "variants": [
+    "ciod: Error creating node map from file bbbeta: Block device required",
+    "ciod: Error creating node map from file gammagamma: Block device required",
+    "ciod: Error creating node map from file deltadelta: Block device required",
+    "ciod: Error creating node map from file epsilonepsilon: Block device required"
+  ]
+}

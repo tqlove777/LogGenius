@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error loading aaalpha: invalid or missing program image, Exec format error",
+  "variants": [
+    "ciod: Error loading bbdelta: invalid or missing program image, Exec format error",
+    "ciod: Error loading gammabeta: invalid or missing program image, Exec format error",
+    "ciod: Error loading epsilongamma: invalid or missing program image, Exec format error",
+    "ciod: Error loading zetaomega: invalid or missing program image, Exec format error"
+  ]
+}

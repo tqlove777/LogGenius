@@ -1,0 +1,9 @@
+{
+  "seed": "CPU aaalpha irqstacks, hard=bbalpha soft=ccalpha",
+  "variants": [
+    "CPU aaalpha irqstacks, hard=bbbeta soft=ccbeta",
+    "CPU aaalpa irqstacks, hard=bbgamma soft=ccgamma",
+    "CPU aaalqa irqstacks, hard=bbdelta soft=ccdelta",
+    "CPU aaalra irqstacks, hard=bbepsilon soft=ccepsilon"
+  ]
+}

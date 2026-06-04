@@ -1,0 +1,38 @@
+******* GOODBYE <*> ******** 64
+Accepted socket connection from <*> 64
+autopurge purgeInterval set to <*> 64
+autopurge snapRetainCount set to <*> 64
+Cannot open channel to <*> at election address <*> 64
+Client attempting to establish new session at <*> 64
+Client attempting to renew session <*> at <*> 64
+Closed socket connection for client <*> ( no session established for client ) 64
+Connection broken for id <*> my id = <*> error = 64
+Established session <*> with negotiated timeout <*> for client <*> 64
+First is <*> 64
+Follower sid <*> info <*> QuorumServer <*> 64
+FOLLOWING LEADER ELECTION TOOK <*> 64
+Got user level KeeperException when processing sessionid <*> type create cxid <*> zxid <*> txntype <*> reqpath <*> Error Path <*> Error KeeperErrorCode = NodeExists for <*> 64
+Have quorum of supporters starting up and setting last processed zxid <*> 64
+Have smaller server identifier so dropping the connection ( <*> ) 64
+maxSessionTimeout set to <*> 64
+minSessionTimeout set to <*> 64
+My election bind port <*> 64
+New election My id = <*> proposed zxid = <*> 64
+Notification time out <*> 64
+Notification <*> ( n leader ) <*> ( n zxid ) <*> ( n round ) FOLLOWING ( n state ) <*> ( n sid ) <*> ( n peerEPoch ) FOLLOWING ( my state ) 64
+Notification <*> ( n leader ) <*> ( n zxid ) <*> ( n round ) FOLLOWING ( n state ) <*> ( n sid ) <*> ( n peerEPoch ) LEADING ( my state ) 64
+Notification <*> ( n leader ) <*> ( n zxid ) <*> ( n round ) LEADING ( n state ) <*> ( n sid ) <*> ( n peerEPoch ) LOOKING ( my state ) 64
+Notification <*> ( n leader ) <*> ( n zxid ) <*> ( n round ) LOOKING ( n state ) <*> ( n sid ) <*> ( n peerEPoch ) FOLLOWING ( my state ) 64
+Notification <*> ( n leader ) <*> ( n zxid ) <*> ( n round ) LOOKING ( n state ) <*> ( n sid ) <*> ( n peerEPoch ) LEADING ( my state ) 64
+Notification <*> ( n leader ) <*> ( n zxid ) <*> ( n round ) LOOKING ( n state ) <*> ( n sid ) <*> ( n peerEPoch ) LOOKING ( my state ) 64
+Processed session termination for sessionid <*> 64
+Reading snapshot <*> 64
+Received connection request <*> 64
+Revalidating client <*> 64
+Server environment <*> 64
+Snapshotting <*> to <*> 64
+tickTime set to <*> 64
+Closed socket connection for client <*> which had sessionid <*> 64
+Connection request from old client <*> will be dropped if server is in r o mode 64
+Exception causing close of session <*> due to <*> ZooKeeperServer not running 64
+Expiring session <*> timeout of <*> exceeded 64

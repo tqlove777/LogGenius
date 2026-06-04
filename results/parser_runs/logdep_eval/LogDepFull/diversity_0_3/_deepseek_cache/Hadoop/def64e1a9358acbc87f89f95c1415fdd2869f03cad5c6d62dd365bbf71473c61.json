@@ -1,0 +1,9 @@
+{
+  "seed": "Failed to renew lease for [aaalpha] for bbalpha seconds. Will retry shortly ...",
+  "variants": [
+    "Failed to renew lease for [bravo] for charlie seconds. Will retry shortly ...",
+    "Failed to renew lease for [delta1] for echo2 seconds. Will retry shortly ...",
+    "Failed to renew lease for [foxtrot-3] for golf4 seconds. Will retry shortly ...",
+    "Failed to renew lease for [hotel5] for india6 seconds. Will retry shortly ..."
+  ]
+}

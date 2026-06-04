@@ -1,0 +1,9 @@
+{
+  "seed": "CPU: Intel Pentium III (Coppermine) stepping aaalpha",
+  "variants": [
+    "CPU: Intel Pentium III (Coppermine) stepping 01",
+    "CPU: Intel Pentium III (Coppermine) stepping 6b",
+    "CPU: Intel Pentium III (Coppermine) stepping 2a",
+    "CPU: Intel Pentium III (Coppermine) stepping 09"
+  ]
+}

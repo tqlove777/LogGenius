@@ -1,0 +1,9 @@
+{
+  "seed": "ChargingSpeed Wattage: aaalpha ST: bbalpha --> ccalpha",
+  "variants": [
+    "ChargingSpeed Wattage: delta1 ST: gamma2 --> epsilon3",
+    "ChargingSpeed Wattage: xyz ST: 123abc --> 456def",
+    "ChargingSpeed Wattage: host1 ST: node2 --> port3",
+    "ChargingSpeed Wattage: sessionX ST: blockY --> valueZ"
+  ]
+}

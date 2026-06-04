@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha error : Could not connect through proxy ccalpha:ddalpha - Proxy server cannot establish a connection with the target, status code eealpha",
+  "variants": [
+    "aaalpha:bbalpha error : Could not connect through proxy ccalpha:ddalpha - Proxy server cannot establish a connection with the target, status code eealpha",
+    "aabeta:bbbeta error : Could not connect through proxy ccbeta:ddbeta - Proxy server cannot establish a connection with the target, status code eebeta",
+    "aagamma:bbgamma error : Could not connect through proxy ccgamma:ddgamma - Proxy server cannot establish a connection with the target, status code eegamma",
+    "aadelta:bbdelta error : Could not connect through proxy ccdelta:dddelta - Proxy server cannot establish a connection with the target, status code eedelta"
+  ]
+}

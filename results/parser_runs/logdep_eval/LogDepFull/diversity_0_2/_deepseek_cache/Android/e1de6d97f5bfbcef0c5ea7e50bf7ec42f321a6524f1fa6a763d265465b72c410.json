@@ -1,0 +1,9 @@
+{
+  "seed": "cancelNotificationLocked called,tell the app,reason = aaalpha",
+  "variants": [
+    "cancelNotificationLocked called,tell the app,reason = betabeta",
+    "cancelNotificationLocked called,tell the app,reason = gammagamma",
+    "cancelNotificationLocked called,tell the app,reason = deltadelta",
+    "cancelNotificationLocked called,tell the app,reason = epsilonepsilon"
+  ]
+}

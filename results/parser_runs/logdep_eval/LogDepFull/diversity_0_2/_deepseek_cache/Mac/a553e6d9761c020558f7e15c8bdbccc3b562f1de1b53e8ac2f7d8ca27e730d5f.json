@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha:ccalpha ERROR: ddalpha: timed out after eealpha (ffalpha ggalpha); mMajorChangePending=hhalpha",
+  "variants": [
+    "aaa1:bbb1:ccc1 ERROR: ddd1: timed out after eee1 (fff1 ggg1); mMajorChangePending=hhh1",
+    "aaa2:bbb2:ccc2 ERROR: ddd2: timed out after eee2 (fff2 ggg2); mMajorChangePending=hhh2",
+    "aaa3:bbb3:ccc3 ERROR: ddd3: timed out after eee3 (fff3 ggg3); mMajorChangePending=hhh3",
+    "aaa4:bbb4:ccc4 ERROR: ddd4: timed out after eee4 (fff4 ggg4); mMajorChangePending=hhh4"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] VM Resumed (Lifecycle Event)",
+  "variants": [
+    "[instance: bbbeta] VM Resumed (Lifecycle Event)",
+    "[instance: ccgamma] VM Resumed (Lifecycle Event)",
+    "[instance: dddelta] VM Resumed (Lifecycle Event)",
+    "[instance: eeepsilon] VM Resumed (Lifecycle Event)"
+  ]
+}

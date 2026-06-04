@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Total vcpu: bbalpha VCPU, used: ccalpha VCPU",
+  "variants": [
+    "[instance: dddelta] Total vcpu: eepsilon VCPU, used: ffzeta VCPU",
+    "[instance: ggeta] Total vcpu: hhtheta VCPU, used: iiota VCPU",
+    "[instance: jjkappa] Total vcpu: kklambda VCPU, used: mmmu VCPU",
+    "[instance: nnnu] Total vcpu: ooxi VCPU, used: ppomicron VCPU"
+  ]
+}

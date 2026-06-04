@@ -1,0 +1,9 @@
+{
+  "seed": "cancelNotificationWithTag pid aaalpha,uid = bbalpha,tag = ccalpha,pkg =ddalpha,id =eealpha",
+  "variants": [
+    "cancelNotificationWithTag pid xyz123,uid = user456,tag = tag789,pkg =app1,id =abc001",
+    "cancelNotificationWithTag pid pid_001,uid = admin_1,tag = notif_tag_2,pkg =com.example,id =id_999",
+    "cancelNotificationWithTag pid 98765,uid = test_user,tag = alert_tag_0,pkg =sample.pkg,id =task_123",
+    "cancelNotificationWithTag pid proc_abc,uid = user_xyz,tag = tag_alpha,pkg =my.app,id =event_77"
+  ]
+}

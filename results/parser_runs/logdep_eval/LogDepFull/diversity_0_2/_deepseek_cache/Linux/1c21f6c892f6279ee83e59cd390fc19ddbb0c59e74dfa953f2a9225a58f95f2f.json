@@ -1,0 +1,9 @@
+{
+  "seed": "authentication failure; logname= uid=aaalpha euid=bbalpha tty=NODEVssh ruser= rhost=ccalpha user=test",
+  "variants": [
+    "authentication failure; logname= uid=admin euid=admin tty=NODEVssh ruser= rhost=192.168.1.10 user=admin",
+    "authentication failure; logname= uid=user01 euid=user01 tty=NODEVssh ruser= rhost=10.0.0.5 user=guest",
+    "authentication failure; logname= uid=root euid=root tty=NODEVssh ruser= rhost=172.16.0.100 user=testuser",
+    "authentication failure; logname= uid=temp euid=temp tty=NODEVssh ruser= rhost=203.0.113.50 user=operator"
+  ]
+}

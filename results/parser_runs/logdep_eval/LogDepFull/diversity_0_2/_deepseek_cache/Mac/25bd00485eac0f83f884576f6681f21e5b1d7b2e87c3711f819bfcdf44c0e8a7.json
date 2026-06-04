@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha:ccalpha : Discoverable mode changed to Off",
+  "variants": [
+    "aaalpha:bbalpha:ccalpha : Discoverable mode changed to On",
+    "bbbeta:ccbeta:ddbeta : Discoverable mode changed to Off",
+    "aalpha:bbeta:gammax : Discoverable mode changed to On",
+    "delta:epsilon:zeta : Discoverable mode changed to Off"
+  ]
+}

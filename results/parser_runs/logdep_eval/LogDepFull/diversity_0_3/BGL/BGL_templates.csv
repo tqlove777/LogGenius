@@ -1,0 +1,75 @@
+﻿<*> ddr error ( s ) detected and corrected on rank <*> symbol <*> over <*> seconds 64
+<*> ddr errors ( s ) detected and corrected on rank <*> symbol <*> bit <*> 64
+<*> double hummer alignment exceptions 64
+<*> floating point alignment exceptions 64
+<*> L3 EDRAM error ( s )( dcr <*> ) detected and corrected 64
+<*> L3 EDRAM error ( s )( dcr <*> ) detected and corrected over <*> seconds 64
+<*> microseconds spent in the rbs signal handler during <*> calls <*> microseconds was the maximum time for a single instance of a correctable ddr 64
+<*> torus sender z retransmission error ( s )( dcr <*> ) detected and corrected over <*> seconds 64
+<*> total interrupts <*> critical input interrupts <*> microseconds total spent on critical input interrupts <*> microseconds max time in a critical input interrupt 64
+<*> tree receiver <*> in re synch state event ( s )( dcr <*> ) detected 64
+<*> tree receiver <*> in re synch state event ( s )( dcr <*> ) detected over <*> seconds 64
+CE sym <*> at <*> mask <*> 64
+ciod cpu <*> at treeaddr <*> sent unrecognized message <*> 64
+ciod Error creating node map from file <*> Permission denied 64
+ciod Error loading <*> invalid or missing program image Exec format error 64
+ciod Error loading <*> invalid or missing program image Permission denied 64
+ciod Error loading <*> program image too big <*> > <*> 64
+ciod Error loading <*> invalid or missing program image No such file or directory 64
+ciod Error reading message prefix after LOAD MESSAGE on CioStream socket to <*> Link has been severed 64
+ciod Error reading message prefix on CioStream socket to <*> Connection timed out 64
+core configuration register <*> 64
+critical input interrupt enable <*> 64
+data address <*> 64
+dbcr0 = <*> dbsr = <*> ccr0 = <*> 64
+debug interrupt enable <*> 64
+exception syndrome register <*> 64
+floating point instr enabled <*> 64
+floating pt ex mode <*> enable <*> 64
+fpr29 = <*> 64
+generating core <*> 64
+guaranteed data cache block touch <*> 64
+guaranteed instruction cache block touch <*> 64
+iar <*> dear <*> 64
+Ido chip status changed <*> ip = <*> v = <*> t = <*> status = M <*> 64
+idoproxydb hit ASSERT condition ASSERT expression = <*> Source file = idotransportmgr cpp Source line = <*> Function = int IdoTransportMgr SendPacket ( IdoUdpMgr* BglCtlPavTrace* ) 64
+instruction address space <*> 64
+instruction address <*> 64
+lr <*> cr <*> xer <*> ctr <*> 64
+Lustre mount FAILED <*> block id location 64
+Lustre mount FAILED <*> point <*> 64
+MACHINE CHECK DCR read timeout ( mc = <*> iar <*> lr <*> ) 64
+machine state register <*> 64
+Machine State Register <*> 64
+New ido chip inserted into the database <*> ip = <*> v = <*> t = <*> 64
+NFS Mount failed on <*> slept <*> seconds retrying ( <*> ) 64
+Node card VPD check <*> node in processor card slot <*> do not match VPD ecid <*> found <*> 64
+PrepareForService shutting down Node card ( mLctn ( <*> ) mCardSernum ( <*> ) mLp ( <*> ) mIp ( <*> ) mType ( <*> )) as part of Service Action <*> 64
+PrepareForService shutting down NodeCard ( mLctn ( <*> ) mCardSernum ( <*> ) mLp ( <*> ) mIp ( <*> ) mType ( <*> )) as part of Service Action <*> 64
+program interrupt trap instruction <*> 64
+r24 = <*> r25 = <*> r26 = <*> r27 = <*> 64
+rts <*> link training failed wanted <*> got <*> 64
+rts kernel terminated for reason <*> 64
+rts kernel terminated for reason <*> bad message header invalid cpu type = <*> cpu = <*> index = <*> total = <*> 64
+size of scratchpad portion of L3 <*> ( <*> ) 64
+store operation <*> 64
+total of <*> ddr error ( s ) detected and corrected 64
+total of <*> ddr error ( s ) detected and corrected over <*> seconds 64
+<*> torus receiver <*> input pipe error ( s )( dcr <*> ) detected and corrected 192
+<*> 960
+ciod <*> 128
+ciod Error creating node map from file <*> 192
+ciod failed to read message prefix on control stream ( CioStream socket to <*> 64
+ciod generated <*> core files for program <*> 64
+ciod LOGIN chdir ( <*> ) failed <*> error 64
+ciod LOGIN chdir ( <*> ) failed No such file or directory 64
+ciod Message code <*> is not <*> or <*> 64
+ciod Missing or invalid fields on line <*> of node map file <*> 64
+ciod Received signal <*> code = <*> errno = <*> address = <*> 64
+critical input interrupt ( unit = <*> bit = <*> ) warning for torus <*> wire 128
+critical input interrupt ( unit = <*> bit = <*> ) warning for <*> wire suppressing further interrupts of same type 128
+data store interrupt caused by <*> 128
+program interrupt <*> 256
+ciod Error reading message prefix on CioStream socket to <*> 128
+problem state ( <*> = sup <*> = usr ) <*> 64
+

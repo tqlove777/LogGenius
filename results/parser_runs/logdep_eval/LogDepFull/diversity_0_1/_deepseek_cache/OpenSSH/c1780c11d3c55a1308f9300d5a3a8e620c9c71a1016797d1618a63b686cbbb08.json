@@ -1,0 +1,9 @@
+{
+  "seed": "error: Received disconnect from aaalpha: bbalpha: com.jcraft.jsch.JSchException: Auth fail [preauth]",
+  "variants": [
+    "error: Received disconnect from node-01: user1: com.jcraft.jsch.JSchException: Auth fail [preauth]",
+    "error: Received disconnect from 192.168.1.100: admin: com.jcraft.jsch.JSchException: Auth fail [preauth]",
+    "error: Received disconnect from server-xyz: jdoe: com.jcraft.jsch.JSchException: Auth fail [preauth]",
+    "error: Received disconnect from host-42: testuser: com.jcraft.jsch.JSchException: Auth fail [preauth]"
+  ]
+}

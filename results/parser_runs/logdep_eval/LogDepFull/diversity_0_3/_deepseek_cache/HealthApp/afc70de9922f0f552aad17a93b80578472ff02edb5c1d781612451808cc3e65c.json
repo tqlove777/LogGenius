@@ -1,0 +1,9 @@
+{
+  "seed": "insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = aaalpha,errorMessage = ERR_DATA_INSERT",
+  "variants": [
+    "insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = beta003,errorMessage = ERR_DATA_INSERT",
+    "insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = gamma7x,errorMessage = ERR_DATA_INSERT",
+    "insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = delta99,errorMessage = ERR_DATA_INSERT",
+    "insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = epsilon12,errorMessage = ERR_DATA_INSERT"
+  ]
+}

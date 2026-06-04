@@ -1,0 +1,9 @@
+{
+  "seed": "Default file system [hdfs://aaalpha:bbalpha]",
+  "variants": [
+    "Default file system [hdfs://bravo1:charlie2]",
+    "Default file system [hdfs://delta3:echo4]",
+    "Default file system [hdfs://foxtrot5:golf6]",
+    "Default file system [hdfs://hotel7:india8]"
+  ]
+}

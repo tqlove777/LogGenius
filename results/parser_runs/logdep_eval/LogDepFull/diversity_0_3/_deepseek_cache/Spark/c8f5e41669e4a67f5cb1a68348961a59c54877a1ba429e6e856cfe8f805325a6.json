@@ -1,0 +1,9 @@
+{
+  "seed": "MemoryStore started with capacity aaalpha GB",
+  "variants": [
+    "MemoryStore started with capacity bravo 256 GB",
+    "MemoryStore started with capacity charlie 128 GB",
+    "MemoryStore started with capacity delta 512 GB",
+    "MemoryStore started with capacity echo 64 GB"
+  ]
+}

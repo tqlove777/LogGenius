@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* NameSystem.allocateBlock: aaalpha bbalpha",
+  "variants": [
+    "BLOCK* NameSystem.allocateBlock: user_1234 session_alpha",
+    "BLOCK* NameSystem.allocateBlock: node_07 block_id_xyz",
+    "BLOCK* NameSystem.allocateBlock: 10.0.0.5 port_8080",
+    "BLOCK* NameSystem.allocateBlock: master_01 storage_2"
+  ]
+}

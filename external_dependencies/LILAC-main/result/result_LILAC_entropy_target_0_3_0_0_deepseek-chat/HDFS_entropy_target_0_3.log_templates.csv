@@ -1,0 +1,15 @@
+EventId,EventTemplate,Occurrences
+E1,<*> Served block <*> to <*>,64
+E2,<*> Starting thread to transfer block <*> to <*>,64
+E3,<*>:Got exception while serving <*> to <*>:,64
+E4,BLOCK* ask <*> to delete <*>,64
+E5,BLOCK* ask <*> to replicate <*> to datanode(s) <*>,64
+E6,BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to <*> size <*>,64
+E7,BLOCK* NameSystem.allocateBlock: <*>,64
+E8,BLOCK* NameSystem.delete: <*> is added to invalidSet of <*>,64
+E9,Deleting block <*> file <*>,64
+E10,PacketResponder <*> for block <*> terminating,64
+E11,Received block <*> of size <*> from <*>,64
+E12,Received block <*> src: <*> dest: <*> of size <*>,64
+E13,Receiving block <*> src: <*> dest: <*>,64
+E14,Verification succeeded for <*>,64

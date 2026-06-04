@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha TaskAttempt Transitioned from UNASSIGNED to ASSIGNED",
+  "variants": [
+    "aaalpha TaskAttempt Transitioned from UNASSIGNED to ASSIGNED",
+    "bbbbeta TaskAttempt Transitioned from PENDING to RUNNING",
+    "cccgama TaskAttempt Transitioned from UNASSIGNED to KILLED",
+    "dddelta TaskAttempt Transitioned from RUNNING to SUCCEEDED"
+  ]
+}

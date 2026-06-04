@@ -1,0 +1,9 @@
+{
+  "seed": "InsertEvent success begin:aaalpha end:bbalpha",
+  "variants": [
+    "InsertEvent success begin:gamma1 end:delta2",
+    "InsertEvent success begin:omegaX end:psiY",
+    "InsertEvent success begin:zetazero end:etazero",
+    "InsertEvent success begin:theta5 end:iota7"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "Assuming aaalpha system bus speed for PIO modes; override with idebus=xx",
+  "variants": [
+    "Assuming bbbeta system bus speed for PIO modes; override with idebus=yy",
+    "Assuming gammagamma system bus speed for PIO modes; override with idebus=zz",
+    "Assuming deltadelta system bus speed for PIO modes; override with idebus=ww",
+    "Assuming epsilonepsilon system bus speed for PIO modes; override with idebus=vv"
+  ]
+}

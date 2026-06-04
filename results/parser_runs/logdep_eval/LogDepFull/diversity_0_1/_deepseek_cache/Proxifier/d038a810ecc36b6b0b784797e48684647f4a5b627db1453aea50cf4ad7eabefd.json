@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha error : Could not connect to proxy ccalpha:ddalpha - Could not resolve eealpha error ffalpha",
+  "variants": [
+    "aaalpha:bbalpha error : Could not connect to proxy ccalpha:ddalpha - Could not resolve eealpha error ffalpha",
+    "xxbeta:yybeta error : Could not connect to proxy zzbeta:wwbeta - Could not resolve uubeta error vvbeta",
+    "a1b2c3:d4e5f6 error : Could not connect to proxy g7h8i9:j0k1l2 - Could not resolve m3n4o5 error p6q7r8",
+    "host01:port01 error : Could not connect to proxy proxy01:port02 - Could not resolve target01 error code01"
+  ]
+}

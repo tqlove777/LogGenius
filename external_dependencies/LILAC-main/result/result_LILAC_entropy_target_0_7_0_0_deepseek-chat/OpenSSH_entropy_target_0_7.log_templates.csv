@@ -1,0 +1,21 @@
+EventId,EventTemplate,Occurrences
+E1,Accepted password for <*> from <*> port <*> ssh2,64
+E2,Connection closed by <*> [preauth],64
+E3,Did not receive identification string from <*>,64
+E4,Disconnecting: Too many authentication failures for <*> [preauth],64
+E5,error: Received disconnect from <*>: <*>: <*>: <*> [preauth],128
+E6,Failed none for invalid user <*> from <*> port <*> ssh2,64
+E7,Failed password for <*> from <*> port <*> ssh2,128
+E8,input_userauth_request: invalid user <*> [preauth],64
+E9,Invalid user <*> from <*>,64
+E10,message repeated <*> times: [ Failed password for <*> from <*> port <*>],64
+E11,PAM <*> more authentication failure; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*>,64
+E12,PAM <*> more authentication failures; logname= uid=<*> euid=<*> tty=<*> ruser= rhost=<*>,128
+E13,PAM service(<*>) ignoring max retries; <*> > <*>,64
+E14,pam_unix(sshd:auth): authentication failure; logname= uid=<*> euid=<*> tty=ssh ruser= rhost=<*>,128
+E15,pam_unix(sshd:session): session closed for user <*>,64
+E16,pam_unix(sshd:session): session opened for user <*> by (uid=<*>),64
+E17,Received disconnect from <*>: <*>: Bye Bye [preauth],64
+E18,Received disconnect from <*>: <*>: Closed due to user request. [preauth],64
+E19,Received disconnect from <*>: <*>: disconnected by user,64
+E20,reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!,64

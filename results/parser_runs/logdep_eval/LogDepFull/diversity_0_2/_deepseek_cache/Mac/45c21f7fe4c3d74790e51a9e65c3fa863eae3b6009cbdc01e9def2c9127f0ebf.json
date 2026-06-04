@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha:ccalpha : Starting AirDrop server for user ddalpha on wake",
+  "variants": [
+    "aaalpha:bbalpha:ccalpha : Starting AirDrop server for user user_42 on wake",
+    "beta_01:gamma_02:delta_03 : Starting AirDrop server for user ee_beta on wake",
+    "alpha_x:beta_y:gamma_z : Starting AirDrop server for user 1001 on wake",
+    "hostA:serviceB:nodeC : Starting AirDrop server for user jdoe on wake"
+  ]
+}

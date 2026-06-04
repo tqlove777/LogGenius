@@ -1,0 +1,9 @@
+{
+  "seed": "getLastAudibleStreamVolume treamType: aaalpha",
+  "variants": [
+    "getLastAudibleStreamVolume treamType: bbbeta",
+    "getLastAudibleStreamVolume treamType: gammag",
+    "getLastAudibleStreamVolume treamType: deltad",
+    "getLastAudibleStreamVolume treamType: epsilon"
+  ]
+}

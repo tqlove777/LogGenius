@@ -1,0 +1,9 @@
+{
+  "seed": "cancelPeek: aaalpha",
+  "variants": [
+    "cancelPeek: betabeta",
+    "cancelPeek: gammagamma",
+    "cancelPeek: deltadelta",
+    "cancelPeek: epsilonepsilon"
+  ]
+}

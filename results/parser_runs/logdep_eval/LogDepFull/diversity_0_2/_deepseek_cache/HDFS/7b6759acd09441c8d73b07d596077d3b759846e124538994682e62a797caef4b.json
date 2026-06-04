@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha",
+  "variants": [
+    "BLOCK* ask beta:gamma to replicate delta to datanode(s) epsilon:zeta",
+    "BLOCK* ask node1:port1 to replicate block_xyz to datanode(s) host2:port2",
+    "BLOCK* ask serverA:8080 to replicate data123 to datanode(s) nodeB:9090",
+    "BLOCK* ask 192.168.1.1:50010 to replicate replica_001 to datanode(s) 10.0.0.2:50020"
+  ]
+}

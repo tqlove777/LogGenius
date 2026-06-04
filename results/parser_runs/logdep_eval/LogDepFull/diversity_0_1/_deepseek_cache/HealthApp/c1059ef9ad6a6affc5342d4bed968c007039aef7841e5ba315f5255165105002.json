@@ -1,0 +1,9 @@
+{
+  "seed": "getAppContext() isAppValid health or wear, packageName = aaalpha",
+  "variants": [
+    "getAppContext() isAppValid health or wear, packageName = betaapp",
+    "getAppContext() isAppValid health or wear, packageName = gamma123",
+    "getAppContext() isAppValid health or wear, packageName = deltaservice",
+    "getAppContext() isAppValid health or wear, packageName = epsilonx"
+  ]
+}

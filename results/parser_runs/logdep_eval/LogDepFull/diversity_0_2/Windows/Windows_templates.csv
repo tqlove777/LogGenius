@@ -1,0 +1,30 @@
+<*> Created NT transaction ( seq <*> ) result <*> handle <*> 64
+<*> Creating NT transaction ( seq <*> ) objectname <*> ( <*> ) 64
+<*> CSI perf trace 64
+<*> CSI Store <*> ( <*> ) initialized 64
+<*> IAdvancedInstallerAwareStore ResolvePendingTransactions ( call <*> )( flags = <*> progress = <*> phase = <*> pdwDisposition = <*> 64
+<*> ICSITransaction Commit calling IStorePendingTransaction Apply coldpatching = <*> applyflags = <*> 64
+<*> Performing <*> operations <*> are not <*> and follow 64
+<*> CSI Transaction <*> destroyed 64
+<*> PopulateComponentFamiliesKey Begin 64
+<*> PopulateComponentFamiliesKey End 64
+Failed to internally open package HRESULT = <*> CBS E INVALID PACKAGE 64
+Loaded Servicing Stack <*> with Core <*> dll 64
+Loading offline registry hive <*> into registry key <*> from path <*> 64
+Read out cached package applicability for package <*> ApplicableState <*> CurrentState <*> 64
+Reboot mark refs incremented to <*> 64
+Reboot mark refs <*> 64
+Scavenge Completed disposition <*> 64
+Session <*> initialized by client SPP 64
+Session <*> initialized by client WindowsUpdateAgent 64
+SQM Cleaning up report files older than <*> days 64
+SQM Failed to start standard sample upload HRESULT = <*> E FAIL 64
+SQM Failed to start upload with file pattern <*> flags <*> HRESULT = <*> E FAIL 64
+SQM Initializing online with Windows opt in <*> 64
+SQM Queued <*> file ( s ) for upload with pattern <*> flags <*> 64
+SQM Warning Failed to upload all unsent reports HRESULT = <*> E FAIL 64
+Unloading offline registry hive <*> 64
+<*> Store coherency cookie matches last scavenge cookie skipping scavenge 64
+Expecting attribute name HRESULT = <*> CBS E MANIFEST INVALID ITEM 64
+Failed to create backup log cab HRESULT = <*> ERROR INVALID FUNCTION 64
+Failed to get next element HRESULT = <*> CBS E MANIFEST INVALID ITEM 64

@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha open through proxy ccalpha:ddalpha HTTPS",
+  "variants": [
+    "aaalpha:bbalpha open through proxy ccalpha:ddalpha HTTPS",
+    "zzbeta:yybeta open through proxy xxbeta:wwbeta HTTPS",
+    "mmgamma:nngamma open through proxy oogamma:ppgamma HTTPS",
+    "rr_primary:ss_primary open through proxy tt_primary:uu_primary HTTPS"
+  ]
+}

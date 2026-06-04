@@ -1,0 +1,9 @@
+{
+  "seed": "Have smaller server identifier, so dropping the connection: (aaalpha, bbalpha)",
+  "variants": [
+    "Have smaller server identifier, so dropping the connection: (betabeta, gammagamma)",
+    "Have smaller server identifier, so dropping the connection: (deltadelta, epsilonepsilon)",
+    "Have smaller server identifier, so dropping the connection: (zetazeta, ettheta)",
+    "Have smaller server identifier, so dropping the connection: (iotaiota, kappakappa)"
+  ]
+}

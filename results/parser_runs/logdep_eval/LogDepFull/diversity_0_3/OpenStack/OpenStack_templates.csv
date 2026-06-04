@@ -1,0 +1,42 @@
+﻿instance <*> Attempting claim memory <*> MB disk <*> GB vcpus <*> CPU 64
+instance <*> Claim successful 64
+instance <*> Creating image 64
+instance <*> Deleting instance files <*> 64
+instance <*> Deletion of <*> complete 64
+instance <*> disk limit not specified defaulting to unlimited 64
+instance <*> During sync power state the instance has a pending task ( spawning ) Skip 64
+instance <*> Instance destroyed successfully 64
+instance <*> Instance spawned successfully 64
+instance <*> memory limit <*> MB free <*> MB 64
+instance <*> Terminating instance 64
+instance <*> Took <*> seconds to build instance 64
+instance <*> Took <*> seconds to deallocate network for instance 64
+instance <*> Took <*> seconds to destroy the instance on the hypervisor 64
+instance <*> Took <*> seconds to spawn the instance on the hypervisor 64
+instance <*> Total disk <*> GB used <*> GB 64
+instance <*> Total memory <*> MB used <*> MB 64
+instance <*> Total vcpu <*> VCPU used <*> VCPU 64
+instance <*> vcpu limit not specified defaulting to unlimited 64
+instance <*> VM Paused ( Lifecycle Event ) 64
+instance <*> VM Resumed ( Lifecycle Event ) 64
+instance <*> VM Started ( Lifecycle Event ) 64
+instance <*> VM Stopped ( Lifecycle Event ) 64
+<*> DELETE <*> status <*> len <*> time <*> 64
+<*> GET <*> status <*> len <*> time <*> 64
+<*> POST <*> status <*> len <*> time <*> 64
+Active base files <*> 64
+Auditing locally available compute resources for node <*> 64
+Base or swap file too young to remove <*> 64
+Compute service record updated for <*> 64
+Creating event network vif plugged <*> for instance <*> 64
+Final resource view name = <*> phys ram = <*> used ram = <*> phys disk = <*> used disk = <*> total vcpus = <*> used vcpus = <*> pci stats = 64
+image <*> at ( <*> ) checking 64
+image <*> at ( <*> ) in use on this node <*> local <*> on other nodes sharing this instance storage 64
+Removable base files <*> 64
+Removing base or swap file <*> 64
+Successfully synced instances from host <*> 64
+The instance sync for host <*> did not match Re created its InstanceList 64
+Total usable vcpus <*> total allocated vcpus <*> 64
+Unknown base file <*> 64
+While synchronizing instance power states found <*> instances in the database and <*> instances on the hypervisor 64
+

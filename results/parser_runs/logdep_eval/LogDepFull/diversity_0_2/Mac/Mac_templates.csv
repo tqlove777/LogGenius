@@ -1,0 +1,232 @@
+( DiskStore Normal <*> ) <*> 64
+( ImportBailout Error <*> ) Asked to exit for Diskarb 64
+**** BroadcomBluetoothHostController SetupController Delay HCI Reset by <*> **** 64
+**** BroadcomBluetoothHostControllerUSBTransport start Completed ( matched on Device ) <*> **** 64
+**** IOBluetoothFamily ProcessBluetoothTransportShowsUpActionWL calling IOBluetoothFamily s registerService () <*> **** 64
+**** IOBluetoothFamily ProcessBluetoothTransportShowsUpActionWL Connected to the transport successfully <*> **** 64
+**** IOBluetoothHostControllerUSBTransport start completed result = <*> **** 64
+sdef warning for argument of command can continue previous list in suite Microsoft Word Suite <*> is not a valid type name 64
+<*> WARNING dns config service posix cc ( <*> ) Failed to read DnsConfig 64
+<*> ( Fig ) signalled err = <*> 64
+<*> <<<< Boss >>>> figPlaybackBossPrerollCompleted unexpected preroll complete notification 64
+<*> <<<< CRABS >>>> crabsFlumeHostAvailable <*> Byte flume reports host available again 64
+<*> <<<< CRABS >>>> crabsFlumeHostUnavailable <*> Byte flume reports host unavailable 64
+<*> <<<< CRABS >>>> crabsWaitForLoad <*> Wait time out <*> ( msRequestTimeout <*> ) 64
+<*> <<<< IQ CA >>>> piqca setUsePreQueue ( <*> ) rejecting report of layer being serviced IQ has not yet begun to update 64
+<*> FigAgglomeratorSetObjectForKey signalled err = <*> ( kFigStringConformerError ParamErr )( <*> key ) at <*> line <*> 64
+<*> itemasync CopyProperty signalled err = <*> ( kFigBaseObjectError Invalidated )( invalidated ) at <*> line <*> 64
+<*> itemasync SetProperty signalled err = <*> ( kFigBaseObjectError Invalidated )( invalidated ) at <*> line <*> 64
+<*> mv LowLevelCheckIfVideoPlayableUsingDecoder signalled err = <*> ( kFigMediaValidatorError VideoCodecNotSupported )( video codec <*> ) at line <*> 64
+Accounts Current connection <NSXPCConnection <*> connection from pid <*> doesn t have account access 64
+Accounts Failed to update account with identifier <*> error Error Domain = ABAddressBookErrorDomain Code = <*> ( <*> ) 64
+<*> Refusing to parse response to PROPPATCH because of content type <*> charset = <*> 64
+<*> Account <*> timed out when executing operation <CalDAVAccountRefreshQueueableOperation <*> Sequence <*> 64
+<*> Adding <CalDAVAccountRefreshQueueableOperation <*> Sequence <*> to failed operations 64
+HID ATC AppleDeviceManagementHIDEventService processWakeReason Wake reason Host ( <*> ) 64
+IOBluetoothFamily staticBluetoothTransportShowsUp Received Bluetooth Controller register service notification <*> 64
+ISGenerateImageOp generateImageWithCompletion Failed to composit image for descriptor <ISBindingImageDescriptor <*> 64
+NETClientConnection evaluateCrazyIvan46 CI46 Perform CrazyIvan46 <*> 64
+QL No sandbox token for request <QLThumbnailRequest <*> it will probably fail 64
+SOAPParser <*> parser didStartElement namespaceURI qualifiedName attributes Type not found in EWSItemType for ExchangePersonIdGuid ( t ExchangePersonIdGuid ) 64
+<*> NETClientConnection <*> block invoke CI46 Hit by torpedo <*> 64
+<*> NetworkAnalyticsEngine observeValueForKeyPath ofObject change context block invoke unexpected switch value <*> 64
+<*> ( <*> ) deny mach lookup <*> 64
+<*> ( <*> ) deny network outbound <*> 64
+<*> | I | VoipWrapper | DAVEngineImpl cpp <*> Close | close video chat llFriendUIN = <*> 64
+<*> intel rp = <*> dlla reporting supported = <*> 64
+<*> retries = <*> 64
+<*> postMessage bssid changed 64
+<*> prePCIWake power up complete took <*> us 64
+<*> setAwdlAutoMode Resuming AWDL 64
+<*> setAwdlOperatingMode Setting the AWDL operation mode from AUTO to SUSPENDED 64
+<*> setAwdlOperatingMode Setting the AWDL operation mode from SUSPENDED to AUTO 64
+<*> setAwdlSuspendedMode () Suspending AWDL enterQuietMode ( <*> ) 64
+<*> BTLE discovered device with hash <*> 64
+<*> BTLE scanner Powered Off 64
+<*> BTLE scanner Powered On 64
+<*> BTLE scanning started 64
+<*> BTLE scanning stopped 64
+<*> Discoverable mode changed to Off 64
+<*> Finished generating hashes 64
+<*> Purged contact hashes 64
+<*> Scanning mode Contacts Only 64
+<*> Started generating hashes 64
+<*> Starting AirDrop server for user <*> on wake 64
+<*> ERROR <*> timed out after <*> ( <*> ) mMajorChangePending = <*> 64
+<*> continuousScroll is deprecated for NSScrollWheel Please use hasPreciseScrollingDeltas 64
+<*> IPv6 address <*> has no prefix 64
+<*> PM AirPlayUIAgent BecomingInactive NSWorkspaceWillSleepNotification 64
+<*> deviceDeltaY is deprecated for NSScrollWheel Please use scrollingDeltaY 64
+<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead ByteStream read of <*> bytes <*> took <*> to complete <*> reads > = <*> sec 64
+<<<< MediaValidator >>>> <*> Unrecognized codec <*> ( <*> ) Failed codec specific check 64
+<<<< MediaValidator >>>> mv LookupCodecSupport Unrecognized codec <*> 64
+<IMMacNotificationCenterManager <*> NC Disabled NO 64
+<IMMacNotificationCenterManager <*> DND Enabled NO 64
+<IMMacNotificationCenterManager <*> DND Enabled YES 64
+<IMMacNotificationCenterManager <*> notification observer <*> notification CFNotification <*> name = NSDoNotDisturbEnabledNotification 64
+<IMMacNotificationCenterManager <*> Updating enabled NO ( Topics ()) 64
+<IMMacNotificationCenterManager <*> Updating enabled YES ( Topics ( <*> )) 64
+after trim url = https <*> rlz = <*> espv = <*> ie = UTF <*> 64
+AirPort Link Down on awdl0 Reason <*> ( Unspecified ) 64
+AirPort Link Down on en0 Reason <*> ( Disassociated because station leaving ) 64
+AppleCamIn systemWakeCall messageType = <*> 64
+AppleThunderboltGenericHAL earlyWake complete took <*> milliseconds 64
+arp client transmit ( <*> ) failed Network is down ( <*> ) 64
+ARPT <*> platformWoWEnable WWEN disable 64
+ARPT <*> platformWoWEnable WWEN enable 64
+ARPT <*> powerChange System Sleep 64
+ARPT <*> powerChange System Wake Full Wake Dark Wake Maintenance wake 64
+ARPT <*> syncPowerState WWEN enabled 64
+ARPT <*> AQM agg params <*> maxlen <*> minlen <*> adjlen <*> 64
+ARPT <*> AQM agg results <*> len <*> BAbitmap ( <*> ) <*> 64
+ARPT <*> ARPT Wake Reason Wake on Scan offload 64
+ARPT <*> ARPT Wake Reason Wake on TCP Timeout 64
+ARPT <*> framerdy <*> bmccmd <*> framecnt <*> 64
+ARPT <*> IOPMPowerSource Information onSleep SleepType Normal Sleep ExternalConnected No TimeRemaining <*> 64
+ARPT <*> IOPMPowerSource Information onSleep SleepType Normal Sleep ExternalConnected Yes TimeRemaining <*> 64
+ARPT <*> IOPMPowerSource Information onSleep SleepType Standby ExternalConnected No TimeRemaining <*> 64
+ARPT <*> IOPMPowerSource Information onWake SleepType Normal Sleep ExternalConnected No TimeRemaining <*> 64
+ARPT <*> IOPMPowerSource Information onWake SleepType Normal Sleep ExternalConnected Yes TimeRemaining <*> 64
+ARPT <*> wl0 leaveModulePoweredForOffloads Wi Fi will stay on 64
+ARPT <*> wl0 MDNS <*> SRV Recs <*> TXT Recs 64
+ARPT <*> wl0 MDNS IPV4 Addr <*> 64
+ARPT <*> wl0 MDNS IPV6 Addr <*> 64
+ARPT <*> wl0 Roamed or switched channel reason <*> bssid <*> last RSSI <*> 64
+ARPT <*> wl0 setup keepalive interval <*> retry interval <*> retry count <*> 64
+ARPT <*> wl0 setup keepalive Local IP <*> 64
+ARPT <*> wl0 setup keepalive Local port <*> Remote port <*> 64
+ARPT <*> wl0 setup keepalive Remote IP <*> 64
+ARPT <*> wl0 setup keepalive Seq <*> Ack <*> Win size <*> 64
+ARPT <*> wl0 wl update tcpkeep seq Original Seq <*> Ack <*> Win size <*> 64
+ARPT <*> wl0 wl update tcpkeep seq Updated <*> from UserClient Seq <*> Ack <*> Win size <*> 64
+ARPT <*> wlc dump aggfifo 64
+Arranged view frame <*> 64
+assertion failed <*> 64
+ASSERTION FAILED dvcAddrRef =(( void <*> ) <*> ) DriverServices getDeviceAddress line <*> 64
+bitmap size <*> previewSize <*> writing <*> pages <*> 64
+button report <*> 64
+Captive CNInfoNetworkActive <*> en0 SSID CalVisitor making interface primary ( cache indicates network not captive ) 64
+CCDataTap profileRemoved Owner <*> Name <*> 64
+CCFile captureLog Received Capture notice id <*> reason = RoamFail sts <NUM> rsn <NUM> 64
+CCFile captureLog Received Capture notice id <*> reason = AssocFail sts <NUM> rsn <NUM> 64
+CCFile captureLog Received Capture notice id <*> reason = DeauthInd sts <NUM> rsn <NUM> 64
+CCFile captureLog Received Capture notice id <*> reason = AuthFail sts <NUM> rsn <NUM> 64
+CCFile copyFile fileName is <*> source path <*> dest path <*> 64
+CCIOReporterFormatter addRegistryChildToChannelDictionary streams <*> 64
+CCLogTap profileRemoved Owner <*> Name <*> 64
+CFNetwork SSLHandshake failed ( <*> ) 64
+CGXDisplayDidWakeNotification <*> posting kCGSDisplayDidWake 64
+Checking iCDP status for DSID <*> ( checkWithServer = <*> ) 64
+ChromeExistion main isUndetectWithCommand = <*> 64
+ChromeExistion main strSendMsg = websitekey <*> commandkey <*> browserkey <*> 64
+Cocoa scripting error for <*> four character codes must be four characters long 64
+com apple <*> scheduler evaluate activity told me to run this job however but the start time isn t for <*> seconds Ignoring 64
+Configuration Notice ASL Module <*> claims selected messages Those messages may not appear in standard system log files or in the ASL database 64
+CoreAnimation timed out fence <*> 64
+CoreAnimation warning deleted thread with uncommitted CATransaction set CA DEBUG TRANSACTIONS = <*> in environment to log backtraces 64
+could discard act <*> inact <*> purgeable <*> spec <*> cleaned <*> 64
+Could not get event name for <*> Request for stale data 64
+DB Error <*> no such table <*> 64
+DB Path <*> 64
+device generate desktop screenshot authw <*> ( <*> ) shield <*> ( <*> ) 64
+did discard act <*> inact <*> purgeable <*> spec <*> cleaned <*> 64
+dnssd clientstub ConnectToServer connect () failed path <*> Socket <*> Err <*> Errno <*> Operation not permitted 64
+dnssd clientstub ConnectToServer connect () > No of tries <*> 64
+doSaveChannels <*> Will write to <*> 64
+efi pagecount <*> 64
+en0 <*> country code set to <*> 64
+en0 BSSID changed to <*> 64
+en0 channel changed to <*> 64
+en0 Supported channels <*> 64
+enabling pid = <*> for plug in <*> ( <*> ) <*> 64
+Error in CoreDragRemoveReceiveHandler <*> 64
+Error in CoreDragRemoveTrackingHandler <*> 64
+Error returned from iconservicesagent ( <*> ) 64
+extension <*> > ( <*> ) 64
+FA || Url || taskID <*> dealloc 64
+Failed to stop a scan central is not powered on <*> 64
+full wake promotion ( reason <*> ) <*> ms 64
+full wake request ( reason <*> ) <*> ms 64
+Google Chrome He <*> triggered unnest of range <*> of DYLD shared region in VM map <*> While not abnormal for debuggers this increases system memory footprint until the target exits 64
+handle will sleep auth and shield windows Reordering authw <*> ( <*> )( lock state <*> ) 64
+hciControllerOnline HID devices <*> 64
+hibernate image path <*> 64
+hibernate alloc pages act <*> inact <*> anon <*> throt <*> spec <*> wire <*> wireinit <*> 64
+hibernate flush memory buffer cache gc freed up <*> wired pages 64
+hibernate machine init state <*> image pages <*> sum was <*> imageSize <*> image1Size <*> conflictCount <*> nextFree <*> 64
+hibernate newruntime map time <*> ms IOPolledFilePollersOpen () ml get interrupts enabled <*> 64
+hibernate page list setall found pageCount <*> 64
+hibernate page list setall time <*> ms 64
+hibernate page list setall ( preflight <*> ) start 64
+hibernate rebuild completed took <*> msecs 64
+hibernate rebuild pmap structs done last valid compact indx <*> 64
+hibernate setup ( <*> ) took <*> ms 64
+hibernate teardown completed discarded <*> 64
+hibernate teardown wired pages <*> free pages <*> active pages <*> inactive pages <*> speculative pages <*> cleaned pages <*> compressor pages <*> 64
+hibernate teardown pmap structs done last valid compact indx <*> 64
+host connection <NSXPCConnection <*> connection from pid <*> invalidated 64
+hostControllerOnline Number of Paired devices = <*> List of Paired devices =( <*> ) 64
+<*> 128
+IOPMrootDomain idle cancel state <*> 64
+IOPolledFilePollersOpen ( <*> ) <*> ms 64
+<*> ( <*> ) listenerCallback Thunderbolt HPD packet for route = <*> port = <*> unplug = <*> 64
+kern open file for direct io took <*> ms 64
+KeychainGetICDPStatus keychain <*> 64
+mDNS DeregisterInterface Frequent transitions for interface awdl0 ( <*> ) 64
+mDNS DeregisterInterface Frequent transitions for interface en0 ( <*> ) 64
+mDNS RegisterInterface Frequent transitions for interface awdl0 ( <*> ) 64
+mDNS RegisterInterface Frequent transitions for interface en0 ( <*> ) 64
+network changed <*> ( <*> ) DNS Proxy SMB 64
+network changed <*> ( <*> ) DNS Proxy 64
+network changed <*> ( <*> ) <*> ( <*> ) DNS Proxy SMB 128
+NETWORK no response from server reachability <*> queryRetries <*> 64
+NETWORK requery <*> items fQueryRetries <*> fLastRetryTimestamp <*> 64
+no application identifier provided can t use provisioning profiles pid = <*> 64
+<*> HTTP load failed ( kCFStreamErrorDomainSSL <*> ) 64
+<*> successfully changed NAT64 ifstate from <*> to <*> 64
+objc <*> Class TSUAtomicLRUCache is implemented in both <*> and <*> One of the two will be used Which one is undefined 64
+objc <*> Class TSUCustomFormatData is implemented in both <*> and <*> One of the two will be used Which one is undefined 64
+Opened file <*> size <*> extents <*> maxio <*> ssd <*> 64
+Page bounds <*> 64
+Path not allowed in target domain type = pid path = <*> error = <*> The specified service did not ship in the requestor s bundle origin = <*> 64
+payload Data <*> 64
+PM response took <*> ms ( <*> powerd ) 64
+PM response took <*> ms ( <*> QQ ) 64
+PM response took <*> ms ( <*> WeChat ) 64
+PMStats Hibernate read took <*> ms 64
+polled file major <*> minor <*> blocksize <*> pollers <*> 64
+Previous sleep cause <*> 64
+Sandbox <*> ( <*> ) deny ( <*> ) file read data <*> 64
+Sandbox <*> ( <*> ) deny ( <*> ) ipc posix shm read data CFPBS <*> 64
+Sandbox <*> ( <*> ) deny ( <*> ) mach lookup <*> 64
+Sandbox <*> ( <*> ) deny ( <*> ) network outbound <*> 64
+Saw change in network reachability ( isReachable = <*> ) 64
+schedule invalidation <DYTransport <*> error lost transport connection ( <*> ) > 64
+SecOSStatusWith error <*> Error Domain = NSOSStatusErrorDomain Code = <*> query missing class name ( paramErr error in user parameter list ) UserInfo = NSDescription = query missing class name 64
+securityd xpc dictionary handler cloudd <*> copy matching Error Domain = NSOSStatusErrorDomain Code = <*> query missing class name ( paramErr error in user parameter list ) UserInfo = NSDescription = query missing class name 64
+send datagram available ping pid <*> failed to act on a ping it dequeued before timing out 64
+Service <*> tried to hijack endpoint <*> from owner <*> 64
+Service exited with abnormal code <*> 64
+Session <*> created 64
+Session <*> destroyed 64
+Setting BTCoex Config <*> 64
+setting hostname to <*> 64
+sigio handler sigio handler active = <*> 64
+SOSAccountThisDeviceCanSyncWithCircle sync with device failure Error Domain = <*> Code = <*> Account identity not set UserInfo = NSDescription = Account identity not set 64
+TBT W ( <*> ) <*> x 64
+tcp connection destination handle tls close notify <*> closing socket due to TLS CLOSE NOTIFY alert 64
+tcp connection destination perform socket connect <*> connectx to <*> failed <*> Network is down 64
+tcp connection destination perform socket connect <*> connectx to <*> failed <*> Network is unreachable 64
+tcp connection handle connect conditions bad <*> failed <*> No network route 64
+tcp connection tls session error callback imp <*> tcp connection tls session <*> 128
+the url = <*> 64
+Thermal pressure state <*> Memory pressure state <*> 64
+Unexpected payload found for message <*> dataLen <*> 64
+url host = <*> 64
+USBMSC Identifier ( non unique ) <*> 64
+VDCAssistant Found a camera ( <*> ) but was not able to start it up ( <*> ( <*> ) successful ) 64
+vm compressor fastwake warmup ( <*> ) starting 64
+vm compressor fastwake warmup completed took <*> msecs 64
+wake time set <*> s 64
+WARNING hibernate page list setall skipped <*> xpmapped pages 64
+WARNING Type1 font data isn t in the correct format required by the Adobe Type <*> Font Format specification 64

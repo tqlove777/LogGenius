@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error creating node map from file aaalpha: Permission denied",
+  "variants": [
+    "ciod: Error creating node map from file bbbeta: Permission denied",
+    "ciod: Error creating node map from file ggdelta: Permission denied",
+    "ciod: Error creating node map from file xxomega: Permission denied",
+    "ciod: Error creating node map from file mmgamma: Permission denied"
+  ]
+}

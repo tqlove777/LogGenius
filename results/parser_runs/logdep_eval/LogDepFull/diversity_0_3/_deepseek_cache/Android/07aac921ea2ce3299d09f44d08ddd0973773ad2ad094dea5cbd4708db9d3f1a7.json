@@ -1,0 +1,9 @@
+{
+  "seed": "DefaultState what=aaalpha",
+  "variants": [
+    "DefaultState what=bbbeta",
+    "DefaultState what=ccgamma",
+    "DefaultState what=dddelta",
+    "DefaultState what=eeepsilon"
+  ]
+}

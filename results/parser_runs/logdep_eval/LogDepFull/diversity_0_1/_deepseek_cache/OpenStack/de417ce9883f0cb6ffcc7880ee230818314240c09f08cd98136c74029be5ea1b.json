@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] memory limit: bbalpha MB, free: ccalpha MB",
+  "variants": [
+    "[instance: aabb01] memory limit: 256 MB, free: 128 MB",
+    "[instance: bbcc02] memory limit: 512 MB, free: 300 MB",
+    "[instance: ccdd03] memory limit: 1024 MB, free: 750 MB",
+    "[instance: ddee04] memory limit: 2048 MB, free: 1500 MB"
+  ]
+}

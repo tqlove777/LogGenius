@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Took bbalpha seconds to destroy the instance on the hypervisor.",
+  "variants": [
+    "[instance: aabeta] Took bbbeta seconds to destroy the instance on the hypervisor.",
+    "[instance: aagamma] Took bbgamma seconds to destroy the instance on the hypervisor.",
+    "[instance: aadelta] Took bbdelta seconds to destroy the instance on the hypervisor.",
+    "[instance: aaepsilon] Took bbepsilon seconds to destroy the instance on the hypervisor."
+  ]
+}

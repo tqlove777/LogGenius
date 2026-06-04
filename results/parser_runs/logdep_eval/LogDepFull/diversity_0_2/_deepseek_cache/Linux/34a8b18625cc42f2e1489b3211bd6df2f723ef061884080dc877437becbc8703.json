@@ -1,0 +1,9 @@
+{
+  "seed": "CPU aaalpha irqstacks, hard=bbalpha soft=ccalpha",
+  "variants": [
+    "CPU xxx123 irqstacks, hard=yyy456 soft=zzz789",
+    "CPU node01 irqstacks, hard=eth0 soft=sw0",
+    "CPU 192.168.1.100 irqstacks, hard=8080 soft=443",
+    "CPU /var/log irqstacks, hard=128KB soft=64KB"
+  ]
+}

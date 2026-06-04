@@ -1,0 +1,9 @@
+{
+  "seed": "Component State Change: Component aaalpha is in the unavailable state (HWID=bbalpha)",
+  "variants": [
+    "Component State Change: Component gammabeta is in the unavailable state (HWID=delta123)",
+    "Component State Change: Component epsilon-gamma is in the unavailable state (HWID=zeta456)",
+    "Component State Change: Component eta-theta is in the unavailable state (HWID=iota789)",
+    "Component State Change: Component kappa-lambda is in the unavailable state (HWID=mu012)"
+  ]
+}

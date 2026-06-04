@@ -1,0 +1,896 @@
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100000:blk_110000 Served block blk_120000 to blk_130000
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100001:blk_110001 Served block blk_120001 to blk_130001
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100001:blk_110001 Served block blk_120001 to blk_130001
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100001:blk_110001 Served block blk_120001 to blk_130001
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100001:blk_110001 Served block blk_120001 to blk_130001
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100002:blk_110002 Served block blk_120002 to blk_130002
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100002:blk_110002 Served block blk_120002 to blk_130002
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100002:blk_110002 Served block blk_120002 to blk_130002
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100003:blk_110003 Served block blk_120003 to blk_130003
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100003:blk_110003 Served block blk_120003 to blk_130003
+081109 213847 2552 INFO dfs.DataNode$DataXceiver: blk_100003:blk_110003 Served block blk_120003 to blk_130003
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100000:blk_110000 Starting thread to transfer block blk_120000 to blk_130000:blk_140000
+081110 211541 18 INFO dfs.DataNode: blk_100001:blk_110001 Starting thread to transfer block blk_120001 to blk_130001:blk_140001
+081110 211541 18 INFO dfs.DataNode: blk_100001:blk_110001 Starting thread to transfer block blk_120001 to blk_130001:blk_140001
+081110 211541 18 INFO dfs.DataNode: blk_100001:blk_110001 Starting thread to transfer block blk_120001 to blk_130001:blk_140001
+081110 211541 18 INFO dfs.DataNode: blk_100001:blk_110001 Starting thread to transfer block blk_120001 to blk_130001:blk_140001
+081110 211541 18 INFO dfs.DataNode: blk_100002:blk_110002 Starting thread to transfer block blk_120002 to blk_130002:blk_140002
+081110 211541 18 INFO dfs.DataNode: blk_100002:blk_110002 Starting thread to transfer block blk_120002 to blk_130002:blk_140002
+081110 211541 18 INFO dfs.DataNode: blk_100002:blk_110002 Starting thread to transfer block blk_120002 to blk_130002:blk_140002
+081110 211541 18 INFO dfs.DataNode: blk_100003:blk_110003 Starting thread to transfer block blk_120003 to blk_130003:blk_140003
+081110 211541 18 INFO dfs.DataNode: blk_100003:blk_110003 Starting thread to transfer block blk_120003 to blk_130003:blk_140003
+081110 211541 18 INFO dfs.DataNode: blk_100003:blk_110003 Starting thread to transfer block blk_120003 to blk_130003:blk_140003
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081109 214043 2561 WARN dfs.DataNode$DataXceiver: aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081110 212510 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to delete ccalpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081111 080934 19 INFO dfs.FSNamesystem: BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 204005 35 INFO dfs.FSNamesystem: BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081109 205035 28 INFO dfs.FSNamesystem: BLOCK* NameSystem.allocateBlock: aaalpha bbalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081110 020724 29 INFO dfs.FSNamesystem: BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 213837 19 INFO dfs.FSDataset: Deleting block aaalpha file bbalpha
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 203615 148 INFO dfs.DataNode$PacketResponder: PacketResponder aaalpha for block bbalpha terminating
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081109 204655 556 INFO dfs.DataNode$PacketResponder: Received block aaalpha of size bbalpha from ccalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081111 050334 20441 INFO dfs.DataNode$DataXceiver: Received block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha of size ffalpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 204815 653 INFO dfs.DataNode$DataXceiver: Receiving block aaalpha src: bbalpha:ccalpha dest: ddalpha:eealpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha
+081109 205931 13 INFO dfs.DataBlockScanner: Verification succeeded for aaalpha

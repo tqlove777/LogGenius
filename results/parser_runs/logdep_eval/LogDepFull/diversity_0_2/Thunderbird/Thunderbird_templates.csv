@@ -1,0 +1,97 @@
+( C ) <*> Netfilter core team 64
+( <*> ) CMD ( <*> ) 64
+( <*> ) CMD ( run parts <*> ) 64
+( supports <*> ) 64
+ib sm sweep c <*> No topology change 64
+ib sm sweep c <*> No configuration change required 64
+ib sm sweep c <*> ********************** NEW SWEEP ******************** 64
+<*> ( Release Date <*> ) 64
+<*> ( v001 DELL PE BKC <*> MSFT <*> ) <*> 64
+<*> ak Exp 64
+<*> ioctl ( <*> ) initialised <*> 64
+<*> from = <*> size = <*> class = <*> nrcpts = <*> msgid = <*> relay = <*> localhost 64
+allocating divert blk for <*> 64
+apic id <*> version <*> address <*> GSI <*> 64
+Assuming <*> system bus speed for PIO modes override with idebus = xx 64
+Cannot open file <*> for writing ( No such file or directory ) 64
+CentOS <*> ( Kernel Module GPG key ) 64
+Changing permissions on special file <*> 64
+colour VGA <*> 64
+Detected <*> MHz processor 64
+Device <*> Temperature changed <*> Celsius to <*> Celsius since last report 64
+DHCPDISCOVER from <*> via eth1 network A net no free leases 64
+DHCPREQUEST for <*> ( <*> ) from <*> via eth1 64
+DHCPREQUEST for <*> ( <*> ) from <*> via eth1 unknown lease <*> 64
+Disk quotas <*> 64
+error Bind to port <*> on <*> failed Address already in use 64
+<*> Intel ( R ) PRO <*> Network Connection 64
+eth0 <*> NIC Link is Up <*> Mbps Full Duplex 64
+fw version <*> bios version <*> 64
+Hash tables configured ( established <*> bind <*> ) 64
+HPET id <*> base <*> 64
+Intel ( R ) Xeon ( TM ) CPU <*> stepping <*> 64
+IOAPIC ( id <*> address <*> gsi base <*> ) 64
+<*> used by override 64
+L2 cache <*> 64
+LAPIC ( acpi id <*> lapic id <*> enabled ) 64
+LAPIC NMI ( acpi id <*> high edge lint <*> ) 64
+Local APIC address <*> 64
+md driver <*> MAX MD DEVS = <*> MD SB DISKS = <*> 64
+MegaRAID Model LD <*> RAID1 <*> Rev <*> 64
+Mounted <*> ( ext2 filesystem ) 64
+My unqualified host name ( <*> ) unknown sleeping for retry 64
+not allocating divert blk for non ethernet device <*> 64
+Now running on <*> s privileges 64
+PCI Hot Plug PCI Core version <*> 64
+PCI interrupt <*> > GSI <*> ( level low ) > IRQ <*> 64
+PCI Interrupt Routing Table <*> 64
+PCI <*> Bridge PCI0 ( <*> ) 64
+<*> Model <*> SCSI BP Rev <*> 64
+Physical Processor ID <*> 64
+probe new device <*> bus <*> slot <*> func <*> 64
+probe of vesafb0 failed with error <*> 64
+Probing PCI hardware ( bus <*> ) 64
+Processor <*> ( supports C1 ) 64
+PS <*> mouse device common for all mice 64
+Reading included configuration file <*> file = <*> line = <*> 64
+Received SNMP packet ( s ) from <*> 64
+Registered protocol family <*> 64
+removing <*> 64
+<*> = LABEL = initrd = <*> console = <*> console = <*> fastboot BOOT IMAGE = <*> 64
+routing cache hash table of <*> buckets <*> 64
+RRD update ( <*> ) illegal attempt to update using time <*> when last update time is <*> ( minimum one second step ) 64
+RSDP ( <*> DELL ) <*> 64
+scanning scsi channel <*> Phy <*> for non raid devices 64
+scanning scsi channel <*> virtual for logical drives 64
+Server listening on port <*> 64
+session closed for user <*> 64
+session opened for user <*> by ( uid = <*> ) 64
+START tftp pid = <*> from = <*> 64
+Started working <*> available service 64
+Subsystem revision <*> 64
+synchronized to <*> stratum <*> 64
+syslog ng version <*> starting 64
+time reset <*> s 64
+Trace cache <*> uops L1 D cache <*> 64
+Transparent bridge <*> 64
+unable to qualify my own domain name ( <*> ) using short name 64
+Unknown cmd fd ( <*> ) cmd ( <*> ) <*> arg ( <*> ) on <*> 64
+User <*> coming from <*> authenticated 64
+Using <*> MHz HPET timer 64
+Using configuration type <*> 64
+Using MMCONFIG at <*> 64
+<*> ( <*> ) 64
+<*> USB HID core driver 64
+Version <*> Starting 64
+xinetd Version <*> started with libwrap loadavg options compiled in 64
+<*> port at <*> irq <*> 128
+Compressed image found at block <*> 64
+connection from <*> 64
+Creating Topspin <*> entries 64
+data thread () got not answer from any <*> datasource 64
+<*> 128
+INT SRC OVR ( bus <*> bus irq <*> global irq <*> ) 128
+kernel time sync <*> 128
+Warning we failed to resolve <*> name <*> 128
+DHCPDISCOVER from <*> via eth1 64
+<*> on <*> to <*> via eth1 128

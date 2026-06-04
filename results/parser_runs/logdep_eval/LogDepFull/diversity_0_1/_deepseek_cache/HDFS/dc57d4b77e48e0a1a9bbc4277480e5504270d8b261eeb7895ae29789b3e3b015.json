@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* ask aaalpha:bbalpha to delete ccalpha",
+  "variants": [
+    "BLOCK* ask gammabeta:deltaomega to delete epsilonzeta",
+    "BLOCK* ask node42:service01 to delete chunk_xyz",
+    "BLOCK* ask host-7:port-8080 to delete block_999",
+    "BLOCK* ask srv_alpha:inst_beta to delete data_key"
+  ]
+}

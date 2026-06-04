@@ -1,0 +1,9 @@
+{
+  "seed": "Closed socket connection for client aaalpha:bbalpha which had sessionid ccalpha",
+  "variants": [
+    "Closed socket connection for client beta123:gamma456 which had sessionid delta789",
+    "Closed socket connection for client node1:portA which had sessionid sess_001",
+    "Closed socket connection for client 10.0.0.1:8080 which had sessionid abc123xyz",
+    "Closed socket connection for client hostX:serviceY which had sessionid 9876zyx"
+  ]
+}

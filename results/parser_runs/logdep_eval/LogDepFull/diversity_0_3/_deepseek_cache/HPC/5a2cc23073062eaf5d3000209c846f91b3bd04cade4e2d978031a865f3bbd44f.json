@@ -1,0 +1,9 @@
+{
+  "seed": "Fan speeds ( aaalpha bbalpha ccalpha **** ddalpha eealpha )",
+  "variants": [
+    "Fan speeds ( aabeta bbbeta ccbeta **** ddbeta eebeta )",
+    "Fan speeds ( aagamma bbgamma ccgamma **** ddgamma eegamma )",
+    "Fan speeds ( aadelta bbdelta ccdelta **** ddelta eedelta )",
+    "Fan speeds ( aaepsilon bbepsilon ccepsilon **** ddepsilon eeepsilon )"
+  ]
+}

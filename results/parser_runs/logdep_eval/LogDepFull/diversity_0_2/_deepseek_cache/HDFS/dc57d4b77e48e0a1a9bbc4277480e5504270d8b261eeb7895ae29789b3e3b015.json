@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* ask aaalpha:bbalpha to delete ccalpha",
+  "variants": [
+    "BLOCK* ask bbdelta:ggdelta to delete ecdelta",
+    "BLOCK* ask gammabeta:zetabeta to delete thetagamma",
+    "BLOCK* ask iotaalpha:kappaalpha to delete lambdaalpha",
+    "BLOCK* ask muomega:nuomega to delete xiomega"
+  ]
+}

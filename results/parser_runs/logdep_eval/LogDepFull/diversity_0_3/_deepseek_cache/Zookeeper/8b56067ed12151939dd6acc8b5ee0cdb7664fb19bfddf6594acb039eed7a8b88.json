@@ -1,0 +1,9 @@
+{
+  "seed": "Got user-level KeeperException when processing sessionid:aaalpha type:create cxid:bbalpha zxid:ccalpha txntype:ddalpha reqpath:eealpha Error Path:ffalpha Error:KeeperErrorCode = NodeExists for ggalpha",
+  "variants": [
+    "Got user-level KeeperException when processing sessionid:0x123456 type:delete cxid:0x789abc zxid:0xdef012 txntype:setData reqpath:/app/data Error Path:/app/data/conf Error:KeeperErrorCode = NodeExists for /app/data/conf",
+    "Got user-level KeeperException when processing sessionid:0xabcdef type:create cxid:0x123456 zxid:0x789abc txntype:create reqpath:/users/john Error Path:/users/john Error:KeeperErrorCode = NoNode for /users/john",
+    "Got user-level KeeperException when processing sessionid:0x987654 type:setData cxid:0xfedcba zxid:0x543210 txntype:delete reqpath:/system/config Error Path:/system/config Error:KeeperErrorCode = BadVersion for /system/config",
+    "Got user-level KeeperException when processing sessionid:0x456789 type:getChildren cxid:0xabcdef zxid:0x123456 txntype:sync reqpath:/services/api Error Path:/services/api Error:KeeperErrorCode = ConnectionLoss for /services/api"
+  ]
+}

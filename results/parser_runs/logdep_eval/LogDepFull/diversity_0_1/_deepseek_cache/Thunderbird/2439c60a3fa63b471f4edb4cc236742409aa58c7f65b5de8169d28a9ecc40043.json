@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha KBD port at bbalpha,ccalpha irq ddalpha",
+  "variants": [
+    "aaalpha KBD port at bbbeta,ccbeta irq ddbeta",
+    "aaalpha KBD port at bbgamma,ccgamma irq ddgamma",
+    "aaalpha KBD port at bbdelta,ccdelta irq dddelta",
+    "aaalpha KBD port at bbepsilon,ccepsilon irq ddepsilon"
+  ]
+}

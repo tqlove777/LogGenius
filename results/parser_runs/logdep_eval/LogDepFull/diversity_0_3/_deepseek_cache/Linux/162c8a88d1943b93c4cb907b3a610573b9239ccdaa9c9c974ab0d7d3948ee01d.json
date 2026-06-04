@@ -1,0 +1,9 @@
+{
+  "seed": "CPU: L1 I cache: aaalpha, L1 D cache: bbalpha",
+  "variants": [
+    "CPU: L1 I cache: aabeta, L1 D cache: bbbeta",
+    "CPU: L1 I cache: ccgamma, L1 D cache: ddgamma",
+    "CPU: L1 I cache: eedelta, L1 D cache: ffdelta",
+    "CPU: L1 I cache: ggepsilon, L1 D cache: hhepsilon"
+  ]
+}

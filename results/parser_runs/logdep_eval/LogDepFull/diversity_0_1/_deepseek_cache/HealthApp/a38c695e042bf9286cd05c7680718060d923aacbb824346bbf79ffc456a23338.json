@@ -1,0 +1,9 @@
+{
+  "seed": "getTodayBasicStandardSteps= aaalpha##bbalpha##ccalpha",
+  "variants": [
+    "getTodayBasicStandardSteps= xxyyzz##aabbcc##ddeeff",
+    "getTodayBasicStandardSteps= 123abc##456def##789ghi",
+    "getTodayBasicStandardSteps= pqr01##stu02##vwx03",
+    "getTodayBasicStandardSteps= test01##demo02##sample03"
+  ]
+}

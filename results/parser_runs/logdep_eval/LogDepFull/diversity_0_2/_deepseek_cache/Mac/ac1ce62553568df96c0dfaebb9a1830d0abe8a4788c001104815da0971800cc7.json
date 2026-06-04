@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha:ccalpha : Started generating hashes",
+  "variants": [
+    "aaalpha:bbalpha:ccalpha : Started generating hashes",
+    "beta1:gamma2:delta3 : Started generating hashes",
+    "user01:node05:serviceX : Started generating hashes",
+    "hostA:portB:blockC : Started generating hashes"
+  ]
+}

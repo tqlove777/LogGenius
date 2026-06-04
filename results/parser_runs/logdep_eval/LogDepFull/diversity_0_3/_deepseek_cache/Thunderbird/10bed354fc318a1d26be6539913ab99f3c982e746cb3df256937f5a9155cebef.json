@@ -1,0 +1,9 @@
+{
+  "seed": "fw version:[aaalpha] bios version:[bbalpha]",
+  "variants": [
+    "fw version:[xxbeta] bios version:[yybeta]",
+    "fw version:[gammagamma] bios version:[deltadelta]",
+    "fw version:[v3.2.1] bios version:[v2.0.5]",
+    "fw version:[release1] bios version:[patch3]"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "Fan speeds ( aaalpha bbalpha ccalpha ddalpha eealpha ffalpha )",
+  "variants": [
+    "Fan speeds ( 1000 RPM 2000 RPM 1500 RPM 1800 RPM 2200 RPM 1600 RPM )",
+    "Fan speeds ( xyz1 abc2 def3 ghi4 jkl5 mno6 )",
+    "Fan speeds ( 75% 80% 90% 85% 70% 95% )",
+    "Fan speeds ( fan1 fan2 fan3 fan4 fan5 fan6 )"
+  ]
+}

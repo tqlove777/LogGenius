@@ -1,0 +1,9 @@
+{
+  "seed": "getCellLocation is blocked by permission manager uid:aaalpha pid:bbalpha",
+  "variants": [
+    "getCellLocation is blocked by permission manager uid:1001 pid:2001",
+    "getCellLocation is blocked by permission manager uid:3002 pid:4002",
+    "getCellLocation is blocked by permission manager uid:5003 pid:6003",
+    "getCellLocation is blocked by permission manager uid:7004 pid:8004"
+  ]
+}

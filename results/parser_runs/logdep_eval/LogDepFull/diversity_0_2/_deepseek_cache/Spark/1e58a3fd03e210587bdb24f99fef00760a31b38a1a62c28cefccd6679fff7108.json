@@ -1,0 +1,9 @@
+{
+  "seed": "Input split: hdfs://aaalpha",
+  "variants": [
+    "Input split: hdfs://bravo",
+    "Input split: hdfs://gammagamma",
+    "Input split: hdfs://delta-one",
+    "Input split: hdfs://epsilon-2"
+  ]
+}

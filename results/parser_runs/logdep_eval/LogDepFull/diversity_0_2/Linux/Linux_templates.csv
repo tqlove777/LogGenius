@@ -1,0 +1,69 @@
+*** info mice c ( <*> ) 64
+<*> HIGHMEM available 64
+<*> LOWMEM available 64
+ACPI disabled because your bios is from <*> and too old 64
+ACPI Subsystem revision <*> 64
+ALERT exited abnormally with <*> 64
+ANONYMOUS FTP LOGIN FROM <*> ( anonymous ) 64
+apm BIOS version <*> Flags <*> ( Driver version <*> ) 64
+audit ( <*> ) initialized 64
+Authentication failed from <*> ( <*> ) Permission denied in replay cache code 64
+Authentication failed from <*> ( <*> ) Software caused connection abort 64
+authentication failure logname = uid = <*> euid = <*> tty = <*> ruser = rhost = 64
+authentication failure logname = uid = <*> euid = <*> tty = NODEVssh ruser = rhost = <*> 64
+BIOS e820 <*> ( reserved ) 64
+BIOS e820 <*> ( usable ) 64
+Built <*> zonelists 64
+connection from <*> ( <*> ) at <*> 64
+CPU <*> irqstacks hard = <*> soft = <*> 64
+CPU Intel Pentium III ( Coppermine ) stepping <*> 64
+CPU L1 I cache <*> L1 D cache <*> 64
+CPU L2 cache <*> 64
+creating device node <*> 64
+Dentry cache hash table entries <*> ( order <*> bytes ) 64
+Detected <*> MHz processor 64
+DMA zone <*> pages LIFO batch <*> 64
+DMI <*> present 64
+Dquot cache hash table entries <*> ( order <*> bytes ) 64
+HCI daemon ver <*> started 64
+HighMem zone <*> pages LIFO batch <*> 64
+imps2 Auto detected intellimouse PS <*> 64
+Initializing CPU <*> 64
+Inode cache hash table entries <*> ( order <*> bytes ) 64
+Intel machine check reporting enabled on CPU <*> 64
+Kernel command line ro <*> = LABEL = rhgb quiet 64
+kernel core uses pid = <*> 64
+klogd <*> log source = <*> started 64
+Linux agpgart interface <*> ( c ) Dave Jones 64
+Linux Plug and Play Support <*> ( c ) Adam Belay 64
+Linux version <*> ( bhcompile <*> )( gcc version <*> ( Red Hat Linux <*> )) <*> EDT <*> 64
+mapped <*> trampoline to <*> 64
+Memory <*> available ( <*> kernel code <*> reserved <*> data <*> init <*> highmem ) 64
+Mount cache hash table entries <*> ( order <*> bytes ) 64
+mtrr <*> ( <*> ) 64
+NET Registered protocol family <*> 64
+Normal zone <*> pages LIFO batch <*> 64
+On node <*> totalpages <*> 64
+PCI PCI BIOS revision <*> entry at <*> last bus = <*> 64
+PCI Probing PCI hardware ( bus <*> ) 64
+PCI Using configuration type <*> 64
+PCI Using IRQ router <*> at <*> 64
+pci hotplug PCI Hot Plug PCI Core version <*> 64
+PID hash table entries <*> ( order <*> bytes ) 64
+Real Time Clock Driver <*> 64
+Received SNMP packet ( s ) from <*> 64
+removing device node <*> 64
+<*> LOGIN ON tty2 64
+sdpd <*> started 64
+Security Scaffold <*> initialized 64
+session closed for user <*> 64
+session opened for user <*> by ( uid = <*> ) 64
+session opened for user <*> by LOGIN ( uid = <*> ) 64
+Total HugeTLB memory allocated <*> 64
+Transparent bridge <*> 64
+User unknown timed out after <*> seconds at <*> 64
+Version <*> Starting 64
+VFS Disk quotas <*> 64
+authentication failure logname = uid = <*> euid = <*> tty = NODEVssh ruser = rhost = <*> user = <*> 192
+Calibrating delay loop <*> BogoMIPS 64
+Console colour VGA <*> 64

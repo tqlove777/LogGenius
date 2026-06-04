@@ -1,0 +1,9 @@
+{
+  "seed": "connection from aaalpha (bbalpha) at ccalpha:ddalpha:eealpha",
+  "variants": [
+    "connection from server01 (us-east-1) at 10.0.0.1:8080:sessionA",
+    "connection from node42 (europe-west) at 192.168.1.50:443:sessionX",
+    "connection from host12 (asia-east) at 172.16.0.5:9090:sessionB",
+    "connection from client07 (us-west-2) at 203.0.113.10:3306:sessionZ"
+  ]
+}

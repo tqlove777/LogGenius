@@ -1,0 +1,9 @@
+{
+  "seed": "Input size for job aaalpha = bbalpha. Number of splits = ccalpha",
+  "variants": [
+    "Input size for job job_789 = 2048 MB. Number of splits = 64",
+    "Input size for job data_pipeline_42 = 512 MB. Number of splits = 8",
+    "Input size for job etl_task_xyz = 1.5 GB. Number of splits = 32",
+    "Input size for job batch_001 = 10240 KB. Number of splits = 128"
+  ]
+}

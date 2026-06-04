@@ -1,0 +1,9 @@
+{
+  "seed": "Failed to get next element [HRESULT = aaalpha - CBS_E_MANIFEST_INVALID_ITEM]",
+  "variants": [
+    "Failed to get next element [HRESULT = 0x80070002 - CBS_E_MANIFEST_INVALID_ITEM]",
+    "Failed to get next element [HRESULT = bbbeta - CBS_E_MANIFEST_INVALID_ITEM]",
+    "Failed to get next element [HRESULT = 0x8024001e - CBS_E_MANIFEST_INVALID_ITEM]",
+    "Failed to get next element [HRESULT = gammag - CBS_E_MANIFEST_INVALID_ITEM]"
+  ]
+}

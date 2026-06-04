@@ -1,0 +1,9 @@
+{
+  "seed": "Device: aaalpha, Temperature changed bbalpha Celsius to ccalpha Celsius since last report",
+  "variants": [
+    "Device: beta-01, Temperature changed 45.2 Celsius to 48.7 Celsius since last report",
+    "Device: gamma-2, Temperature changed 60.0 Celsius to 62.5 Celsius since last report",
+    "Device: delta-3, Temperature changed 38.8 Celsius to 41.1 Celsius since last report",
+    "Device: epsilon-4, Temperature changed 72.3 Celsius to 75.9 Celsius since last report"
+  ]
+}

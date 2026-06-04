@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error loading aaalpha: invalid or missing program image, No such file or directory",
+  "variants": [
+    "ciod: Error loading bravobeta: invalid or missing program image, No such file or directory",
+    "ciod: Error loading charliegamma: invalid or missing program image, No such file or directory",
+    "ciod: Error loading deltaomega: invalid or missing program image, No such file or directory",
+    "ciod: Error loading echozeta: invalid or missing program image, No such file or directory"
+  ]
+}

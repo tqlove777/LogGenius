@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: LOGIN chdir(aaalpha) failed: Input/output error",
+  "variants": [
+    "ciod: LOGIN chdir(bbbeta) failed: Input/output error",
+    "ciod: LOGIN chdir(gggamma) failed: Input/output error",
+    "ciod: LOGIN chdir(zzzeta) failed: Input/output error",
+    "ciod: LOGIN chdir(ppdelta) failed: Input/output error"
+  ]
+}

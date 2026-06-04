@@ -1,0 +1,9 @@
+{
+  "seed": "mod_jk child init aaalpha bbalpha",
+  "variants": [
+    "mod_jk child init betabeta gammagamma",
+    "mod_jk child init deltadelta epsilonepsilon",
+    "mod_jk child init zetazeta etatheta",
+    "mod_jk child init iotaiota kappakappa"
+  ]
+}

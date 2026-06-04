@@ -1,0 +1,9 @@
+{
+  "seed": "animateCollapsePanels:flags=aaalpha, force=bbalpha, delayed=ccalpha, mExpandedVisible=ddalpha",
+  "variants": [
+    "animateCollapsePanels:flags=xxbeta, force=yybeta, delayed=zzbeta, mExpandedVisible=wwbeta",
+    "animateCollapsePanels:flags=mmgamma, force=nngamma, delayed=oogamma, mExpandedVisible=ppgamma",
+    "animateCollapsePanels:flags=qqdelta, force=rrdelta, delayed=ssdelta, mExpandedVisible=ttdelta",
+    "animateCollapsePanels:flags=uuepsilon, force=vvepsilon, delayed=wweepsilon, mExpandedVisible=xxepsilon"
+  ]
+}

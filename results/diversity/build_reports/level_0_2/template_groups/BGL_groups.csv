@@ -1,0 +1,101 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+BGL,0.2,0.2,E1,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,"<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds"
+BGL,0.2,0.2,E2,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,"<*> ddr errors(s) detected and corrected on rank <*>, symbol <*>, bit <*>"
+BGL,0.2,0.2,E3,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,<*> double-hummer alignment exceptions
+BGL,0.2,0.2,E4,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,<*> floating point alignment exceptions
+BGL,0.2,0.2,E5,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,<*> L3 EDRAM error(s) (dcr <*>) detected and corrected
+BGL,0.2,0.2,E6,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,<*> L3 EDRAM error(s) (dcr <*>) detected and corrected over <*> seconds
+BGL,0.2,0.2,E7,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,<*> microseconds spent in the rbs signal handler during <*> calls. <*> microseconds was the maximum time for a single instance of a correctable ddr.
+BGL,0.2,0.2,E8,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,<*> torus receiver x+ input pipe error(s) (dcr <*>) detected and corrected
+BGL,0.2,0.2,E9,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,<*> torus receiver y+ input pipe error(s) (dcr <*>) detected and corrected
+BGL,0.2,0.2,E10,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,<*> torus receiver z+ input pipe error(s) (dcr <*>) detected and corrected
+BGL,0.2,0.2,E11,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,<*> torus sender z- retransmission error(s) (dcr <*>) detected and corrected over <*> seconds
+BGL,0.2,0.2,E12,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,"<*> total interrupts. <*> critical input interrupts. <*> microseconds total spent on critical input interrupts, <*> microseconds max time in a critical input interrupt."
+BGL,0.2,0.2,E13,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected
+BGL,0.2,0.2,E14,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> seconds
+BGL,0.2,0.2,E15,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,auxiliary processor.........................<*>
+BGL,0.2,0.2,E16,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,byte ordering exception.....................<*>
+BGL,0.2,0.2,E18,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,"CE sym <*>, at <*>, mask <*>"
+BGL,0.2,0.2,E19,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,ciod: cpu <*> at treeaddr <*> sent unrecognized message <*>
+BGL,0.2,0.2,E20,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,ciod: duplicate canonical-rank <*> to logical-rank <*> mapping at line <*> of node map file <*>
+BGL,0.2,0.2,E21,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,ciod: Error creating node map from file <*>: Bad file descriptor
+BGL,0.2,0.2,E22,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,ciod: Error creating node map from file <*>: Block device required
+BGL,0.2,0.2,E23,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,ciod: Error creating node map from file <*>: No child processes
+BGL,0.2,0.2,E24,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,ciod: Error creating node map from file <*>: Permission denied
+BGL,0.2,0.2,E25,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,"ciod: Error loading <*>: invalid or missing program image, Exec format error"
+BGL,0.2,0.2,E26,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,"ciod: Error loading <*>: invalid or missing program image, Permission denied"
+BGL,0.2,0.2,E27,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"ciod: Error loading <*>: program image too big, <*> > <*>"
+BGL,0.2,0.2,E28,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,"ciod: Error loading <*>: invalid or missing program image, No such file or directory"
+BGL,0.2,0.2,E29,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*>:<*>: Link has been severed
+BGL,0.2,0.2,E30,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"ciod: Error reading message prefix on CioStream socket to <*>:<*>, Connection reset by peer"
+BGL,0.2,0.2,E31,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"ciod: Error reading message prefix on CioStream socket to <*>:<*>, Connection timed out"
+BGL,0.2,0.2,E32,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"ciod: Error reading message prefix on CioStream socket to <*>:<*>, Link has been severed"
+BGL,0.2,0.2,E33,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,ciod: failed to read message prefix on control stream (CioStream socket to <*>:<*>
+BGL,0.2,0.2,E34,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,ciod: generated <*> core files for program <*>
+BGL,0.2,0.2,E36,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,ciod: LOGIN chdir(<*>) failed: Input/output error
+BGL,0.2,0.2,E37,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,ciod: LOGIN chdir(<*>) failed: No such file or directory
+BGL,0.2,0.2,E38,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,ciod: Message code <*> is not <*> or <*>
+BGL,0.2,0.2,E39,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,ciod: Missing or invalid fields on line <*> of node map file <*>
+BGL,0.2,0.2,E41,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,"ciod: Received signal <*>, code=<*>, errno=<*>, address=<*>"
+BGL,0.2,0.2,E42,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,ciod: Z coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>
+BGL,0.2,0.2,E43,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,core configuration register: <*>
+BGL,0.2,0.2,E44,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,critical input interrupt (unit=<*> bit=<*>): warning for torus y+ wire
+BGL,0.2,0.2,E45,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,critical input interrupt (unit=<*> bit=<*>): warning for torus z- wire
+BGL,0.2,0.2,E46,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"critical input interrupt (unit=<*> bit=<*>): warning for torus z+ wire, suppressing further interrupts of same type"
+BGL,0.2,0.2,E47,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"critical input interrupt (unit=<*> bit=<*>): warning for tree C1 wire, suppressing further interrupts of same type"
+BGL,0.2,0.2,E48,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,critical input interrupt enable...<*>
+BGL,0.2,0.2,E49,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,data address space................<*>
+BGL,0.2,0.2,E50,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,data address: <*>
+BGL,0.2,0.2,E53,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,data store interrupt caused by dcbf.........<*>
+BGL,0.2,0.2,E54,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,data store interrupt caused by icbi.........<*>
+BGL,0.2,0.2,E56,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,dbcr0=<*> dbsr=<*> ccr0=<*>
+BGL,0.2,0.2,E57,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,debug interrupt enable............<*>
+BGL,0.2,0.2,E58,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,debug wait enable.................<*>
+BGL,0.2,0.2,E59,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,disable store gathering..................<*>
+BGL,0.2,0.2,E61,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,exception syndrome register: <*>
+BGL,0.2,0.2,E62,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,floating point instr. enabled.....<*>
+BGL,0.2,0.2,E63,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,floating pt ex mode <*> enable......<*>
+BGL,0.2,0.2,E64,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,force load/store alignment...............<*>
+BGL,0.2,0.2,E65,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,fpr29=<*>
+BGL,0.2,0.2,E66,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,fraction rounded.........................<*>
+BGL,0.2,0.2,E67,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,generating core.<*>
+BGL,0.2,0.2,E68,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,guaranteed data cache block touch........<*>
+BGL,0.2,0.2,E69,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,guaranteed instruction cache block touch.<*>
+BGL,0.2,0.2,E70,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,iar <*> dear <*>
+BGL,0.2,0.2,E71,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,icache prefetch depth....................<*>
+BGL,0.2,0.2,E72,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,icache prefetch threshold................<*>
+BGL,0.2,0.2,E73,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,Ido chip status changed: <*> ip=<*> v=<*> t=<*> status=M <*>
+BGL,0.2,0.2,E74,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"idoproxydb hit ASSERT condition: ASSERT expression=<*> Source file=idotransportmgr.cpp Source line=<*> Function=int IdoTransportMgr::SendPacket(IdoUdpMgr*, BglCtlPavTrace*)"
+BGL,0.2,0.2,E75,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,instruction address space.........<*>
+BGL,0.2,0.2,E76,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,instruction address: <*>
+BGL,0.2,0.2,E79,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,lr:<*> cr:<*> xer:<*> ctr:<*>
+BGL,0.2,0.2,E80,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Lustre mount FAILED : <*> : block_id : location
+BGL,0.2,0.2,E81,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,Lustre mount FAILED : <*> : point <*>
+BGL,0.2,0.2,E82,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,MACHINE CHECK DCR read timeout (mc=<*> iar <*> lr <*>)
+BGL,0.2,0.2,E83,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,machine check enable..............<*>
+BGL,0.2,0.2,E84,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,machine check: i-fetch......................<*>
+BGL,0.2,0.2,E85,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,machine state register: <*>
+BGL,0.2,0.2,E86,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Machine State Register: <*>
+BGL,0.2,0.2,E87,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,minus normalized number..................<*>
+BGL,0.2,0.2,E88,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,New ido chip inserted into the database: <*> ip=<*> v=<*> t=<*>
+BGL,0.2,0.2,E89,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"NFS Mount failed on <*>, slept <*> seconds, retrying (<*>)"
+BGL,0.2,0.2,E93,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,"Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*>, found <*>"
+BGL,0.2,0.2,E95,0,64,0.277344,0.27656615188344,41 6 6 6 5,6,"PrepareForService shutting down Node card(mLctn(<*>), mCardSernum(<*>), mLp(<*>), mIp(<*>), mType(<*>)) as part of Service Action <*>"
+BGL,0.2,0.2,E96,0,64,0.277344,0.27656615188344,41 6 6 6 5,6,"PrepareForService shutting down NodeCard(mLctn(<*>), mCardSernum(<*>), mLp(<*>), mIp(<*>), mType(<*>)) as part of Service Action <*>"
+BGL,0.2,0.2,E97,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"problem state (<*>=sup,<*>=usr).......<*>"
+BGL,0.2,0.2,E99,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: fp cr field .............<*>
+BGL,0.2,0.2,E100,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: fp cr update.............<*>
+BGL,0.2,0.2,E101,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: illegal instruction......<*>
+BGL,0.2,0.2,E102,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: imprecise exception......<*>
+BGL,0.2,0.2,E103,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: privileged instruction...<*>
+BGL,0.2,0.2,E104,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: trap instruction.........<*>
+BGL,0.2,0.2,E105,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,program interrupt: unimplemented operation..<*>
+BGL,0.2,0.2,E106,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,r24=<*> r25=<*> r26=<*> r27=<*>
+BGL,0.2,0.2,E109,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,rts tree/torus link training failed: wanted: <*> got: <*>
+BGL,0.2,0.2,E111,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,rts: kernel terminated for reason <*>
+BGL,0.2,0.2,E112,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,"rts: kernel terminated for reason <*>: bad message header: invalid cpu, type=<*>, cpu=<*>, index=<*>, total=<*>"
+BGL,0.2,0.2,E114,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,size of scratchpad portion of L3.........<*> (<*>)
+BGL,0.2,0.2,E116,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,store operation.............................<*>
+BGL,0.2,0.2,E118,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,total of <*> ddr error(s) detected and corrected
+BGL,0.2,0.2,E119,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,total of <*> ddr error(s) detected and corrected over <*> seconds
+BGL,0.2,0.2,E120,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,wait state enable.................<*>

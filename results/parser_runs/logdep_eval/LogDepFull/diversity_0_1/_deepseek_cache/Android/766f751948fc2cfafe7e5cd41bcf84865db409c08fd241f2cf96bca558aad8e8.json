@@ -1,0 +1,9 @@
+{
+  "seed": "addNotification key=aaalpha|bbalpha|ccalpha|ddalpha|eealpha",
+  "variants": [
+    "addNotification key=xxbeta|yybeta|zzbeta|aabeta|bbbeta",
+    "addNotification key=11gamma|22gamma|33gamma|44gamma|55gamma",
+    "addNotification key=mmdelta|nndelta|oodelta|ppdelta|qqdelta",
+    "addNotification key=rr1|ss2|tt3|uu4|vv5"
+  ]
+}

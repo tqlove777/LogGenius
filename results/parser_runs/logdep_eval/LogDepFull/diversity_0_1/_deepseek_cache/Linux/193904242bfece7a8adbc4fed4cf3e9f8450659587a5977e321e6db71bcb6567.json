@@ -1,0 +1,9 @@
+{
+  "seed": "Authentication failed from aaalpha (bbalpha): Permission denied in replay cache code",
+  "variants": [
+    "Authentication failed from user1 (host1): Permission denied in replay cache code",
+    "Authentication failed from beta_user (gamma_host): Permission denied in replay cache code",
+    "Authentication failed from admin123 (server01): Permission denied in replay cache code",
+    "Authentication failed from test_user (local_host): Permission denied in replay cache code"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "Connecting to ResourceManager at aaalpha/bbalpha:ccalpha",
+  "variants": [
+    "Connecting to ResourceManager at betaone/gammaone:deltaone",
+    "Connecting to ResourceManager at node42/cluster1:8080",
+    "Connecting to ResourceManager at master1/rmhost:8032",
+    "Connecting to ResourceManager at primary/backup:9090"
+  ]
+}

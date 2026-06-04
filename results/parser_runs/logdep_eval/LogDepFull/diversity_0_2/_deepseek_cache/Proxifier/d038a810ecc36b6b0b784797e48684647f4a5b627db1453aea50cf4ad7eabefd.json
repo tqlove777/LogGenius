@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha error : Could not connect to proxy ccalpha:ddalpha - Could not resolve eealpha error ffalpha",
+  "variants": [
+    "aaalpha:bbalpha error : Could not connect to proxy ccalpha:ddalpha - Could not resolve eealpha error ffalpha",
+    "aabeta:bbbeta error : Could not connect to proxy ccbeta:ddbeta - Could not resolve eebeta error ffbeta",
+    "aagamma:bbgamma error : Could not connect to proxy ccgamma:ddgamma - Could not resolve eegamma error ffgamma",
+    "aadelta:bbdelta error : Could not connect to proxy ccdelta:dddelta - Could not resolve eedelta error ffdelta"
+  ]
+}

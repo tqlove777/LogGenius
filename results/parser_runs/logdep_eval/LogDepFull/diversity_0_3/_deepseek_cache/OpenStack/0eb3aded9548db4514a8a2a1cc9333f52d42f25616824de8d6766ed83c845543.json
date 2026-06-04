@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Total memory: bbalpha MB, used: ccalpha MB",
+  "variants": [
+    "[instance: aabb01] Total memory: bbdelta MB, used: ccgamma MB",
+    "[instance: ccgamma] Total memory: bbepsilon MB, used: cczeta MB",
+    "[instance: ddeta] Total memory: bbtheta MB, used: cceta MB",
+    "[instance: eetheta] Total memory: bbiota MB, used: cckappa MB"
+  ]
+}

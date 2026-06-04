@@ -1,0 +1,42 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+OpenStack,0.2,0.2,E1,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,"[instance: <*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU"
+OpenStack,0.2,0.2,E2,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] Claim successful
+OpenStack,0.2,0.2,E3,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] Creating image
+OpenStack,0.2,0.2,E4,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,[instance: <*>] Deleting instance files <*>
+OpenStack,0.2,0.2,E5,1,64,0.277344,0.27656615188344,41 6 6 6 5,2,[instance: <*>] Deletion of <*> complete
+OpenStack,0.2,0.2,E6,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,"[instance: <*>] disk limit not specified, defaulting to unlimited"
+OpenStack,0.2,0.2,E7,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.
+OpenStack,0.2,0.2,E8,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] Instance destroyed successfully.
+OpenStack,0.2,0.2,E9,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] Instance spawned successfully.
+OpenStack,0.2,0.2,E10,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"[instance: <*>] memory limit: <*> MB, free: <*> MB"
+OpenStack,0.2,0.2,E11,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] Terminating instance
+OpenStack,0.2,0.2,E12,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,[instance: <*>] Took <*> seconds to build instance.
+OpenStack,0.2,0.2,E13,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,[instance: <*>] Took <*> seconds to deallocate network for instance.
+OpenStack,0.2,0.2,E14,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.
+OpenStack,0.2,0.2,E15,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,[instance: <*>] Took <*> seconds to spawn the instance on the hypervisor.
+OpenStack,0.2,0.2,E16,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"[instance: <*>] Total disk: <*> GB, used: <*> GB"
+OpenStack,0.2,0.2,E17,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"[instance: <*>] Total memory: <*> MB, used: <*> MB"
+OpenStack,0.2,0.2,E18,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,"[instance: <*>] Total vcpu: <*> VCPU, used: <*> VCPU"
+OpenStack,0.2,0.2,E19,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,"[instance: <*>] vcpu limit not specified, defaulting to unlimited"
+OpenStack,0.2,0.2,E20,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] VM Paused (Lifecycle Event)
+OpenStack,0.2,0.2,E21,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] VM Resumed (Lifecycle Event)
+OpenStack,0.2,0.2,E22,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] VM Started (Lifecycle Event)
+OpenStack,0.2,0.2,E23,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,[instance: <*>] VM Stopped (Lifecycle Event)
+OpenStack,0.2,0.2,E24,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,"<*> ""DELETE <*>"" status: <*> len: <*> time: <*>"
+OpenStack,0.2,0.2,E25,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,"<*> ""GET <*>"" status: <*> len: <*> time: <*>"
+OpenStack,0.2,0.2,E26,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,"<*> ""POST <*>"" status: <*> len: <*> time: <*>"
+OpenStack,0.2,0.2,E27,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Active base files: <*>
+OpenStack,0.2,0.2,E28,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Auditing locally available compute resources for node <*>
+OpenStack,0.2,0.2,E29,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Base or swap file too young to remove: <*>
+OpenStack,0.2,0.2,E30,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Compute_service record updated for <*>
+OpenStack,0.2,0.2,E31,0,64,0.277344,0.27656615188344,41 6 6 6 5,6,Creating event network-vif-plugged:<*>-<*>-<*>-<*>-<*> for instance <*>
+OpenStack,0.2,0.2,E32,0,64,0.277344,0.27656615188344,41 6 6 6 5,7,Final resource view: name=<*> phys_ram=<*> used_ram=<*> phys_disk=<*> used_disk=<*> total_vcpus=<*> used_vcpus=<*> pci_stats=[]
+OpenStack,0.2,0.2,E34,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,image <*> at (<*>): checking
+OpenStack,0.2,0.2,E35,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,"image <*> at (<*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage"
+OpenStack,0.2,0.2,E36,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Removable base files: <*>
+OpenStack,0.2,0.2,E37,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Removing base or swap file: <*>
+OpenStack,0.2,0.2,E39,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Successfully synced instances from host '<*>'.
+OpenStack,0.2,0.2,E40,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,The instance sync for host '<*>' did not match. Re-created its InstanceList.
+OpenStack,0.2,0.2,E41,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"Total usable vcpus: <*>, total allocated vcpus: <*>"
+OpenStack,0.2,0.2,E42,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Unknown base file: <*>
+OpenStack,0.2,0.2,E43,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor."

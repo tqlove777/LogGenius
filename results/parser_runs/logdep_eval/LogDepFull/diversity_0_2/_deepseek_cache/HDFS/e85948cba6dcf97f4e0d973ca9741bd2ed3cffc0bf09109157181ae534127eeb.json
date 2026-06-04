@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* NameSystem.addStoredBlock: blockMap updated: aaalpha:bbalpha is added to ccalpha size ddalpha",
+  "variants": [
+    "BLOCK* NameSystem.addStoredBlock: blockMap updated: beta1:gamma1 is added to delta1 size epsilon1",
+    "BLOCK* NameSystem.addStoredBlock: blockMap updated: zeta2:eta2 is added to theta2 size iota2",
+    "BLOCK* NameSystem.addStoredBlock: blockMap updated: kappa3:lambda3 is added to mu3 size nu3",
+    "BLOCK* NameSystem.addStoredBlock: blockMap updated: omicron4:pi4 is added to rho4 size sigma4"
+  ]
+}

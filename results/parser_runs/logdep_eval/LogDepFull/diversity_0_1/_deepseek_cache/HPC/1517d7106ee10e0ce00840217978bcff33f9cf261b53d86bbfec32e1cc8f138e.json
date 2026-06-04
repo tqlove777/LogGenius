@@ -1,0 +1,9 @@
+{
+  "seed": "ClusterFileSystem: There is no server for ServerFileSystem domain aaalpha",
+  "variants": [
+    "ClusterFileSystem: There is no server for ServerFileSystem domain betabeta",
+    "ClusterFileSystem: There is no server for ServerFileSystem domain gammagamma",
+    "ClusterFileSystem: There is no server for ServerFileSystem domain deltadelta",
+    "ClusterFileSystem: There is no server for ServerFileSystem domain epsilonepsilon"
+  ]
+}

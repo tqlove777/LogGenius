@@ -1,0 +1,9 @@
+{
+  "seed": "Event Writer setup for JobId: aaalpha, File: hdfs://bbalpha",
+  "variants": [
+    "Event Writer setup for JobId: bbdelta, File: hdfs://gggamma",
+    "Event Writer setup for JobId: ccbeta, File: hdfs://dddelta",
+    "Event Writer setup for JobId: eegamma, File: hdfs://ffepsilon",
+    "Event Writer setup for JobId: hhzeta, File: hdfs://iieta"
+  ]
+}

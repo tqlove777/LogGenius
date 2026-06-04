@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error reading message prefix on CioStream socket to aaalpha:bbalpha, Link has been severed",
+  "variants": [
+    "ciod: Error reading message prefix on CioStream socket to beta:gamma, Link has been severed",
+    "ciod: Error reading message prefix on CioStream socket to delta:epsilon, Link has been severed",
+    "ciod: Error reading message prefix on CioStream socket to zeta:eta, Link has been severed",
+    "ciod: Error reading message prefix on CioStream socket to theta:iota, Link has been severed"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "Dentry cache hash table entries: aaalpha (order: bbalpha, ccalpha bytes)",
+  "variants": [
+    "Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)",
+    "Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes)",
+    "Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)",
+    "Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)"
+  ]
+}

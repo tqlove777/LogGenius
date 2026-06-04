@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha error : A connection request was canceled before the completion.",
+  "variants": [
+    "aaalpha:bbalpha error : A connection request was canceled before the completion.",
+    "bbbeta:ccbeta error : A connection request was canceled before the completion.",
+    "aalpha:bbeta error : A connection request was canceled before the completion.",
+    "ccgamma:ddgamma error : A connection request was canceled before the completion."
+  ]
+}

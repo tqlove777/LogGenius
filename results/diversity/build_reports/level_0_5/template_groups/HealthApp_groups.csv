@@ -1,0 +1,52 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+HealthApp,0.5,0.5,E1,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,4,Alarm uploadStaticsToDB totalSteps=<*>:<*>:<*>:<*>
+HealthApp,0.5,0.5,E2,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,"bulkSaveDetailHiHealthData() size = <*>,totalTime = <*>"
+HealthApp,0.5,0.5,E3,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,calculateAltitudeWithCache totalAltitude=<*>
+HealthApp,0.5,0.5,E4,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,calculateCaloriesWithCache totalCalories=<*>
+HealthApp,0.5,0.5,E5,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,"checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is <*> oldDay is <*>"
+HealthApp,0.5,0.5,E6,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,"checkFirstSyncByType no such data in db ,type is <*> deviceCode is <*>"
+HealthApp,0.5,0.5,E15,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,"getAppContext() isAppValid health or wear, packageName = <*>"
+HealthApp,0.5,0.5,E17,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,getDiffTotalSteps= <*>##<*>
+HealthApp,0.5,0.5,E19,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,getStepCounterStatus= <*>
+HealthApp,0.5,0.5,E20,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,3,getTodayBasicStandardSteps= <*>##<*>##<*>
+HealthApp,0.5,0.5,E21,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,getTodaySportData mStepsRecordManager=<*>
+HealthApp,0.5,0.5,E22,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,6,getTodayTotalDetailSteps = <*>##<*>##<*>##<*>##<*>##<*>
+HealthApp,0.5,0.5,E24,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,initDataPrivacy the dataPrivacy is <*>
+HealthApp,0.5,0.5,E27,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,initUserPrivacy the userPrivacy is <*>
+HealthApp,0.5,0.5,E29,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,InsertCallBack() onSuccess type = <*> data=<*>
+HealthApp,0.5,0.5,E30,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,InsertEvent success begin:<*> end:<*>
+HealthApp,0.5,0.5,E31,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,"insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = <*>,errorMessage = ERR_DATA_INSERT"
+HealthApp,0.5,0.5,E32,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,insertHiHealthData() checkAppType <*> appID = <*>
+HealthApp,0.5,0.5,E33,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,insertHiHealthData() end totalTime = <*>
+HealthApp,0.5,0.5,E34,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,5,"insertHiHealthData() size = <*>,app = <*>,One Data Type = <*>,packageName = <*>,writeStatType = <*>"
+HealthApp,0.5,0.5,E35,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,isScreenOn <*>
+HealthApp,0.5,0.5,E37,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,4,"new date =<*>, type=<*>,<*>,old=<*>"
+HealthApp,0.5,0.5,E38,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,next day:<*>
+HealthApp,0.5,0.5,E39,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,4,onExtend:<*> <*> <*> <*>
+HealthApp,0.5,0.5,E42,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,onStandStepChanged <*>
+HealthApp,0.5,0.5,E45,1,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,registersensorsuccess: <*>
+HealthApp,0.5,0.5,E46,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,reload : <*> restar <*>
+HealthApp,0.5,0.5,E47,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,4,REPORT : <*> <*> <*> <*>
+HealthApp,0.5,0.5,E49,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,3,"saveHealthDetailData() deviceID = <*>,clientID=<*>,id=<*>"
+HealthApp,0.5,0.5,E50,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,"saveHealthDetailData() saveOneDetailData fail hiHealthData = <*>,type = <*>"
+HealthApp,0.5,0.5,E51,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,"saveRealTimeHealthDatasStat() size = <*>,totalTime = <*>"
+HealthApp,0.5,0.5,E52,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,4,"saveStatData() type =<*>,time = <*>,statClient = <*>,who is <*>"
+HealthApp,0.5,0.5,E55,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,setBasicStandardSteps basicStandardStep=<*> restartSteps=<*>
+HealthApp,0.5,0.5,E56,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,setDiffTotalSteps=<*>
+HealthApp,0.5,0.5,E57,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,setGoalNotifiShownRecord <*> <*>
+HealthApp,0.5,0.5,E58,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,setTodayTotalDetailSteps=<*>
+HealthApp,0.5,0.5,E60,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,setWriteDBLastDataMinute=<*>
+HealthApp,0.5,0.5,E61,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,"startInsertSportSync first <*> steps sync,do all sync"
+HealthApp,0.5,0.5,E62,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,"startInsertSportSync start auto sync,app is <*>"
+HealthApp,0.5,0.5,E63,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,startListenerChange subscribeList = [<*>]
+HealthApp,0.5,0.5,E64,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,8,"startSync hiSyncOption = HiSyncOption{syncAction=<*>, syncMethod=<*>, syncScope=<*>, syncDataType=<*>, syncModel=<*>, pushAction=<*>},app = <*> who = <*>"
+HealthApp,0.5,0.5,E66,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,stepSyncOrNot appSynTimes is <*>
+HealthApp,0.5,0.5,E67,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,"stepSyncOrNot appSynTimes is <*>, statsyncTimes is <*>"
+HealthApp,0.5,0.5,E68,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,theDayChanged <*>
+HealthApp,0.5,0.5,E69,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,"timeStamp back,extendReportTimeStamp=<*>"
+HealthApp,0.5,0.5,E70,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,tryToRecordAsBasicStepData bWrite <*>
+HealthApp,0.5,0.5,E71,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,4,<*>|<*>|<*>|<*>
+HealthApp,0.5,0.5,E72,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,5,"upLoadOneMinuteDataToEngine time=<*>,<*>,<*>,<*>,<*>"
+HealthApp,0.5,0.5,E73,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,uploadStaticsToDB failed message=<*>
+HealthApp,0.5,0.5,E74,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,2,uploadStaticsToDB() onResult type = <*> obj=<*>
+HealthApp,0.5,0.5,E75,0,64,0.613281,0.6132183325949134,19 3 3 3 3 3 3 3 3 3 3 3 3 3 2 2 2,1,writeDataToDB size <*>

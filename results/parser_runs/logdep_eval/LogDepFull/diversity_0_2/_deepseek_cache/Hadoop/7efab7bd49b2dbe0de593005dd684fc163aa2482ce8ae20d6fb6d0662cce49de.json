@@ -1,0 +1,9 @@
+{
+  "seed": "DFSOutputStream ResponseProcessor exception for block BP-aaalpha:bbalpha",
+  "variants": [
+    "DFSOutputStream ResponseProcessor exception for block BP-betabeta:gammabeta",
+    "DFSOutputStream ResponseProcessor exception for block BP-deltadelta:epsilonbeta",
+    "DFSOutputStream ResponseProcessor exception for block BP-zetazeta:etazeta",
+    "DFSOutputStream ResponseProcessor exception for block BP-thetatheta:iotatheta"
+  ]
+}

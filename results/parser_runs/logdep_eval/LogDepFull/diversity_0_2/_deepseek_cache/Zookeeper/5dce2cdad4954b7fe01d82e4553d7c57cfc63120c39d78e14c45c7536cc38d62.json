@@ -1,0 +1,9 @@
+{
+  "seed": "Exception causing close of session aaalpha due to java.io.IOException: ZooKeeperServer not running",
+  "variants": [
+    "Exception causing close of session bbbbeta due to java.io.IOException: ZooKeeperServer not running",
+    "Exception causing close of session gammagamma due to java.io.IOException: ZooKeeperServer not running",
+    "Exception causing close of session deltadelta due to java.io.IOException: ZooKeeperServer not running",
+    "Exception causing close of session epsilonepsilon due to java.io.IOException: ZooKeeperServer not running"
+  ]
+}

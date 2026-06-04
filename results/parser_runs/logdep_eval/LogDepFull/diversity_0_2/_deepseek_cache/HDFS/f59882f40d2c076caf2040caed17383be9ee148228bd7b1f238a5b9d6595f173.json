@@ -1,0 +1,9 @@
+{
+  "seed": "Received block aaalpha of size bbalpha from ccalpha",
+  "variants": [
+    "Received block bb_beta of size 1024 from /host/node1",
+    "Received block cc_gamma of size 2048 from /data/disk2",
+    "Received block dd_delta of size 4096 from 192.168.1.10",
+    "Received block ee_epsilon of size 8192 from storage_cluster_a"
+  ]
+}

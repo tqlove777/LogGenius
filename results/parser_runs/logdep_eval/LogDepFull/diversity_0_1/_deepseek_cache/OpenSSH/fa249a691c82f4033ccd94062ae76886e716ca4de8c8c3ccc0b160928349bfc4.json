@@ -1,0 +1,9 @@
+{
+  "seed": "error: Received disconnect from aaalpha: bbalpha: No more user authentication methods available. [preauth]",
+  "variants": [
+    "error: Received disconnect from betaserver: gamma01: No more user authentication methods available. [preauth]",
+    "error: Received disconnect from 192.168.1.100: node-5: No more user authentication methods available. [preauth]",
+    "error: Received disconnect from host-xyz: user42: No more user authentication methods available. [preauth]",
+    "error: Received disconnect from 10.0.0.55: db-master: No more user authentication methods available. [preauth]"
+  ]
+}

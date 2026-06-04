@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha error : Could not connect to proxy ccalpha:ddalpha - connection attempt failed with error eealpha",
+  "variants": [
+    "aaalpha:bbalpha error : Could not connect to proxy 10.0.0.1:8080 - connection attempt failed with error timeout",
+    "aabeta:bbbeta error : Could not connect to proxy cbeta:ddbeta - connection attempt failed with error 10060",
+    "aagamma:bbgamma error : Could not connect to proxy proxy.example.com:3128 - connection attempt failed with error connection refused",
+    "aadelta:bbdelta error : Could not connect to proxy 192.168.1.100:8888 - connection attempt failed with error network unreachable"
+  ]
+}

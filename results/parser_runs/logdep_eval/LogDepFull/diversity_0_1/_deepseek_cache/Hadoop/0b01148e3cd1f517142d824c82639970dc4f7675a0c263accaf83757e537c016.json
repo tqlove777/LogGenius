@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha TaskAttempt Transitioned from FAIL_TASK_CLEANUP to FAILED",
+  "variants": [
+    "aaalpha TaskAttempt Transitioned from FAIL_TASK_CLEANUP to FAILED",
+    "bbbeta TaskAttempt Transitioned from FAIL_TASK_CLEANUP to FAILED",
+    "ccgamma TaskAttempt Transitioned from FAIL_TASK_CLEANUP to FAILED",
+    "dddelta TaskAttempt Transitioned from FAIL_TASK_CLEANUP to FAILED"
+  ]
+}

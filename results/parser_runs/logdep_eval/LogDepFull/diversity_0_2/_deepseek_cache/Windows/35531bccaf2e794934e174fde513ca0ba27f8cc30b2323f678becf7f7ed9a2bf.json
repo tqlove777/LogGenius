@@ -1,0 +1,9 @@
+{
+  "seed": "Expecting attribute name [HRESULT = aaalpha - CBS_E_MANIFEST_INVALID_ITEM]",
+  "variants": [
+    "Expecting attribute name [HRESULT = 0x80070002 - CBS_E_MANIFEST_INVALID_ITEM]",
+    "Expecting attribute name [HRESULT = 0x800f081f - CBS_E_MANIFEST_INVALID_ITEM]",
+    "Expecting attribute name [HRESULT = bbdelta - CBS_E_MANIFEST_INVALID_ITEM]",
+    "Expecting attribute name [HRESULT = 0x80073712 - CBS_E_MANIFEST_INVALID_ITEM]"
+  ]
+}

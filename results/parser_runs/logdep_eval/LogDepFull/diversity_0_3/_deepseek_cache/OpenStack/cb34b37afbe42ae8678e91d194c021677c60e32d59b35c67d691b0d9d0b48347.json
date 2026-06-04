@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Total disk: bbalpha GB, used: ccalpha GB",
+  "variants": [
+    "[instance: aabbet] Total disk: bbbeta GB, used: ccbeta GB",
+    "[instance: aagamma] Total disk: bbgamma GB, used: ccgamma GB",
+    "[instance: aadelta] Total disk: bbdelta GB, used: ccdelta GB",
+    "[instance: aaepsilon] Total disk: bbepsilon GB, used: ccepsilon GB"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "Direct-Access ANSI SCSI revision: aaalpha",
+  "variants": [
+    "Direct-Access ANSI SCSI revision: bbbeta",
+    "Direct-Access ANSI SCSI revision: ccgamma",
+    "Direct-Access ANSI SCSI revision: dddelta",
+    "Direct-Access ANSI SCSI revision: eeepsilon"
+  ]
+}

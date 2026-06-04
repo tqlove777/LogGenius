@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha@bbalpha/ccalpha/ddalpha:eealpha:ffalpha:ggalpha CSI Transaction @hhalpha destroyed",
+  "variants": [
+    "aaalpha@bbalpha/ccalpha/ddalpha:eealpha:ffalpha:ggalpha CSI Transaction @hhbeta destroyed",
+    "aabeta@bbbeta/ccbeta/ddbeta:eebeta:ffbeta:ggbeta CSI Transaction @hhgamma destroyed",
+    "aagamma@bbgamma/ccgamma/ddgamma:eegamma:ffgamma:gggamma CSI Transaction @hhepsilon destroyed",
+    "aadelta@bbdelta/ccdelta/dddelta:eedelta:ffdelta:ggdelta CSI Transaction @hhzeta destroyed"
+  ]
+}

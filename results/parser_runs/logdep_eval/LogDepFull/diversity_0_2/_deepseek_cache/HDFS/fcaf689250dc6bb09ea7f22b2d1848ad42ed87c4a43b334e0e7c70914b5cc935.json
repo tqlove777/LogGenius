@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* NameSystem.delete: aaalpha is added to invalidSet of bbalpha:ccalpha",
+  "variants": [
+    "BLOCK* NameSystem.delete: betabeta is added to invalidSet of gammabeta:deltabeta",
+    "BLOCK* NameSystem.delete: epsilon1 is added to invalidSet of zeta1:eta1",
+    "BLOCK* NameSystem.delete: iota_abc is added to invalidSet of kappa_abc:lambda_abc",
+    "BLOCK* NameSystem.delete: mu42 is added to invalidSet of nu42:xi42"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "insertHiHealthData() checkAppType aaalpha appID = bbalpha",
+  "variants": [
+    "insertHiHealthData() checkAppType xyzbeta appID = gammagamma",
+    "insertHiHealthData() checkAppType deltaapp appID = epsilonone",
+    "insertHiHealthData() checkAppType omegaapp appID = alphazero",
+    "insertHiHealthData() checkAppType betatest appID = gammatwo"
+  ]
+}

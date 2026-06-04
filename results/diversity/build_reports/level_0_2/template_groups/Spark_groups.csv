@@ -1,0 +1,25 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+Spark,0.2,0.2,E1,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,<*>: Committed
+Spark,0.2,0.2,E2,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,"Block <*> stored as bytes in memory (estimated size <*>, free <*>)"
+Spark,0.2,0.2,E3,1,64,0.277344,0.27656615188344,41 6 6 6 5,3,"Block <*> stored as values in memory (estimated size <*>, free <*>)"
+Spark,0.2,0.2,E4,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,Changing modify acls to: <*>
+Spark,0.2,0.2,E5,1,64,0.277344,0.27656615188344,41 6 6 6 5,1,Changing view acls to: <*>
+Spark,0.2,0.2,E6,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Connecting to driver: spark://<*>
+Spark,0.2,0.2,E7,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Created local directory at <*>
+Spark,0.2,0.2,E8,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,File Output Committer Algorithm version is <*>
+Spark,0.2,0.2,E9,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,Finished task <*> in stage <*> (TID <*>). <*> bytes result sent to driver
+Spark,0.2,0.2,E10,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Found block <*> locally
+Spark,0.2,0.2,E11,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Got assigned task <*>
+Spark,0.2,0.2,E12,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Input split: hdfs://<*>
+Spark,0.2,0.2,E18,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,MemoryStore started with capacity <*> GB
+Spark,0.2,0.2,E19,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,"Partition <*> not found, computing it"
+Spark,0.2,0.2,E20,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,Reading broadcast variable <*> took <*> ms
+Spark,0.2,0.2,E23,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Remoting started; listening on addresses :[akka.tcp://<*>]
+Spark,0.2,0.2,E24,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,Running task <*> in stage <*> (TID <*>)
+Spark,0.2,0.2,E25,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,Saved output of task '<*>' to hdfs://<*>
+Spark,0.2,0.2,E27,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Server created on <*>
+Spark,0.2,0.2,E29,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Started reading broadcast variable <*>
+Spark,0.2,0.2,E30,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,Starting executor ID <*> on host <*>
+Spark,0.2,0.2,E33,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port <*>.
+Spark,0.2,0.2,E34,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Successfully started service 'sparkExecutorActorSystem' on port <*>.
+Spark,0.2,0.2,E35,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,"Times: total = <*>, boot = <*>, init = <*>, finish = <*>"

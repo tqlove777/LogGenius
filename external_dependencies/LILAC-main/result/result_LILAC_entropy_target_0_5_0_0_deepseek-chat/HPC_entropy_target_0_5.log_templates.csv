@@ -1,0 +1,25 @@
+EventId,EventTemplate,Occurrences
+E1,ambient=<*>,64
+E2,boot (command <*>),64
+E3,boot (command <*>) Error: HALT asserted\ cannot continue,64
+E4,bootGenvmunix (command <*>),64
+E5,clusterAddMember (command <*>),64
+E6,ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>,64
+E7,ClusterFileSystem: There is no server for ServerFileSystem domain <*>,64
+E8,Component State Change: Component <*> is in the unavailable state (HWID=<*>),64
+E9,Failed subcommands <*>,64
+E10,Fan speeds ( <*> <*> <*> **** <*> <*> ),64
+E11,Fan speeds ( <*> <*> <*> <*> <*> <*> ),64
+E12,halt (command <*>),64
+E13,Link error on broadcast tree <*>,64
+E14,NIFF: node <*> detected a failed network connection on network <*> via interface <*>,64
+E15,NIFF: node <*> has detected an available network connection on network <*> via interface <*>,192
+E16,psu failure\ ambient=<*>,64
+E17,risBoot (command <*>),64
+E18,risBoot (command <*>) Error: Timed out while waiting for SRM prompt: <ABORT code completed>,64
+E19,ServerFileSystem: An ServerFileSystem domain panic has occurred on <*>,64
+E20,ServerFileSystem: ServerFileSystem domain <*> is full,64
+E21,Targeting domains:<*> and nodes:<*> child of command <*>,64
+E22,Targeting domains:<*> nodes:<*>,64
+E23,Temperature (<*>) exceeds warning threshold,64
+E24,wait (command <*>),64

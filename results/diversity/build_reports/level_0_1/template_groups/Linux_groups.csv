@@ -1,0 +1,72 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+Linux,0.1,0.1,E1,1,64,0.144531,0.14512057260116085,54 4 3 3,1,*** info [mice.c(<*>)]:
+Linux,0.1,0.1,E2,1,64,0.144531,0.14512057260116085,54 4 3 3,1,<*> HIGHMEM available.
+Linux,0.1,0.1,E3,1,64,0.144531,0.14512057260116085,54 4 3 3,1,<*> LOWMEM available.
+Linux,0.1,0.1,E4,1,64,0.144531,0.14512057260116085,54 4 3 3,1,ACPI disabled because your bios is from <*> and too old
+Linux,0.1,0.1,E7,1,64,0.144531,0.14512057260116085,54 4 3 3,1,ACPI: Subsystem revision <*>
+Linux,0.1,0.1,E8,1,64,0.144531,0.14512057260116085,54 4 3 3,1,ALERT exited abnormally with [<*>]
+Linux,0.1,0.1,E9,1,64,0.144531,0.14512057260116085,54 4 3 3,1,"ANONYMOUS FTP LOGIN FROM <*>, (anonymous)"
+Linux,0.1,0.1,E10,1,64,0.144531,0.14512057260116085,54 4 3 3,3,apm: BIOS version <*> Flags <*> (Driver version <*>)
+Linux,0.1,0.1,E11,0,64,0.144531,0.14512057260116085,54 4 3 3,2,audit(<*>:<*>): initialized
+Linux,0.1,0.1,E13,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Authentication failed from <*> (<*>): Permission denied in replay cache code
+Linux,0.1,0.1,E14,0,64,0.144531,0.14512057260116085,54 4 3 3,2,Authentication failed from <*> (<*>): Software caused connection abort
+Linux,0.1,0.1,E15,0,64,0.144531,0.14512057260116085,54 4 3 3,3,authentication failure; logname= uid=<*> euid=<*> tty=:<*> ruser= rhost=
+Linux,0.1,0.1,E16,0,64,0.144531,0.14512057260116085,54 4 3 3,3,authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*>
+Linux,0.1,0.1,E17,0,64,0.144531,0.14512057260116085,54 4 3 3,3,authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*> user=guest
+Linux,0.1,0.1,E18,0,64,0.144531,0.14512057260116085,54 4 3 3,4,authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*> user=<*>
+Linux,0.1,0.1,E19,0,64,0.144531,0.14512057260116085,54 4 3 3,3,authentication failure; logname= uid=<*> euid=<*> tty=NODEVssh ruser= rhost=<*> user=test
+Linux,0.1,0.1,E20,0,64,0.144531,0.14512057260116085,54 4 3 3,2,BIOS-e820: <*> - <*> (reserved)
+Linux,0.1,0.1,E21,0,64,0.144531,0.14512057260116085,54 4 3 3,2,BIOS-e820: <*> - <*> (usable)
+Linux,0.1,0.1,E24,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Built <*> zonelists
+Linux,0.1,0.1,E25,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Calibrating delay loop... <*> BogoMIPS
+Linux,0.1,0.1,E29,0,64,0.144531,0.14512057260116085,54 4 3 3,5,connection from <*> (<*>) at <*>:<*>:<*>
+Linux,0.1,0.1,E30,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Console: colour VGA+ <*>
+Linux,0.1,0.1,E32,0,64,0.144531,0.14512057260116085,54 4 3 3,3,"CPU <*> irqstacks, hard=<*> soft=<*>"
+Linux,0.1,0.1,E33,0,64,0.144531,0.14512057260116085,54 4 3 3,1,CPU: Intel Pentium III (Coppermine) stepping <*>
+Linux,0.1,0.1,E34,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"CPU: L1 I cache: <*>, L1 D cache: <*>"
+Linux,0.1,0.1,E35,0,64,0.144531,0.14512057260116085,54 4 3 3,1,CPU: L2 cache: <*>
+Linux,0.1,0.1,E36,0,64,0.144531,0.14512057260116085,54 4 3 3,1,creating device node '<*>'
+Linux,0.1,0.1,E39,0,64,0.144531,0.14512057260116085,54 4 3 3,3,"Dentry cache hash table entries: <*> (order: <*>, <*> bytes)"
+Linux,0.1,0.1,E40,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Detected <*> MHz processor.
+Linux,0.1,0.1,E41,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"DMA zone: <*> pages, LIFO batch:<*>"
+Linux,0.1,0.1,E42,0,64,0.144531,0.14512057260116085,54 4 3 3,1,DMI <*> present.
+Linux,0.1,0.1,E43,0,64,0.144531,0.14512057260116085,54 4 3 3,3,"Dquot-cache hash table entries: <*> (order <*>, <*> bytes)"
+Linux,0.1,0.1,E48,0,64,0.144531,0.14512057260116085,54 4 3 3,1,HCI daemon ver <*> started
+Linux,0.1,0.1,E50,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"HighMem zone: <*> pages, LIFO batch:<*>"
+Linux,0.1,0.1,E51,0,64,0.144531,0.14512057260116085,54 4 3 3,1,imps2: Auto-detected intellimouse PS/<*>
+Linux,0.1,0.1,E52,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Initializing CPU#<*>
+Linux,0.1,0.1,E55,0,64,0.144531,0.14512057260116085,54 4 3 3,3,"Inode-cache hash table entries: <*> (order: <*>, <*> bytes)"
+Linux,0.1,0.1,E57,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Intel machine check reporting enabled on CPU#<*>.
+Linux,0.1,0.1,E62,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Kernel command line: ro <*>=LABEL=/ rhgb quiet
+Linux,0.1,0.1,E63,0,64,0.144531,0.14512057260116085,54 4 3 3,1,kernel.core_uses_pid = <*>
+Linux,0.1,0.1,E64,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"klogd <*>, log source = <*> started."
+Linux,0.1,0.1,E66,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Linux agpgart interface <*> (c) Dave Jones
+Linux,0.1,0.1,E67,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Linux Plug and Play Support <*> (c) Adam Belay
+Linux,0.1,0.1,E68,0,64,0.144531,0.14512057260116085,54 4 3 3,8,Linux version <*> (bhcompile@bugs.build.redhat.com) (gcc version <*> (Red Hat Linux <*>)) #<*> <*>:<*>:<*> EDT <*>
+Linux,0.1,0.1,E69,0,64,0.144531,0.14512057260116085,54 4 3 3,1,mapped 4G/4G trampoline to <*>.
+Linux,0.1,0.1,E70,0,64,0.144531,0.14512057260116085,54 4 3 3,6,"Memory: <*> available (<*> kernel code, <*> reserved, <*> data, <*> init, <*> highmem)"
+Linux,0.1,0.1,E71,0,64,0.144531,0.14512057260116085,54 4 3 3,3,"Mount-cache hash table entries: <*> (order: <*>, <*> bytes)"
+Linux,0.1,0.1,E72,0,64,0.144531,0.14512057260116085,54 4 3 3,2,mtrr: <*> (<*>)
+Linux,0.1,0.1,E73,0,64,0.144531,0.14512057260116085,54 4 3 3,1,NET: Registered protocol family <*>
+Linux,0.1,0.1,E74,0,64,0.144531,0.14512057260116085,54 4 3 3,2,"Normal zone: <*> pages, LIFO batch:<*>"
+Linux,0.1,0.1,E76,0,64,0.144531,0.14512057260116085,54 4 3 3,2,On node <*> totalpages: <*>
+Linux,0.1,0.1,E78,0,64,0.144531,0.14512057260116085,54 4 3 3,3,"PCI: PCI BIOS revision <*> entry at <*>, last bus=<*>"
+Linux,0.1,0.1,E80,0,64,0.144531,0.14512057260116085,54 4 3 3,1,PCI: Probing PCI hardware (bus <*>)
+Linux,0.1,0.1,E81,0,64,0.144531,0.14512057260116085,54 4 3 3,1,PCI: Using configuration type <*>
+Linux,0.1,0.1,E82,0,64,0.144531,0.14512057260116085,54 4 3 3,3,PCI: Using IRQ router PIIX/ICH [<*>/<*>] at <*>
+Linux,0.1,0.1,E83,0,64,0.144531,0.14512057260116085,54 4 3 3,1,pci_hotplug: PCI Hot Plug PCI Core version: <*>
+Linux,0.1,0.1,E84,0,64,0.144531,0.14512057260116085,54 4 3 3,3,PID hash table entries: <*> (order <*>: <*> bytes)
+Linux,0.1,0.1,E87,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Real Time Clock Driver <*>
+Linux,0.1,0.1,E88,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Received SNMP packet(s) from <*>
+Linux,0.1,0.1,E89,0,64,0.144531,0.14512057260116085,54 4 3 3,1,removing device node '<*>'
+Linux,0.1,0.1,E91,0,64,0.144531,0.14512057260116085,54 4 3 3,1,<*> LOGIN ON tty2
+Linux,0.1,0.1,E95,0,64,0.144531,0.14512057260116085,54 4 3 3,1,sdpd <*> started
+Linux,0.1,0.1,E96,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Security Scaffold <*> initialized
+Linux,0.1,0.1,E101,0,64,0.144531,0.14512057260116085,54 4 3 3,1,session closed for user <*>
+Linux,0.1,0.1,E102,0,64,0.144531,0.14512057260116085,54 4 3 3,2,session opened for user <*> by (uid=<*>)
+Linux,0.1,0.1,E103,0,64,0.144531,0.14512057260116085,54 4 3 3,2,session opened for user <*> by LOGIN(uid=<*>)
+Linux,0.1,0.1,E108,0,64,0.144531,0.14512057260116085,54 4 3 3,1,"Total HugeTLB memory allocated, <*>"
+Linux,0.1,0.1,E109,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Transparent bridge - <*>
+Linux,0.1,0.1,E112,0,64,0.144531,0.14512057260116085,54 4 3 3,5,User unknown timed out after <*> seconds at <*>:<*>:<*> <*>
+Linux,0.1,0.1,E114,0,64,0.144531,0.14512057260116085,54 4 3 3,1,Version <*> Starting
+Linux,0.1,0.1,E115,0,64,0.144531,0.14512057260116085,54 4 3 3,1,VFS: Disk quotas <*>

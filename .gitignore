@@ -1,0 +1,27 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Sensitive files
+.env
+*.key
+
+# Temporary files
+*.tmp
+*.bak
+
+# Large or generated experiment outputs
+# 如果你想保留实验结果，可以先不要忽略下面这些目录
+# log_after_gpt/
+# log_after_select/
+# new_dataset/

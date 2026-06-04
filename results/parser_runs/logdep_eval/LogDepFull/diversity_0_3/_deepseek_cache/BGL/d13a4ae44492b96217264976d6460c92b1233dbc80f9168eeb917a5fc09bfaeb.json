@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Message code aaalpha is not bbalpha or ccalpha",
+  "variants": [
+    "ciod: Message code bbdelta is not ggamma or eepsilon",
+    "ciod: Message code ggdelta is not zzgamma or hhepsilon",
+    "ciod: Message code ccalpha is not aaalpha or bbalpha",
+    "ciod: Message code ddgamma is not ecalpha or ffbeta"
+  ]
+}

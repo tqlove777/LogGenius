@@ -1,0 +1,9 @@
+{
+  "seed": "Calibrating delay loop... aaalpha BogoMIPS",
+  "variants": [
+    "Calibrating delay loop... bbblpha BogoMIPS",
+    "Calibrating delay loop... gammalpha BogoMIPS",
+    "Calibrating delay loop... delalpha BogoMIPS",
+    "Calibrating delay loop... epsilon BogoMIPS"
+  ]
+}

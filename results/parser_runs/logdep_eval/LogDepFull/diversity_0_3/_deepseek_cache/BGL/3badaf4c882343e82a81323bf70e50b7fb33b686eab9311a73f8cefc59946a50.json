@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: LOGIN chdir(aaalpha) failed: No such file or directory",
+  "variants": [
+    "ciod: LOGIN chdir(betabeta) failed: No such file or directory",
+    "ciod: LOGIN chdir(gammagamma) failed: No such file or directory",
+    "ciod: LOGIN chdir(deltadelta) failed: No such file or directory",
+    "ciod: LOGIN chdir(epsilonepsilon) failed: No such file or directory"
+  ]
+}

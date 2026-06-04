@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha CSI Store bbalpha (ccalpha) initialized",
+  "variants": [
+    "aaalpha CSI Store bbeta (ccalpha) initialized",
+    "aaalpha CSI Store bbalpha (ccbeta) initialized",
+    "aagamma CSI Store bbalpha (ccalpha) initialized",
+    "aaalpha CSI Store bbdeta (ccgamma) initialized"
+  ]
+}

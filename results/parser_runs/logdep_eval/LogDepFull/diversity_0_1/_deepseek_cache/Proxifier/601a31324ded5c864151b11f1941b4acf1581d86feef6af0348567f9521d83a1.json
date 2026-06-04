@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha error : Could not connect through proxy ccalpha:ddalpha - Proxy closed the connection unexpectedly.",
+  "variants": [
+    "aaalpha:bbalpha error : Could not connect through proxy ccalpha:ddalpha - Proxy closed the connection unexpectedly.",
+    "beta:gamma error : Could not connect through proxy delta:epsilon - Proxy closed the connection unexpectedly.",
+    "zeta:eta error : Could not connect through proxy theta:iota - Proxy closed the connection unexpectedly.",
+    "kappa:lambda error : Could not connect through proxy mu:nu - Proxy closed the connection unexpectedly."
+  ]
+}

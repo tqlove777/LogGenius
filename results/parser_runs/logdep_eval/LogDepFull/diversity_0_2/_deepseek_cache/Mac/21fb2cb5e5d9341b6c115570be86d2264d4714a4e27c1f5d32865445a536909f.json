@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha:ccalpha : BTLE scanning stopped",
+  "variants": [
+    "aaalpha:bbalpha:ccalpha : BTLE scanning stopped",
+    "bbbeta:ccbeta:ddbeta : BTLE scanning stopped",
+    "gggamma:hhgamma:iigamma : BTLE scanning stopped",
+    "dddelta:eedelta:ffdelta : BTLE scanning stopped"
+  ]
+}

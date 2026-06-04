@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha TaskAttempt Transitioned from SUCCESS_CONTAINER_CLEANUP to SUCCEEDED",
+  "variants": [
+    "aaalpha TaskAttempt Transitioned from SUCCESS_CONTAINER_CLEANUP to SUCCEEDED",
+    "bbbeta JobAttempt Transitioned from RUNNING_CONTAINER_CLEANUP to FAILED",
+    "gammadelta TaskAttempt Transitioned from SUCCESS_CONTAINER_CLEANUP to KILLED",
+    "epsilonzeta ContainerAttempt Transitioned from FAILED_CONTAINER_CLEANUP to SUCCEEDED"
+  ]
+}

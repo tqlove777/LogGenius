@@ -1,0 +1,9 @@
+{
+  "seed": "new date =aaalpha, type=bbalpha,ccalpha,old=ddalpha",
+  "variants": [
+    "new date =xx1, type=yy1, zz1, old=ww1",
+    "new date =beta2, type=gamma2, delta2, old=epsilon2",
+    "new date =alpha3, type=beta3, gamma3, old=delta3",
+    "new date =test4, type=demo4, sample4, old=prev4"
+  ]
+}

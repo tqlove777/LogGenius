@@ -1,0 +1,9 @@
+{
+  "seed": "InsertCallBack() onSuccess type = aaalpha data=bbalpha",
+  "variants": [
+    "InsertCallBack() onSuccess type = xyztype data=abc123",
+    "InsertCallBack() onSuccess type = gamma data=delta",
+    "InsertCallBack() onSuccess type = beta1 data=omega",
+    "InsertCallBack() onSuccess type = zeta data=epsilon"
+  ]
+}

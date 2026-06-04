@@ -1,0 +1,9 @@
+{
+  "seed": "PAM aaalpha more authentication failures; logname= uid=bbalpha euid=ccalpha tty=ssh ruser= rhost=ddalpha",
+  "variants": [
+    "PAM xxxbeta more authentication failures; logname= uid=yybeta euid=zzbeta tty=ssh ruser= rhost=wwbeta",
+    "PAM xxxgamma more authentication failures; logname= uid=yygamma euid=zzgamma tty=ssh ruser= rhost=wwgamma",
+    "PAM xxxdelta more authentication failures; logname= uid=yydelta euid=zzdelta tty=ssh ruser= rhost=wwdelta",
+    "PAM xxxepsilon more authentication failures; logname= uid=yyepsilon euid=zzepsilon tty=ssh ruser= rhost=wwepsilon"
+  ]
+}

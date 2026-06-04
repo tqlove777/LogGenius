@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER_CLEANUP",
+  "variants": [
+    "aaalpha TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER_CLEANUP",
+    "bbbeta TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER_CLEANUP",
+    "ccgamma TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER_CLEANUP",
+    "dddelta TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER_CLEANUP"
+  ]
+}

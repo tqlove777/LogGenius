@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] disk limit not specified, defaulting to unlimited",
+  "variants": [
+    "[instance: bravo_beta] disk limit not specified, defaulting to unlimited",
+    "[instance: charlie_7] disk limit not specified, defaulting to unlimited",
+    "[instance: delta_01] disk limit not specified, defaulting to unlimited",
+    "[instance: echo_xyz] disk limit not specified, defaulting to unlimited"
+  ]
+}

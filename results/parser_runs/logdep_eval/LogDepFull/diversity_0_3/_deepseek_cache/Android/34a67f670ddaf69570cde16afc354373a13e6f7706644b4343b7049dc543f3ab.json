@@ -1,0 +1,9 @@
+{
+  "seed": "getAllCellInfo is blocked by permission manager . callingPackage = aaalpha",
+  "variants": [
+    "getAllCellInfo is blocked by permission manager . callingPackage = bbbrho",
+    "getAllCellInfo is blocked by permission manager . callingPackage = gammag",
+    "getAllCellInfo is blocked by permission manager . callingPackage = deltad",
+    "getAllCellInfo is blocked by permission manager . callingPackage = epsilonp"
+  ]
+}

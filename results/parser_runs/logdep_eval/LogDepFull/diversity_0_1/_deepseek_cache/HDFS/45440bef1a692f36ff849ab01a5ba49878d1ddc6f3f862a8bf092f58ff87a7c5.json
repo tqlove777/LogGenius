@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* NameSystem.allocateBlock: aaalpha bbalpha",
+  "variants": [
+    "BLOCK* NameSystem.allocateBlock: aaabeta bbbeta",
+    "BLOCK* NameSystem.allocateBlock: aaa1 bbb2",
+    "BLOCK* NameSystem.allocateBlock: xxyy zzww",
+    "BLOCK* NameSystem.allocateBlock: node01 block02"
+  ]
+}

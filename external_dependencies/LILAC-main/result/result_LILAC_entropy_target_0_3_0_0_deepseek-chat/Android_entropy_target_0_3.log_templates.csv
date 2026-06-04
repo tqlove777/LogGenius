@@ -1,0 +1,104 @@
+EventId,EventTemplate,Occurrences
+E1,*** register callback for <*>,64
+E2,*** unregister callback for <*>,128
+E3,"[HSM] stayAwake <*> uid: <*>, pid: <*>",64
+E4,[PhoneIntfMgr] getDataEnabled: subId=<*> phoneId=<*>,64
+E5,[PhoneIntfMgr] getDataEnabled: subId=<*> retVal=<*>,64
+E6,<*>: <*> cannot be cast to <*>$<*>,64
+E7,<*>: Must execute in UI,64
+E8,"acquire lock=<*>, flags=<*>, tag=""<*>"", name=<*>, ws=<*>, uid=<*>, pid=<*>",64
+E9,ACTION_BATTERY_CHANGED AMP: <*>; Volt: <*>,64
+E10,ACTION_BATTERY_CHANGED pluggedType: <*>,64
+E11,"ACTIVITY check resid: <*>, size=<*>",64
+E12,"ActivityManagerService,attachApplication,callingPid = <*>",64
+E13,"ActivityRecord info: ActivityInfo{ <*> <*> }, euid: <*>",64
+E14,addNotification key=<*>,64
+E15,"animateCollapsePanels:flags=<*>, force=<*>, delayed=<*>, mExpandedVisible=<*>",64
+E16,"Animating brightness: target=<*>, rate=<*>",64
+E17,"Application requested orientation <*>, got rotation <*> which has compatible metrics",64
+E18,applyOptionsLocked: Unknown animationType=<*>,64
+E19,ApStaDisabledState what=<*>,64
+E20,Bad activity token: <*>,64
+E21,battery changed pluggedType: <*>,64
+E22,"cancelNotification,cancelNotificationLocked,callingUid = <*>,callingPid = <*>",64
+E23,"cancelNotification,index:<*>",64
+E24,"cancelNotificationLocked called,tell the app,reason = <*>",64
+E25,"cancelNotificationLocked,remove =<*>",64
+E26,cancelNotificationLocked:<*>|<*>|<*>|<*>|<*>,64
+E27,"cancelNotificationWithTag pid <*>,uid = <*>,tag = <*>,pkg =<*>,id =<*>",64
+E28,cancelPeek: <*>,64
+E29,ChargingSpeed Wattage: <*> ST: <*> --> <*>,64
+E30,cleanUpApplicationRecord -- <*>,64
+E31,"cleanUpApplicationRecordLocked, pid: <*>, restart: <*>",64
+E32,"cleanUpApplicationRecordLocked, reset pid: <*>, euid: <*>",64
+E33,DefaultState what=<*>,64
+E34,Destroying surface Surface(name=<*>) called by <*>,64
+E35,enqueueNotificationInternal: n.getKey = <*>,64
+E36,"flingToHeight: vel=<*>, expand=<*>, target=<*>, collapseSpeedUpFactor=<*>, expandBecauseOfFalsing=<*>",64
+E37,getAllCellInfo is blocked by permission manager . callingPackage = <*>,64
+E38,getCellLocation is blocked by permission manager uid:<*> pid:<*>,64
+E39,getDevicesForStream streamType: <*>,64
+E40,getLastAudibleStreamVolume treamType: <*>,64
+E41,getNeighboringCellInfo calling app is <*>,64
+E42,"getRecentTasks: num=<*>,flags=<*>,totalTasks=<*>",64
+E43,getRecentTasks: topActivity=<*>,64
+E44,getRunningAppProcesses: caller <*> does not hold <*>; limiting output,64
+E45,getStreamVolume treamType: <*>,64
+E46,getTasks: caller <*> does not hold <*>; limiting output,64
+E47,HBM brightnessIn =<*>,64
+E48,HBM brightnessOut =<*>,64
+E49,"interceptKeyBeforeQueueing: key <*> , result : <*>",64
+E50,interceptKeyTq keycode=aaalpha interactive=bbalpha keyguardActive=ccalpha policyFlags=ddalpha down eealpha canceled ffalpha,64
+E51,isSimPinSecure mSimDatas is <*> or empty,64
+E52,Killing <*> (<*>): empty for <*>,64
+E53,makeExpandedInvisible: mExpandedVisible=<*>,64
+E54,Marking notification as seen <*>,64
+E55,mVisiblity.getValue is <*>,64
+E56,"new Process app=ProcessRecord{aaalpha bbalpha:ccalpha:ddalpha}, name: eealpha:qzone, euid: ffalpha",64
+E57,"notifyUiVisibilityChanged:vis=<*>, SystemUiVisibility=<*>",64
+E58,"onReceive, action:<*>",64
+E59,"onTouchEvent::<*>, x=<*>, y=<*>",64
+E60,onTrackingStopped: <*>,64
+E61,"overlapAmount:<*>, previousNotificationEnd:<*>, newYTranslation:<*>, location:<*>, i:<*>, getTopPadding:<*>, getLocationOnScreen():<*>",64
+E62,Pid:<*> MediaPlayer destructor,64
+E63,playSoundEffect effectType: <*>,64
+E64,Process <*> (pid <*>) has died,64
+E65,received broadcast <*>,64
+E66,RefreshBatteryInfo isBatteryLow: <*>,64
+E67,"release:lock=<*>, flg=<*>, tag=""<*>"", name=<*>, ws=<*>, uid=<*>, pid=<*>",64
+E68,remove(<*>) changed bounds; rebatching,64
+E69,removeNotification:aaalpha|bbalpha|ccalpha|ddalpha|eealpha,64
+E70,"rotationForOrientationLw(orient=<*>, last=<*>); user=<*> USER_ROTATION_LOCKED",64
+E71,scheduleTimeTickEvent triggerAtTime = <*>,64
+E72,Scheduling restart of crashed service <*> in <*>,64
+E73,Screen frozen for <*> due to <*>,64
+E74,"sending alarm Alarm{ <*> type <*> <*> },repeatInterval = <*>,listenerTag =<*>",128
+E75,Sending non-protected broadcast <*> from system <*> pkg <*>,64
+E76,"setDataSource(<*>, <*>, <*>)",64
+E77,setLightsOn(aaalpha),64
+E78,setSpeakerphoneOn on: <*>,128
+E79,setWiredDeviceConnectionState type: <*> state: <*>,64
+E80,shouldBlockLocation ret:<*>,64
+E81,Skipping AppWindowToken{ <*> token=Token{ <*> ActivityRecord{ <*> u0 <*> } } } -- going to hide,64
+E82,"Skipping, withExcluded: <*>, tr.intent:Intent { act=<*> dat=<*> flg=<*> cmp=<*> (has extras) }",128
+E83,"Skipping, withExcluded: <*>, tr.intent:Intent { act=<*> flg=<*> cmp=<*> (has extras) }",64
+E84,"Skipping, withExcluded: <*>, tr.intent:Intent { flg=<*> cmp=<*> (has extras) }",64
+E85,"Skipping, withExcluded: <*>, tr.intent:Intent { flg=<*> cmp=<*> bnds=<*> }",64
+E86,"Start dump, calling from : pid=<*>, uid=<*>",64
+E87,Start proc <*> for service <*>,64
+E88,START u0 {act=<*> cat=[<*>] flg=<*> cmp=<*> bnds=<*>} from uid <*> on display <*>,64
+E89,START <*> {act=<*> flg=<*> cmp=<*> (has extras)} from uid <*> on display <*>,64
+E90,START <*> {flg=<*> cmp=<*> (has extras)} from uid <*> on display <*>,64
+E91,startActivity called from non-Activity context; forcing Intent.FLAG_ACTIVITY_NEW_TASK for: Intent { flg=<*> cmp=<*> (has extras) },64
+E92,"state.clipTopAmount:<*>, i:<*>",64
+E93,stopWifiDisplayScanLocked mWifiDisplayScanRequestCount=<*>,64
+E94,stopWifiDisplayScanLocked record.mWifiDisplayScanRequested=<*>,64
+E95,Unable to start service Intent { act=<*> cmp=<*> } U=<*>: not found,64
+E96,updateChargingLocked: charging=<*>,64
+E97,"updateClipping isOverlap:<*>, getTopPadding=<*>, Translation=<*>",64
+E98,updateDimmedActivatedHideSensitive overlap:<*>,64
+E99,"updateIsPoweredLocked: wasPowered=<*>, mIsPowered=<*>, oldPlugType=<*>, mPlugType=<*>, mBatteryLevel=<*>",64
+E100,"updateLightsLocked,mInCall =<*>,mScreenOn =<*>,ledNotification == <*>",128
+E101,"updateNotificationShade: total=<*>, active=<*>",64
+E102,"userActivityNoUpdateLocked: eventTime=<*>, event=<*>, flags=<*>, uid=<*>",64
+E103,visible is <*>,128

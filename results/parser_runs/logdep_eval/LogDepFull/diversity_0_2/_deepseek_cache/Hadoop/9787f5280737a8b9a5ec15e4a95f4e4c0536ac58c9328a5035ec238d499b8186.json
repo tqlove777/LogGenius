@@ -1,0 +1,9 @@
+{
+  "seed": "Diagnostics report from aaalpha: Container killed by the ApplicationMaster.",
+  "variants": [
+    "Diagnostics report from bbbeta: Container killed by the ApplicationMaster.",
+    "Diagnostics report from gammagamma: Container killed by the ApplicationMaster.",
+    "Diagnostics report from deltadelta: Container killed by the ApplicationMaster.",
+    "Diagnostics report from epsilon: Container killed by the ApplicationMaster."
+  ]
+}

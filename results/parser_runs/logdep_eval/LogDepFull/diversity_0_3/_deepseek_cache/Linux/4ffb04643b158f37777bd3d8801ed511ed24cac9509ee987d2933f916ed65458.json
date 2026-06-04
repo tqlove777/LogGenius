@@ -1,0 +1,9 @@
+{
+  "seed": "DMA zone: aaalpha pages, LIFO batch:bbalpha",
+  "variants": [
+    "DMA zone: zetazeta pages, LIFO batch:gammagamma",
+    "DMA zone: betabeta pages, LIFO batch:deltadelta",
+    "DMA zone: omicronomicron pages, LIFO batch:epsilonepsilon",
+    "DMA zone: kappakappa pages, LIFO batch:lambdalambda"
+  ]
+}

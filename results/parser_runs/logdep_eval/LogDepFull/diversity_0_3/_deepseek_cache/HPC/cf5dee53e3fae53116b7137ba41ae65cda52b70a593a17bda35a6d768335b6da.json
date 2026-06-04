@@ -1,0 +1,9 @@
+{
+  "seed": "Link error on broadcast tree Interconnect-aaalpha:bbalpha:ccalpha:ddalpha",
+  "variants": [
+    "Link error on broadcast tree Interconnect-betabeta:gammabeta:deltabeta:epsilonbeta",
+    "Link error on broadcast tree Interconnect-001122:334455:667788:99aabb",
+    "Link error on broadcast tree Interconnect-xyz123:abc456:def789:ghi012",
+    "Link error on broadcast tree Interconnect-node1:node2:node3:node4"
+  ]
+}

@@ -1,0 +1,30 @@
+EventId,EventTemplate,Occurrences
+E1,"<*> Created NT transaction (seq <*>) result <*>, handle @<*>",64
+E2,"<*> Creating NT transaction (seq <*>), objectname [<*>]""(<*>)""",64
+E3,<*> CSI perf trace:,64
+E4,<*> CSI Store <*> (<*>) initialized,64
+E5,"<*> IAdvancedInstallerAwareStore_ResolvePendingTransactions (call <*>) (flags = <*>, progress = <*>, phase = <*>, pdwDisposition = @<*>",64
+E6,<*> ICSITransaction::Commit calling IStorePendingTransaction::Apply - coldpatching=<*> applyflags=<*>,64
+E7,<*> Performing <*> operations; <*> are not lock/unlock and follow:,64
+E8,"aaalpha Store coherency cookie matches last scavenge cookie, skipping scavenge.",64
+E9,<*> CSI Transaction @<*> destroyed,64
+E10,<*> PopulateComponentFamiliesKey - Begin,64
+E11,<*> PopulateComponentFamiliesKey - End,64
+E12,Expecting attribute name [HRESULT = <*> - <*>],64
+E13,Failed to create backup log cab. [HRESULT = <*> - <*>],64
+E14,Failed to get next element [HRESULT = <*> - <*>],64
+E15,Failed to internally open package. [HRESULT = <*> - <*>],64
+E16,Loaded Servicing Stack <*> with Core: <*>.dll,64
+E17,"Loading offline registry hive: <*>, into registry key <*> from path '<*>'.",64
+E18,"Read out cached package applicability for package: <*>, ApplicableState: <*>, CurrentState:<*>",64
+E19,Reboot mark refs incremented to: <*>,64
+E20,Reboot mark refs: <*>,64
+E21,"Scavenge: Completed, disposition: <*>",64
+E22,Session: <*> initialized by client <*>.,128
+E23,SQM: Cleaning up report files older than <*> days.,64
+E24,SQM: Failed to start standard sample upload. [HRESULT = <*> - E_FAIL],64
+E25,"SQM: Failed to start upload with file pattern: <*>, flags: <*> [HRESULT = <*> - E_FAIL]",64
+E26,SQM: Initializing online with Windows opt-in: <*>,64
+E27,"SQM: Queued <*> file(s) for upload with pattern: <*>, flags: <*>",64
+E28,SQM: Warning: Failed to upload all unsent reports. [HRESULT = <*> - E_FAIL],64
+E29,Unloading offline registry hive: <*>,64

@@ -1,0 +1,68 @@
+EventId,EventTemplate,Occurrences
+E1,*** info [mice.c(<*>)]:,64
+E2,<*> HIGHMEM available.,64
+E3,<*> LOWMEM available.,64
+E4,ACPI disabled because your bios is from <*> and too old,64
+E5,ACPI: Subsystem revision <*>,64
+E6,ALERT exited abnormally with [<*>],64
+E7,"ANONYMOUS FTP LOGIN FROM <*>, (<*>)",64
+E8,apm: BIOS version <*> Flags <*> (Driver version <*>),64
+E9,audit(<*>): initialized,64
+E10,Authentication failed from <*> (<*>): Permission denied in replay cache code,64
+E11,Authentication failed from <*> (<*>): Software caused connection abort,64
+E12,authentication failure; logname= uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*>,320
+E13,BIOS-e820: <*> - <*> (reserved),64
+E14,BIOS-e820: <*> - <*> (usable),64
+E15,Built <*> zonelists,64
+E16,Calibrating delay loop... <*> BogoMIPS,64
+E17,connection from <*> (<*>) at <*>,64
+E18,Console: colour VGA+ <*>,64
+E19,"CPU <*> irqstacks, hard=<*> soft=<*>",64
+E20,CPU: <*> stepping <*>,64
+E21,"CPU: L1 I cache: <*>, L1 D cache: <*>",64
+E22,CPU: L2 cache: <*>,64
+E23,creating device node '<*>',64
+E24,"Dentry cache hash table entries: <*> (order: <*>, <*> bytes)",64
+E25,Detected <*> MHz processor.,64
+E26,"DMA zone: <*> pages, LIFO batch:<*>",64
+E27,DMI <*> present.,64
+E28,"Dquot-cache hash table entries: <*> (order <*>, <*> bytes)",64
+E29,HCI daemon ver <*> started,64
+E30,"HighMem zone: <*> pages, LIFO batch:<*>",64
+E31,imps2: Auto-detected intellimouse PS/<*>,64
+E32,Initializing CPU#<*>,64
+E33,"Inode-cache hash table entries: <*> (order: <*>, <*> bytes)",64
+E34,Intel machine check reporting enabled on CPU#<*>.,64
+E35,Kernel command line: ro <*>=LABEL=/ rhgb quiet,64
+E36,kernel.core_uses_pid = <*>,64
+E37,"klogd <*>, log source = <*> started.",64
+E38,Linux agpgart interface <*> (c) Dave Jones,64
+E39,Linux Plug and Play Support <*> (c) Adam Belay,64
+E40,Linux version <*> (<*>) (gcc version <*> (<*>)) <*> <*> <*>,64
+E41,mapped <*> trampoline to <*>.,64
+E42,"Memory: <*> available (<*> kernel code, <*> reserved, <*> data, <*> init, <*> highmem)",64
+E43,"Mount-cache hash table entries: <*> (order: <*>, <*> bytes)",64
+E44,mtrr: <*> (<*>),64
+E45,NET: Registered protocol family <*>,64
+E46,"Normal zone: <*> pages, LIFO batch:<*>",64
+E47,On node <*> totalpages: <*>,64
+E48,"PCI: PCI BIOS revision <*> entry at <*>, last bus=<*>",64
+E49,PCI: Probing PCI hardware (bus <*>),64
+E50,PCI: Using configuration type <*>,64
+E51,PCI: Using IRQ router <*> [<*>] at <*>,64
+E52,pci_hotplug: PCI Hot Plug PCI Core version: <*>,64
+E53,PID hash table entries: <*> (order <*>: <*> bytes),64
+E54,Real Time Clock Driver <*>,64
+E55,Received SNMP packet(s) from <*>,64
+E56,removing device node '<*>',64
+E57,<*> LOGIN ON <*>,64
+E58,sdpd <*> started,64
+E59,Security Scaffold <*> initialized,64
+E60,session closed for user <*>,64
+E61,session opened for user <*> by (uid=<*>),64
+E62,session opened for user <*> by LOGIN(uid=<*>),64
+E63,"Total HugeTLB memory allocated, <*>",64
+E64,Transparent bridge - <*>,64
+E65,User unknown timed out after <*> seconds at <*>,64
+E66,Version <*> Starting,64
+E67,VFS: Disk quotas <*>,64

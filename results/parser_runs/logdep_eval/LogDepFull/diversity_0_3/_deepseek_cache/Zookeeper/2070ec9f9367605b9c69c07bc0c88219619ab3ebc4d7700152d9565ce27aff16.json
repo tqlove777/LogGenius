@@ -1,0 +1,9 @@
+{
+  "seed": "Follower sid: aaalpha : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@bbalpha",
+  "variants": [
+    "Follower sid: 1 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@192.168.1.10",
+    "Follower sid: 3 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@10.0.0.50",
+    "Follower sid: 5 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@node3.example.com",
+    "Follower sid: 7 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@172.16.0.100:2181"
+  ]
+}

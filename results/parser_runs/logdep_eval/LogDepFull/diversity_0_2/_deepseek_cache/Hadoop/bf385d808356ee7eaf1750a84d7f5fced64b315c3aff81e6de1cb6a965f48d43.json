@@ -1,0 +1,9 @@
+{
+  "seed": "DefaultSpeculator.addSpeculativeAttempt -- we are speculating aaalpha",
+  "variants": [
+    "DefaultSpeculator.addSpeculativeAttempt -- we are speculating beta01",
+    "DefaultSpeculator.addSpeculativeAttempt -- we are speculating gamma-7",
+    "DefaultSpeculator.addSpeculativeAttempt -- we are speculating delta_99",
+    "DefaultSpeculator.addSpeculativeAttempt -- we are speculating epsilonX"
+  ]
+}

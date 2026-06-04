@@ -1,0 +1,9 @@
+{
+  "seed": "CentOS-aaalpha (Kernel Module GPG key)",
+  "variants": [
+    "CentOS-betabeta (Kernel Module GPG key)",
+    "CentOS-gammagamma (Kernel Module GPG key)",
+    "CentOS-deltadelta (Kernel Module GPG key)",
+    "CentOS-epsilonepsilon (Kernel Module GPG key)"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error loading aaalpha: invalid or missing program image, Permission denied",
+  "variants": [
+    "ciod: Error loading bbbeta: invalid or missing program image, Permission denied",
+    "ciod: Error loading gammagamma: invalid or missing program image, Permission denied",
+    "ciod: Error loading deltadelta: invalid or missing program image, Permission denied",
+    "ciod: Error loading epsilonep: invalid or missing program image, Permission denied"
+  ]
+}

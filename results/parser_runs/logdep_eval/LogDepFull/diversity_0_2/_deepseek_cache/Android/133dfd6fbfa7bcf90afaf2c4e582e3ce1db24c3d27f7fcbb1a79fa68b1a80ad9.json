@@ -1,0 +1,9 @@
+{
+  "seed": "cancelNotification,cancelNotificationLocked,callingUid = aaalpha,callingPid = bbalpha",
+  "variants": [
+    "cancelNotification,cancelNotificationLocked,callingUid = user123,callingPid = pid456",
+    "cancelNotification,cancelNotificationLocked,callingUid = system_app,callingPid = proc789",
+    "cancelNotification,cancelNotificationLocked,callingUid = admin001,callingPid = thread012",
+    "cancelNotification,cancelNotificationLocked,callingUid = test_user,callingPid = task345"
+  ]
+}

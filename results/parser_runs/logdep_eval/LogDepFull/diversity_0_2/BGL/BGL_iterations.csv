@@ -1,0 +1,2 @@
+dataset,iterations,input_lines,content_parse_failures,global_ld,low_diversity_groups,coarse_groups,api_generated_lines,api_enabled,api_trigger_ld
+BGL,6,6400,0,0.846292,80,100,32,1,2.0

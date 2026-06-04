@@ -1,0 +1,9 @@
+{
+  "seed": "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (aaalpha)",
+  "variants": [
+    "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (beta1)",
+    "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (gamma-02)",
+    "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (delta3)",
+    "[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (epsilon_4)"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "DHCPACK on aaalpha to bbalpha via eth1",
+  "variants": [
+    "DHCPACK on bbdelta to ccdelta via eth0",
+    "DHCPACK on gammagamma to thetagamma via eth2",
+    "DHCPACK on epsilonepsilon to zetaepsilon via eth3",
+    "DHCPACK on etakappa to lambdaeta via eth1"
+  ]
+}

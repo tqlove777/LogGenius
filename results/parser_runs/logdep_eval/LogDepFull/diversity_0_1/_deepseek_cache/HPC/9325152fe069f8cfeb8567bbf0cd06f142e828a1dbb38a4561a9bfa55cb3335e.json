@@ -1,0 +1,9 @@
+{
+  "seed": "bootGenvmunix (command aaalpha)",
+  "variants": [
+    "bootGenvmunix (command bbbeta)",
+    "bootGenvmunix (command ccgamma)",
+    "bootGenvmunix (command dddelta)",
+    "bootGenvmunix (command eeepsilon)"
+  ]
+}

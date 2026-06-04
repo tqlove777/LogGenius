@@ -1,0 +1,200 @@
+EventId,EventTemplate,Occurrences
+E1,(DiskStore.Normal:<*>) <*> <*>,64
+E2,(ImportBailout.Error:<*>) Asked to exit for Diskarb,64
+E3,**** [BroadcomBluetoothHostController][SetupController] -- Delay HCI Reset by <*> ****,64
+E4,**** [BroadcomBluetoothHostControllerUSBTransport][start] -- Completed (matched on Device) -- <*> ****,64
+E5,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- calling IOBluetoothFamily's registerService() -- <*> -- <*> -- <*> ****,64
+E6,**** [IOBluetoothFamily][ProcessBluetoothTransportShowsUpActionWL] -- Connected to the transport successfully -- <*> -- <*> -- <*> ****,64
+E7,**** [IOBluetoothHostControllerUSBTransport][start] -- completed -- result = <*> -- <*> ****,64
+E8,.sdef warning for argument '' of command <*> in suite '<*>': <*> is not a valid type name.,64
+E9,[<*>(<*>)] Failed to read DnsConfig.,64
+E10,[<*>] (Fig) signalled err=<*>,64
+E11,[<*>] <<<< Boss >>>> figPlaybackBossPrerollCompleted: unexpected preroll-complete notification,64
+E12,[<*>] <<<< CRABS >>>> crabsFlumeHostAvailable: [<*>] Byte flume reports host available again.,64
+E13,[<*>] <<<< CRABS >>>> crabsFlumeHostUnavailable: [<*>] Byte flume reports host unavailable.,64
+E14,[<*>] <<<< CRABS >>>> crabsWaitForLoad: [<*>] Wait time out - <*> (msRequestTimeout <*>),64
+E15,[<*>] <<<< IQ-CA >>>> piqca_setUsePreQueue: (<*>) rejecting report of layer being serviced - IQ has not yet begun to update,64
+E16,[<*>] FigAgglomeratorSetObjectForKey signalled err=<*> (<*>) (<*> key) at <*> line <*>,64
+E17,[<*>] itemasync_CopyProperty signalled err=<*> (<*>) (<*>) at <*> line <*>,64
+E18,[<*>] itemasync_SetProperty signalled err=<*> (<*>) (<*>) at <*> line <*>,64
+E19,[<*>] mv_LowLevelCheckIfVideoPlayableUsingDecoder signalled err=<*> (<*>) (video codec <*>) at line <*>,64
+E20,"[Accounts] Current connection, <NSXPCConnection: <*> connection from pid <*>, doesn't have account access.",64
+E21,"[Accounts] Failed to update account with identifier <*>, error: Error Domain=<*> Code=<*> ""(<*>)""",64
+E22,[com.apple.calendar.store.log.caldav.coredav] [Refusing to parse response to PROPPATCH because of content-type: [<*>].],64
+E23,[<*>] [<*> timed out when executing operation: <*>: <*>; Sequence: <*>],64
+E24,[com.apple.calendar.store.log.caldav.queue] [Adding [<CalDAVAccountRefreshQueueableOperation: <*>; Sequence: <*>] to failed operations.],64
+E25,[HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: <*>,64
+E26,[IOBluetoothFamily][staticBluetoothTransportShowsUp] -- Received Bluetooth Controller register service notification -- <*>,64
+E27,-[ISGenerateImageOp generateImageWithCompletion:] Failed to composit image for descriptor <ISBindingImageDescriptor: <*>.,64
+E28,-[NETClientConnection evaluateCrazyIvan46] CI46 - Perform CrazyIvan46! <*> <*> <*>,64
+E29,"[QL] No sandbox token for request <*>, it will probably fail",64
+E30,-[SOAPParser:<*> parser:didStartElement:namespaceURI:qualifiedName:attributes:] Type not found in EWSItemType for <*> (<*>),64
+E31,<*>-<*>.example.local-[NETClientConnection <*>-<*>.example.local]_block_invoke <*> - Hit by torpedo! <*>-<*>.example.local <*>-<*>.example.local <*>-<*>.example.local:<*>-<*>.example.local,64
+E32,<*>-<*>.example.local-[<*> <*>]<*> unexpected switch value <*>-<*>.example.local,64
+E33,<*>(<*>) deny mach-lookup <*>,64
+E34,<*>(<*>) deny network-outbound <*>,64
+E35,<*> <*> | <*> | <*> | <*> | <*>. llFriendUIN = <*>.,64
+E36,<*>::<*> - intel_rp = <*> dlla_reporting_supported = <*>,64
+E37,<*>::<*> - retries = <*>,64
+E38,<*>::<*>::postMessage bssid changed,64
+E39,<*>::prePCIWake - power up complete - took <*> us,64
+E40,<*>::setAwdlAutoMode Resuming AWDL,64
+E41,<*>::setAwdlOperatingMode Setting the AWDL operation mode from <*> to <*>,128
+E42,"<*>::setAwdlSuspendedMode() Suspending AWDL, enterQuietMode(<*>)",64
+E43,<*> : BTLE discovered device with hash <*>,64
+E44,<*> : BTLE scanner Powered Off,64
+E45,<*> : BTLE scanner Powered On,64
+E46,<*> : BTLE scanning started,64
+E47,<*> : BTLE scanning stopped,64
+E48,<*> : Discoverable mode changed to <*>,64
+E49,<*> : Finished generating hashes,64
+E50,<*> : Purged contact hashes,64
+E51,<*> : Scanning mode Contacts Only,64
+E52,<*> : Started generating hashes,64
+E53,<*> : Starting AirDrop server for user <*> on wake,64
+E54,<*> ERROR: <*>: timed out after <*> (<*> <*>); mMajorChangePending=<*>,64
+E55,<*> is deprecated for <*>. Please use <*>.,128
+E56,<*>: IPv6 address <*> has no prefix,64
+E57,<*> PM [<*>] BecomingInactive: <*>,64
+E58,"<<<< FigByteStream >>>> FigByteStreamStatsLogOneRead: ByteStream read of <*> bytes @ <*> took <*> to complete, <*> reads >= <*> sec.",64
+E59,<<<< MediaValidator >>>> <*>: Unrecognized codec <*>.(<*>). Failed codec specific check.,64
+E60,<<<< MediaValidator >>>> mv_LookupCodecSupport: Unrecognized codec <*>,64
+E61,<IMMacNotificationCenterManager: <*>: NC Disabled: <*>,64
+E62,<IMMacNotificationCenterManager: <*>: DND Enabled: <*>,128
+E63,<IMMacNotificationCenterManager: <*>: notification observer: <*> notification: __CFNotification <*> {name = <*>},64
+E64,<IMMacNotificationCenterManager: <*>: Updating enabled: <*> (Topics: ( )),64
+E65,<IMMacNotificationCenterManager: <*>: Updating enabled: <*> (Topics: (<*>)),64
+E66,after trim url = <*>,64
+E67,AirPort: Link Down on <*>. Reason <*> (Unspecified).,64
+E68,AirPort: Link Down on <*>. Reason <*> (Disassociated because station leaving).,64
+E69,AppleCamIn::systemWakeCall - messageType = <*>,64
+E70,AppleThunderboltGenericHAL::earlyWake - complete - took <*> milliseconds,64
+E71,"arp_client_transmit(<*>) failed, Network is down (<*>)",64
+E72,ARPT: <*>: <*>::<*>: <*>[<*>],1792
+E73,"Arranged view frame: {{aaalpha, bbalpha}, {ccalpha, ddalpha}}",64
+E74,assertion failed: <*> [<*>-<*>-<*>-<*>-<*>]: <*>,64
+E75,ASSERTION FAILED: <*> != <*> -[DriverServices getDeviceAddress:] line: <*>,64
+E76,"bitmap_size <*>, previewSize <*>, writing <*> pages @ <*>",64
+E77,button report: <*>,64
+E78,Captive: [CNInfoNetworkActive:<*>] <*>: SSID <*> making interface primary (cache indicates network not captive),64
+E79,"CCDataTap::profileRemoved, Owner: <*>, Name: <*>",64
+E80,"CCFile::captureLog Received Capture notice id: <*>, reason = RoamFail:sts:<*>",64
+E81,"CCFile::captureLog Received Capture notice id: <*>, reason = AssocFail:sts:<*>",64
+E82,"CCFile::captureLog Received Capture notice id: <*>, reason = DeauthInd:sts:<*>",64
+E83,"CCFile::captureLog Received Capture notice id: <*>, reason = AuthFail:sts:<*>",64
+E84,"CCFile::copyFile fileName is [<*>], source path:<*>, dest path:<*>",64
+E85,CCIOReporterFormatter::addRegistryChildToChannelDictionary streams <*>,64
+E86,"CCLogTap::profileRemoved, Owner: <*>, Name: <*>",64
+E87,CFNetwork SSLHandshake failed (<*>),64
+E88,CGXDisplayDidWakeNotification [<*>]: posting kCGSDisplayDidWake,64
+E89,Checking iCDP status for DSID <*> (checkWithServer=<*>),64
+E90,ChromeExistion main isUndetectWithCommand = <*>,64
+E91,"ChromeExistion main strSendMsg = {""websitekey"":<*>,""commandkey"":<*>,""browserkey"":<*>}",64
+E92,Cocoa scripting error for '<*>': four character codes must be four characters long.,64
+E93,"com.apple.<*>: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for <*> seconds. Ignoring.",64
+E94,Configuration Notice: ASL Module <*> claims selected messages. Those messages may not appear in standard system log files or in the ASL database.,64
+E95,CoreAnimation: timed out fence <*>,64
+E96,"CoreAnimation: warning, deleted thread with uncommitted CATransaction; set CA_DEBUG_TRANSACTIONS=<*> in environment to log backtraces.",64
+E97,could discard act <*> inact <*> purgeable <*> spec <*> cleaned <*>,64
+E98,Could not get event name for stream/token: <*>: <*>: Request for stale data,64
+E99,"DB Error: <*> ""no such table: <*>""",64
+E100,DB Path: <*>,64
+E101,"device_generate_desktop_screenshot: authw <*>, shield <*>",64
+E102,did discard act <*> inact <*> purgeable <*> spec <*> cleaned <*>,64
+E103,dnssd_clientstub ConnectToServer: connect() failed path:<*> Socket:<*> Err:<*> Errno:<*> Operation not permitted,64
+E104,dnssd_clientstub ConnectToServer: connect()-> No of tries: <*>,64
+E105,doSaveChannels@<*>: Will write to: <*>,64
+E106,efi pagecount <*>,64
+E107,en0: <*> country code set to '<*>'.,64
+E108,en0: BSSID changed to <*>,64
+E109,en0: channel changed to <*>,64
+E110,en0: Supported channels <*>,64
+E111,enabling pid=<*> for plug-in <*>(<*>) <*>,64
+E112,Error in CoreDragRemoveReceiveHandler: <*>,64
+E113,Error in CoreDragRemoveTrackingHandler: <*>,64
+E114,Error returned from iconservicesagent: (<*>),64
+E115,extension <*> -> (<*>),64
+E116,FA||Url||taskID[<*>] dealloc,64
+E117,Failed to stop a scan - central is not powered on: <*>,64
+E118,full wake promotion (reason <*>) <*> ms,64
+E119,full wake request (reason <*>) <*> ms,64
+E120,"Google Chrome He[<*>] triggered unnest of range <*>-<*> of DYLD shared region in VM map <*>. While not abnormal for debuggers, this increases system memory footprint until the target exits.",64
+E121,handle_will_sleep_auth_and_shield_windows: Reordering authw <*>(<*>) (lock state: <*>),64
+E122,hciControllerOnline; HID devices? <*>,64
+E123,hibernate image path: <*>,64
+E124,"hibernate_alloc_pages act <*>, inact <*>, anon <*>, throt <*>, spec <*>, wire <*>, wireinit <*>",64
+E125,hibernate_flush_memory: buffer_cache_gc freed up <*> wired pages,64
+E126,"hibernate_machine_init: state <*>, image pages <*>, sum was <*>, imageSize <*>, image1Size <*>, conflictCount <*>, nextFree <*>",64
+E127,"hibernate_newruntime_map time: <*> ms, IOPolledFilePollersOpen(), ml_get_interrupts_enabled <*>",64
+E128,hibernate_page_list_setall found pageCount <*>,64
+E129,hibernate_page_list_setall time: <*> ms,64
+E130,hibernate_page_list_setall(preflight <*>) start,64
+E131,hibernate_rebuild completed - took <*> msecs,64
+E132,hibernate_rebuild_pmap_structs done: last_valid_compact_indx <*>,64
+E133,hibernate_setup(<*>) took <*> ms,64
+E134,hibernate_teardown completed - discarded <*>,64
+E135,"hibernate_teardown: wired_pages <*>, free_pages <*>, active_pages <*>, inactive_pages <*>, speculative_pages <*>, cleaned_pages <*>, compressor_pages <*>",64
+E136,hibernate_teardown_pmap_structs done: last_valid_compact_indx <*>,64
+E137,host connection <NSXPCConnection: <*> connection from pid <*> invalidated,64
+E138,"hostControllerOnline - Number of Paired devices = <*>, List of Paired devices = ( <*> )",64
+E139,IOHibernatePollerOpen(aaalpha),64
+E140,"IOPMrootDomain: idle cancel, state <*>",64
+E141,IOPolledFilePollersOpen(<*>) <*> ms,64
+E142,aaalpha(bbalpha)::listenerCallback - Thunderbolt HPD packet for route = <*> port = <*> unplug = <*>,64
+E143,kern_open_file_for_direct_io took <*> ms,64
+E144,kern_open_file_for_direct_io(aaalpha),64
+E145,KeychainGetICDPStatus: keychain: <*>,64
+E146,mDNS_DeregisterInterface: Frequent transitions for interface <*> (<*>),128
+E147,mDNS_RegisterInterface: Frequent transitions for interface <*> (<*>),128
+E148,network changed: <*>(<*>) DNS+ Proxy+ SMB,192
+E149,network changed: <*>(<*>) DNS- Proxy-,64
+E150,"NETWORK: no response from server, reachability, <*>, queryRetries, <*>",64
+E151,"NETWORK: requery, <*>, <*>, <*>, <*>, <*>, items, <*>, <*>, <*>, <*>",64
+E152,"no application identifier provided, can't use provisioning profiles [pid=<*>]",64
+E153,"NSURLSession/NSURLConnection HTTP load failed (kCFStreamErrorDomainSSL, <*>)",64
+E154,<*> successfully changed NAT64 ifstate from <*> to <*>,64
+E155,objc[<*>]: Class <*> is implemented in both <*> and <*>. One of the two will be used. Which one is undefined.,128
+E156,"Opened file <*>, size <*>, extents <*>, maxio <*> <*> <*>",64
+E157,"Page bounds {{aaalpha, bbalpha}, {ccalpha, ddalpha}}",64
+E158,"Path not allowed in target domain: type = <*>, path = <*> error = <*>: The specified service did not ship in the requestor's bundle, origin = <*>",64
+E159,payload Data <*> <*>,64
+E160,"PM response took <*> ms (<*>, powerd)",64
+E161,"PM response took <*> ms (<*>, <*>)",128
+E162,PMStats: Hibernate read took <*> ms,64
+E163,"polled file major <*>, minor <*>, blocksize <*>, pollers <*>",64
+E164,Previous sleep cause: <*>,64
+E165,Sandbox: <*>(<*>) deny(<*>) file-read-data <*>,64
+E166,Sandbox: <*>(<*>) deny(<*>) <*> CFPBS:<*>:,64
+E167,Sandbox: <*>(<*>) deny(<*>) mach-lookup <*>,64
+E168,Sandbox: <*>(<*>) deny(<*>) network-outbound <*>,64
+E169,Saw change in network reachability (isReachable=<*>),64
+E170,"schedule invalidation <*>, error: lost transport connection (<*>)>",64
+E171,SecOSStatusWith error:[<*>] Error Domain=<*> Code=<*> <*> (<*>: error in user parameter list) UserInfo={NSDescription=<*>},64
+E172,securityd_xpc_dictionary_handler cloudd[<*>] copy_matching Error Domain=<*> Code=<*> <*> (<*>: <*>) UserInfo={NSDescription=<*>},64
+E173,send_datagram_available_ping: pid <*> failed to act on a ping it dequeued before timing out.,64
+E174,Service <*> tried to hijack endpoint <*> from owner: <*>,64
+E175,Service exited with abnormal code: <*>,64
+E176,Session <*> created,64
+E177,Session <*> destroyed,64
+E178,"Setting BTCoex Config: <*>, <*>, <*>, <*>",64
+E179,"setting hostname to ""<*>""",64
+E180,sigio_handler: sigio_handler_active != <*>,64
+E181,SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=<*> Code=<*> <*> UserInfo={NSDescription=<*>},64
+E182,TBT W (<*>): <*> [<*>],64
+E183,tcp_connection_destination_handle_tls_close_notify <*> closing socket due to TLS CLOSE_NOTIFY alert,64
+E184,tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [<*>] Network is down,64
+E185,tcp_connection_destination_perform_socket_connect <*> connectx to <*> failed: [<*>] Network is unreachable,64
+E186,tcp_connection_handle_connect_conditions_bad <*> failed: <*> - No network route,64
+E187,tcp_connection_tls_session_error_callback_imp <*> __tcp_connection_tls_session_callback_write_block_invoke.<*> error <*>,64
+E188,tcp_connection_tls_session_error_callback_imp <*> tcp_connection_tls_session_handle_read_error.<*> error <*>,64
+E189,the url = <*>,64
+E190,Thermal pressure state: <*> Memory pressure state: <*>,64
+E191,"Unexpected payload found for message <*>, dataLen <*>",64
+E192,url host = <*>,64
+E193,USBMSC Identifier (non-unique): <*>,64
+E194,"VDCAssistant: Found a camera (<*>) , but was not able to start it up (<*>)",64
+E195,vm_compressor_fastwake_warmup (<*> - <*>) - starting,64
+E196,vm_compressor_fastwake_warmup completed - took <*> msecs,64
+E197,wake time set <*> s,64
+E198,WARNING: hibernate_page_list_setall skipped <*> xpmapped pages,64
+E199,WARNING: Type1 font data isn't in the correct format required by the Adobe Type <*> Font Format specification.,64

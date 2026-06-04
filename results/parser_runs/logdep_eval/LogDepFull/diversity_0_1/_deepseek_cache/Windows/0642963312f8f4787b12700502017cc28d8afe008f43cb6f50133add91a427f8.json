@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha ICSITransaction::Commit calling IStorePendingTransaction::Apply - coldpatching=bbalpha applyflags=ccalpha",
+  "variants": [
+    "aaalpha ICSITransaction::Commit calling IStorePendingTransaction::Apply - coldpatching=bbbeta applyflags=ccbeta",
+    "aaalpha ICSITransaction::Commit calling IStorePendingTransaction::Apply - coldpatching=bbgamma applyflags=ccgamma",
+    "aaalpha ICSITransaction::Commit calling IStorePendingTransaction::Apply - coldpatching=bbdelta applyflags=ccdelta",
+    "aaalpha ICSITransaction::Commit calling IStorePendingTransaction::Apply - coldpatching=bbepsilon applyflags=ccepsilon"
+  ]
+}

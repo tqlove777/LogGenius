@@ -1,0 +1,9 @@
+{
+  "seed": "DHCPREQUEST for aaalpha (bbalpha) from ccalpha via eth1",
+  "variants": [
+    "DHCPREQUEST for 192.168.1.100 (hostA) from 10.0.0.1 via eth0",
+    "DHCPREQUEST for 10.10.10.50 (server-b) from 172.16.0.5 via eth2",
+    "DHCPREQUEST for 172.20.0.200 (nodeX) from 192.168.5.10 via eth3",
+    "DHCPREQUEST for 192.168.10.25 (clientZ) from 10.0.0.88 via wlan0"
+  ]
+}

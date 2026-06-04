@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Took bbalpha seconds to spawn the instance on the hypervisor.",
+  "variants": [
+    "[instance: aabb01] Took 1.2 seconds to spawn the instance on the hypervisor.",
+    "[instance: ccbeta] Took 0.85 seconds to spawn the instance on the hypervisor.",
+    "[instance: ddgamma] Took 2.5 seconds to spawn the instance on the hypervisor.",
+    "[instance: eedelta] Took 1.75 seconds to spawn the instance on the hypervisor."
+  ]
+}

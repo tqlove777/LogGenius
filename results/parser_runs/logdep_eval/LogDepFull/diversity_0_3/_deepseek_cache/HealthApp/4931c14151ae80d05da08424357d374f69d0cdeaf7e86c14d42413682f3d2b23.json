@@ -1,0 +1,9 @@
+{
+  "seed": "onExtend:aaalpha bbalpha ccalpha ddalpha",
+  "variants": [
+    "onExtend:xxbeta yybeta zzbeta wwbeta",
+    "onExtend:gggamma hhgamma iigamma jjgamma",
+    "onExtend:ppdelta qqdelta rrdelta ssdelta",
+    "onExtend:mmepsilon nnepsilon ooepsilon ppepsilon"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "eth0: aaalpha: NIC Link is Up bbalpha Mbps Full Duplex",
+  "variants": [
+    "eth1: bbbeta: NIC Link is Up 1000 Mbps Full Duplex",
+    "eth2: gammagamma: NIC Link is Up 100 Mbps Full Duplex",
+    "eth0: deltadelta: NIC Link is Up 10 Mbps Full Duplex",
+    "eth3: epsilon: NIC Link is Up 10000 Mbps Full Duplex"
+  ]
+}

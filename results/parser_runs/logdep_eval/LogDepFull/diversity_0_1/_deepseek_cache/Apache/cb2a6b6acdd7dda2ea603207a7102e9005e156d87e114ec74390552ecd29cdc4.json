@@ -1,0 +1,9 @@
+{
+  "seed": "workerEnv.init() ok aaalpha",
+  "variants": [
+    "workerEnv.init() ok bbdelta",
+    "workerEnv.init() ok gammabeta",
+    "workerEnv.init() ok epsilon",
+    "workerEnv.init() ok zetaomega"
+  ]
+}

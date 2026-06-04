@@ -1,0 +1,9 @@
+{
+  "seed": "Connection broken for id aaalpha, my id = bbalpha, error =",
+  "variants": [
+    "Connection broken for id bbbeta, my id = ccbeta, error = 503",
+    "Connection broken for id cccgamma, my id = ddgamma, error = timeout",
+    "Connection broken for id dddeplsilon, my id = eedelta, error = 404",
+    "Connection broken for id eeefoxtrot, my id = ffoxtrot, error = reset"
+  ]
+}

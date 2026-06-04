@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha close, bbalpha bytes sent, ccalpha bytes received, lifetime ddalpha",
+  "variants": [
+    "aaalpha close, bbalpha bytes sent, ccalpha bytes received, lifetime eealpha",
+    "aaalpha close, ffalpha bytes sent, ggalpha bytes received, lifetime hhalpha",
+    "aaalpha close, iialpha bytes sent, jjalpha bytes received, lifetime kkalpha",
+    "aaalpha close, llalpha bytes sent, mmalpha bytes received, lifetime nnalpha"
+  ]
+}

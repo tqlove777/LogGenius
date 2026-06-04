@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha Store coherency cookie matches last scavenge cookie, skipping scavenge.",
+  "variants": [
+    "aaalpha Store coherency cookie matches last scavenge cookie, skipping scavenge.",
+    "bbbeta Store coherency cookie matches last scavenge cookie, skipping scavenge.",
+    "aaalpha Store coherency cookie 0x1234 matches last scavenge cookie 0x5678, skipping scavenge.",
+    "gammadelta Store coherency cookie matches last scavenge cookie, skipping scavenge."
+  ]
+}

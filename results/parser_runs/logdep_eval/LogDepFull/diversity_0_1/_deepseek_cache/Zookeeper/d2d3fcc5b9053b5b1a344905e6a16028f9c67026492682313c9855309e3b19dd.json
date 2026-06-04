@@ -1,0 +1,9 @@
+{
+  "seed": "Client attempting to establish new session at aaalpha:bbalpha",
+  "variants": [
+    "Client attempting to establish new session at gammaserver:deltanode",
+    "Client attempting to establish new session at sessionhost:port5432",
+    "Client attempting to establish new session at 10.0.0.1:8080",
+    "Client attempting to establish new session at node-east:service-west"
+  ]
+}

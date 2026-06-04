@@ -1,0 +1,24 @@
+EventId,EventTemplate,Occurrences
+E1,ambient=<*>,64
+E2,boot (command <*>),64
+E3,boot (command <*>) Error: HALT asserted\ cannot continue,64
+E4,bootGenvmunix (command <*>),64
+E5,clusterAddMember (command <*>),64
+E6,ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>,64
+E7,ClusterFileSystem: There is no server for ServerFileSystem domain <*>,64
+E8,Component State Change: Component <*> is in the unavailable state (HWID=<*>),64
+E9,Failed subcommands <*>,64
+E10,Fan speeds ( <*> <*> <*> <*> <*> <*> ),128
+E11,halt (command <*>),64
+E12,Link error on broadcast tree <*>,64
+E13,NIFF: node <*> detected a failed network connection on network <*> via interface <*>,64
+E14,NIFF: node <*> has detected an available network connection on network <*> via interface <*>,192
+E15,psu failure\ ambient=<*>,64
+E16,risBoot (command <*>),64
+E17,risBoot (command <*>) Error: Timed out while waiting for SRM prompt: <ABORT code completed>,64
+E18,ServerFileSystem: An ServerFileSystem domain panic has occurred on <*>,64
+E19,ServerFileSystem: ServerFileSystem domain <*> is full,64
+E20,Targeting domains:<*> and nodes:<*> child of command <*>,64
+E21,Targeting domains:<*> nodes:<*>,64
+E22,Temperature (<*>) exceeds warning threshold,64
+E23,wait (command <*>),64

@@ -1,0 +1,9 @@
+{
+  "seed": "Disconnecting: Too many authentication failures for aaalpha [preauth]",
+  "variants": [
+    "Disconnecting: Too many authentication failures for user123 [preauth]",
+    "Disconnecting: Too many authentication failures for admin [preauth]",
+    "Disconnecting: Too many authentication failures for root [preauth]",
+    "Disconnecting: Too many authentication failures for svc_acct [preauth]"
+  ]
+}

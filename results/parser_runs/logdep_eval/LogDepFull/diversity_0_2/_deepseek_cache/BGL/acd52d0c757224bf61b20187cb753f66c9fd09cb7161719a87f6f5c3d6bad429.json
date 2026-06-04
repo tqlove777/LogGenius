@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to aaalpha:bbalpha: Link has been severed",
+  "variants": [
+    "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to beta01:gamma01: Link has been severed",
+    "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to node42:delta99: Link has been severed",
+    "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to hostX:serviceY: Link has been severed",
+    "ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to server7:port8080: Link has been severed"
+  ]
+}

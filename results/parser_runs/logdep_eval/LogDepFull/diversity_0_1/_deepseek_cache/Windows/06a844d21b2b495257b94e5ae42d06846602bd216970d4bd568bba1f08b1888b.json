@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha IAdvancedInstallerAwareStore_ResolvePendingTransactions (call bbalpha) (flags = ccalpha, progress = ddalpha, phase = eealpha, pdwDisposition = @ffalpha",
+  "variants": [
+    "aaalpha IAdvancedInstallerAwareStore_ResolvePendingTransactions (call bbeta) (flags = ccbeta, progress = ddbeta, phase = eebeta, pdwDisposition = @ffbeta)",
+    "aaalpha IAdvancedInstallerAwareStore_ResolvePendingTransactions (call bbgamma) (flags = ccgamma, progress = ddgamma, phase = eegamma, pdwDisposition = @ffgamma)",
+    "aaalpha IAdvancedInstallerAwareStore_ResolvePendingTransactions (call bbdelta) (flags = ccdelta, progress = dddelta, phase = eedelta, pdwDisposition = @ffdelta)",
+    "aaalpha IAdvancedInstallerAwareStore_ResolvePendingTransactions (call bbepsilon) (flags = ccepsilon, progress = ddepsilon, phase = eeepsilon, pdwDisposition = @ffepsilon)"
+  ]
+}

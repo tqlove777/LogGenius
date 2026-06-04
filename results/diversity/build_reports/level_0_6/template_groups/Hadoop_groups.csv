@@ -1,0 +1,89 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+Hadoop,0.6,0.6,E1,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,<*> failures on node MININT-<*>
+Hadoop,0.6,0.6,E2,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Added <*> to list of failed maps
+Hadoop,0.6,0.6,E6,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Adding #<*> tokens and #<*> secret keys for NM use for launching container
+Hadoop,0.6,0.6,E7,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Adding job token for <*> to jobTokenSecretManager
+Hadoop,0.6,0.6,E8,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,adding path spec: <*>
+Hadoop,0.6,0.6,E10,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,5,Address change detected. Old: <*>/<*>:<*> New: <*>:<*>
+Hadoop,0.6,0.6,E12,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,All maps assigned. Ramping up all remaining reduces:<*>
+Hadoop,0.6,0.6,E13,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Assigned container <*> to <*>
+Hadoop,0.6,0.6,E14,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from ASSIGNED to RUNNING
+Hadoop,0.6,0.6,E15,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from FAIL_CONTAINER_CLEANUP to FAIL_TASK_CLEANUP
+Hadoop,0.6,0.6,E16,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from FAIL_TASK_CLEANUP to FAILED
+Hadoop,0.6,0.6,E17,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from NEW to UNASSIGNED
+Hadoop,0.6,0.6,E18,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from RUNNING to FAIL_CONTAINER_CLEANUP
+Hadoop,0.6,0.6,E19,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from RUNNING to SUCCESS_CONTAINER_CLEANUP
+Hadoop,0.6,0.6,E20,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from SUCCESS_CONTAINER_CLEANUP to SUCCEEDED
+Hadoop,0.6,0.6,E21,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> TaskAttempt Transitioned from UNASSIGNED to ASSIGNED
+Hadoop,0.6,0.6,E22,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,ATTEMPT_START <*>
+Hadoop,0.6,0.6,E23,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Auth successful for <*> (auth:SIMPLE)
+Hadoop,0.6,0.6,E25,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,blacklistDisablePercent is <*>
+Hadoop,0.6,0.6,E27,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Connecting to ResourceManager at <*>/<*>:<*>
+Hadoop,0.6,0.6,E28,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Container complete event for unknown container id <*>
+Hadoop,0.6,0.6,E29,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Created MRAppMaster for application <*>
+Hadoop,0.6,0.6,E31,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Default file system [hdfs://<*>:<*>]
+Hadoop,0.6,0.6,E32,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,DefaultSpeculator.addSpeculativeAttempt -- we are speculating <*>
+Hadoop,0.6,0.6,E33,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,DFSOutputStream ResponseProcessor exception for block BP-<*>:<*>
+Hadoop,0.6,0.6,E34,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Diagnostics report from <*>: Container killed by the ApplicationMaster.
+Hadoop,0.6,0.6,E36,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Done acknowledgement from <*>
+Hadoop,0.6,0.6,E39,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,8,"Error Recovery for block BP-<*>:<*> in pipeline <*>:<*>, <*>:<*>: bad datanode <*>:<*>"
+Hadoop,0.6,0.6,E40,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Error writing History Event: org.apache.hadoop.mapreduce.jobhistory.TaskAttemptUnsuccessfulCompletionEvent@<*>
+Hadoop,0.6,0.6,E41,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,"Event Writer setup for JobId: <*>, File: hdfs://<*>"
+Hadoop,0.6,0.6,E43,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Extract jar:file:<*> to <*>
+Hadoop,0.6,0.6,E44,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Failed to renew lease for [<*>] for <*> seconds. Will retry shortly ...
+Hadoop,0.6,0.6,E45,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,8,"getResources() for <*>: ask=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory:<*>, vCores:<*> knownNMs=<*>"
+Hadoop,0.6,0.6,E46,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Got allocated containers <*>
+Hadoop,0.6,0.6,E48,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Input size for job <*> = <*>. Number of splits = <*>
+Hadoop,0.6,0.6,E49,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Instantiated MRClientService at MININT-<*>/<*>:<*>
+Hadoop,0.6,0.6,E50,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,IPC Server listener on <*>: starting
+Hadoop,0.6,0.6,E52,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Jetty bound to port <*>
+Hadoop,0.6,0.6,E53,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,jetty-<*>
+Hadoop,0.6,0.6,E54,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> Transitioned from INITED to SETUP
+Hadoop,0.6,0.6,E55,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> Transitioned from NEW to INITED
+Hadoop,0.6,0.6,E56,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> Transitioned from SETUP to RUNNING
+Hadoop,0.6,0.6,E57,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,JOB_CREATE <*>
+Hadoop,0.6,0.6,E58,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,JVM with ID : <*> asked for a task
+Hadoop,0.6,0.6,E59,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,JVM with ID: <*> given task: <*>
+Hadoop,0.6,0.6,E60,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,KILLING <*>
+Hadoop,0.6,0.6,E61,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,4,"Kind: YARN_AM_RM_TOKEN, Service: , Ident: (appAttemptId { application_id { id: <*> cluster_timestamp: <*> } attemptId: <*> } keyId: <*>)"
+Hadoop,0.6,0.6,E62,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Launching <*>
+Hadoop,0.6,0.6,E64,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Logging to <*>(org.mortbay.log) via <*>
+Hadoop,0.6,0.6,E65,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,"mapResourceRequest:<memory:<*>, vCores:<*>"
+Hadoop,0.6,0.6,E66,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,"maxContainerCapability: <memory:<*>, vCores:<*>"
+Hadoop,0.6,0.6,E67,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,maxTaskFailuresPerNode is <*>
+Hadoop,0.6,0.6,E68,1,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,"MRAppMaster launching normal, non-uberized, multi-container job <*>."
+Hadoop,0.6,0.6,E70,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,nodeBlacklistingEnabled:<*>
+Hadoop,0.6,0.6,E71,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Not uberizing <*> because: not enabled; too many maps; too much input;
+Hadoop,0.6,0.6,E72,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Num completed Tasks: <*>
+Hadoop,0.6,0.6,E73,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Number of reduces for job <*> = <*>
+Hadoop,0.6,0.6,E74,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Opening proxy : <*>:<*>
+Hadoop,0.6,0.6,E76,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,OutputCommitter set in config <*>
+Hadoop,0.6,0.6,E77,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,3,Processing the event EventType: <*> for container <*> taskAttempt <*>
+Hadoop,0.6,0.6,E80,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Progress of TaskAttempt <*> is : <*>
+Hadoop,0.6,0.6,E83,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,"Recalculating schedule, headroom=<memory:<*>, vCores:<*>"
+Hadoop,0.6,0.6,E84,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Received completed container <*>
+Hadoop,0.6,0.6,E85,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Reduce slow start threshold not met. completedMapsForReduceSlowstart <*>
+Hadoop,0.6,0.6,E87,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,"reduceResourceRequest:<memory:<*>, vCores:<*>"
+Hadoop,0.6,0.6,E89,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Registering class org.apache.hadoop.mapreduce.<*> for class org.apache.hadoop.mapreduce.<*>
+Hadoop,0.6,0.6,E90,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Resolved <*> to <*>
+Hadoop,0.6,0.6,E91,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,5,"Retrying connect to server: <*>:<*>. Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=<*>, sleepTime=<*> MILLISECONDS)"
+Hadoop,0.6,0.6,E92,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Scheduled snapshot period at <*> second(s).
+Hadoop,0.6,0.6,E93,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Scheduling a redundant attempt for task <*>
+Hadoop,0.6,0.6,E94,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Shuffle port returned by ContainerManager for <*> : <*>
+Hadoop,0.6,0.6,E95,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Size of containertokens_dob is <*>
+Hadoop,0.6,0.6,E96,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,8,"Slow ReadProcessor read fields took <*> (threshold=<*>); ack: seqno: <*> status: SUCCESS status: ERROR downstreamAckTimeNanos: <*>, targets: [<*>:<*>, <*>:<*>]"
+Hadoop,0.6,0.6,E97,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Started HttpServer2$SelectChannelConnectorWithSafeStartup@<*>:<*>
+Hadoop,0.6,0.6,E98,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Starting Socket Reader #<*> for port <*>
+Hadoop,0.6,0.6,E99,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Task cleanup failed for attempt <*>
+Hadoop,0.6,0.6,E100,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Task succeeded with attempt <*>
+Hadoop,0.6,0.6,E102,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> Task Transitioned from NEW to SCHEDULED
+Hadoop,0.6,0.6,E103,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> Task Transitioned from RUNNING to SUCCEEDED
+Hadoop,0.6,0.6,E104,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,<*> Task Transitioned from SCHEDULED to RUNNING
+Hadoop,0.6,0.6,E105,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,4,TaskAttempt: [<*>] using containerId: [<*> on NM: [<*>:<*>]
+Hadoop,0.6,0.6,E106,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,The job-conf file on the remote FS is <*>
+Hadoop,0.6,0.6,E107,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,The job-jar file on the remote FS is hdfs://<*>
+Hadoop,0.6,0.6,E108,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,"Thread Thread[eventHandlingThread,<*>,main] threw an Exception."
+Hadoop,0.6,0.6,E109,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,Upper limit on the thread pool size is <*>
+Hadoop,0.6,0.6,E112,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,We launched <*> speculations. Sleeping <*> milliseconds.
+Hadoop,0.6,0.6,E113,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,2,Web app <*> started at <*>
+Hadoop,0.6,0.6,E114,0,64,0.710938,0.7107847655573921,18 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1 1 1 1 1 1,1,yarn.client.max-cached-nodemanagers-proxies : <*>

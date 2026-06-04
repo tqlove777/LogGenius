@@ -1,0 +1,9 @@
+{
+  "seed": "cancelNotificationLocked,remove =aaalpha",
+  "variants": [
+    "cancelNotificationLocked,remove =bbbbeta",
+    "cancelNotificationLocked,remove =cccgamm",
+    "cancelNotificationLocked,remove =ddddepl",
+    "cancelNotificationLocked,remove =eeezen"
+  ]
+}

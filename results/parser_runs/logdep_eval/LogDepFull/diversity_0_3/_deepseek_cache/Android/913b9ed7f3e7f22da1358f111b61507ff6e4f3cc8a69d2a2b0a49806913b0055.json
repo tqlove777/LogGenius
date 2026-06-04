@@ -1,0 +1,9 @@
+{
+  "seed": "getDevicesForStream streamType: aaalpha",
+  "variants": [
+    "getDevicesForStream streamType: betagamma",
+    "getDevicesForStream streamType: deltazeta",
+    "getDevicesForStream streamType: epsiloneta",
+    "getDevicesForStream streamType: thetaiota"
+  ]
+}

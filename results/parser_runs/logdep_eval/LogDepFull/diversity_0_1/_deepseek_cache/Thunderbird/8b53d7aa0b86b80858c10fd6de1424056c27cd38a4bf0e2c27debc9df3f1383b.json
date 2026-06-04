@@ -1,0 +1,9 @@
+{
+  "seed": "Cannot open file aaalpha for writing (No such file or directory)",
+  "variants": [
+    "Cannot open file bbbeta for writing (No such file or directory)",
+    "Cannot open file ggdelta for writing (No such file or directory)",
+    "Cannot open file mmomega for writing (No such file or directory)",
+    "Cannot open file xxyyzz for writing (No such file or directory)"
+  ]
+}

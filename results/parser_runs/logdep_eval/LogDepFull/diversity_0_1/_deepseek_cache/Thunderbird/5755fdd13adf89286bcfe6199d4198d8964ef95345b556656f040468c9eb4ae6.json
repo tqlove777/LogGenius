@@ -1,0 +1,9 @@
+{
+  "seed": "allocating divert_blk for aaalpha",
+  "variants": [
+    "allocating divert_blk for bbbeta",
+    "allocating divert_blk for gammagg",
+    "allocating divert_blk for deltadd",
+    "allocating divert_blk for epsilonpp"
+  ]
+}

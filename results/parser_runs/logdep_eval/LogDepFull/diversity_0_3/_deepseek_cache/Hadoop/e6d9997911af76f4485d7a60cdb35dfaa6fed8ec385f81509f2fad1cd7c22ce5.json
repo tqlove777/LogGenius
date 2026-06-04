@@ -1,0 +1,9 @@
+{
+  "seed": "getResources() for aaalpha: ask=bbalpha release= ccalpha newContainers=ddalpha finishedContainers=eealpha resourcelimit=<memory:ffalpha, vCores:ggalpha knownNMs=hhalpha",
+  "variants": [
+    "getResources() for user_xyz: ask=request_123 release=cluster_abc newContainers=container_456 finishedContainers=container_789 resourcelimit=<memory:2048, vCores:4 knownNMs=node_001",
+    "getResources() for job_abc: ask=task_123 release=node_xyz newContainers=container_001 finishedContainers=container_002 resourcelimit=<memory:4096, vCores:8 knownNMs=node_002",
+    "getResources() for app_123: ask=queue_456 release=pool_789 newContainers=container_003 finishedContainers=container_004 resourcelimit=<memory:1024, vCores:2 knownNMs=node_003",
+    "getResources() for session_abc: ask=request_xyz release=cluster_001 newContainers=container_005 finishedContainers=container_006 resourcelimit=<memory:8192, vCores:16 knownNMs=node_004"
+  ]
+}

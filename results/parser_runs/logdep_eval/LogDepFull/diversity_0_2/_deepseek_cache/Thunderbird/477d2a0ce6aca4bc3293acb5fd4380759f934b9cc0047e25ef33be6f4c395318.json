@@ -1,0 +1,9 @@
+{
+  "seed": "data_thread() got not answer from any [aaalpha] datasource",
+  "variants": [
+    "data_thread() got not answer from any [bbbeta] datasource",
+    "data_thread() got not answer from any [ccgamma] datasource",
+    "data_thread() got not answer from any [dddelta] datasource",
+    "data_thread() got not answer from any [eeeepsilon] datasource"
+  ]
+}

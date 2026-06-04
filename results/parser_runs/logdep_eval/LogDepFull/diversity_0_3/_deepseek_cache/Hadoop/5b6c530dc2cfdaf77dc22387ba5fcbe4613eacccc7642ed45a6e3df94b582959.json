@@ -1,0 +1,9 @@
+{
+  "seed": "Extract jar:file:aaalpha to bbalpha",
+  "variants": [
+    "Extract jar:file:beta1 to gamma2",
+    "Extract jar:file:delta3 to epsilon4",
+    "Extract jar:file:zeta5 to eta6",
+    "Extract jar:file:theta7 to iota8"
+  ]
+}

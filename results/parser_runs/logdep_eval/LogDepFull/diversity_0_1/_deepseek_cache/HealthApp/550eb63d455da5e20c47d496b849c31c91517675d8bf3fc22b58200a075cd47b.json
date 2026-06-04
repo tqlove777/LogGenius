@@ -1,0 +1,9 @@
+{
+  "seed": "getStepCounterStatus= aaalpha",
+  "variants": [
+    "getStepCounterStatus= bbbeta",
+    "getStepCounterStatus= gammagamma",
+    "getStepCounterStatus= deltadelta",
+    "getStepCounterStatus= epsilonepsilon"
+  ]
+}

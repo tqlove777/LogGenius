@@ -1,0 +1,9 @@
+{
+  "seed": "Application requested orientation aaalpha, got rotation bbalpha which has compatible metrics",
+  "variants": [
+    "Application requested orientation ccbeta, got rotation ccbeta which has compatible metrics",
+    "Application requested orientation ddgamma, got rotation ddgamma which has compatible metrics",
+    "Application requested orientation eedelta, got rotation eedelta which has compatible metrics",
+    "Application requested orientation ffepsilon, got rotation ffepsilon which has compatible metrics"
+  ]
+}

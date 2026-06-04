@@ -1,0 +1,9 @@
+{
+  "seed": "blacklistDisablePercent is aaalpha",
+  "variants": [
+    "blacklistDisablePercent is bbbeta",
+    "blacklistDisablePercent is gammagamma",
+    "blacklistDisablePercent is deltadelta",
+    "blacklistDisablePercent is epsilonepsilon"
+  ]
+}

@@ -1,0 +1,25 @@
+﻿ambient = <*> 64
+boot ( command <*> ) 64
+boot ( command <*> ) Error HALT asserted cannot continue 64
+bootGenvmunix ( command <*> ) 64
+clusterAddMember ( command <*> ) 64
+ClusterFileSystem ServerFileSystem domain <*> is no longer served by node node <*> 64
+ClusterFileSystem There is no server for ServerFileSystem domain <*> 64
+Component State Change Component <*> is in the unavailable state ( HWID = <*> ) 64
+Fan speeds ( <*> **** <*> ) 64
+Fan speeds ( <*> ) 64
+psu failure ambient = <*> 64
+risBoot ( command <*> ) 64
+risBoot ( command <*> ) Error Timed out while waiting for SRM prompt <ABORT code completed> 64
+ServerFileSystem An ServerFileSystem domain panic has occurred on <*> 64
+ServerFileSystem ServerFileSystem domain <*> is full 64
+Targeting domains node <*> and nodes node <*> child of command <*> 64
+Targeting domains node <*> nodes node <*> 64
+Temperature ( <*> ) exceeds warning threshold 64
+wait ( command <*> ) 64
+Failed subcommands <*> 64
+halt ( command <*> ) 64
+Link error on broadcast tree Interconnect <*> 64
+NIFF node node <*> detected a failed network connection on network <*> via interface alt0 64
+NIFF node node <*> has detected an available network connection on network <*> via interface <*> 192
+

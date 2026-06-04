@@ -1,0 +1,9 @@
+{
+  "seed": "Connection request from old client aaalpha:bbalpha; will be dropped if server is in r-o mode",
+  "variants": [
+    "Connection request from old client beta1:gamma2; will be dropped if server is in r-o mode",
+    "Connection request from old client delta3:epsilon4; will be dropped if server is in r-o mode",
+    "Connection request from old client zeta5:eta6; will be dropped if server is in r-o mode",
+    "Connection request from old client theta7:iota8; will be dropped if server is in r-o mode"
+  ]
+}

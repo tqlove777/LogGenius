@@ -1,0 +1,9 @@
+{
+  "seed": "Remoting started; listening on addresses :[akka.tcp://aaalpha]",
+  "variants": [
+    "Remoting started; listening on addresses :[akka.tcp://bbbeta]",
+    "Remoting started; listening on addresses :[akka.tcp://ccgamma]",
+    "Remoting started; listening on addresses :[akka.tcp://dddelta]",
+    "Remoting started; listening on addresses :[akka.tcp://eeepsilon]"
+  ]
+}

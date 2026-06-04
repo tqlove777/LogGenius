@@ -1,0 +1,100 @@
+EventId,EventTemplate,Occurrences
+E1,(C) <*> Netfilter core team,64
+E2,(<*>) CMD (<*> <*>),128
+E3,(supports <*>),64
+E4,[ib_sm_sweep.c:<*>]: No topology change,64
+E5,[ib_sm_sweep.c:<*>]: No configuration change required,64
+E6,[ib_sm_sweep.c:<*>]: ********************** NEW SWEEP ********************,64
+E7,<*> (Release Date: <*> <*>),64
+E8,<*> (v001 DELL PE BKC <*> MSFT <*>) @ <*>,64
+E9,<*> <*> <*> <*> ak Exp $,64
+E10,"<*> AUX port at <*>,<*> irq <*>",64
+E11,"<*> KBD port at <*>,<*> irq <*>",64
+E12,<*>-ioctl (<*>) initialised: #<*>#@#<*>#,64
+E13,"<*>: from=<*>, size=<*>, class=<*>, nrcpts=<*>, msgid=<*>, relay=<*>@localhost",64
+E14,allocating divert_blk for <*>,64
+E15,"apic_id <*>, version <*>, address <*>, GSI <*>",64
+E16,Assuming <*> system bus speed for PIO modes; override with idebus=xx,64
+E17,Cannot open file <*> for writing (No such file or directory),64
+E18,<*>-<*> (Kernel Module GPG key),64
+E19,Changing permissions on special file <*>,64
+E20,colour VGA+ <*>,64
+E21,Compressed image found at block <*>,64
+E22,"connection from ""<*>""",64
+E23,Creating Topspin <*> entries:,64
+E24,data_thread() got not answer from any [<*>] datasource,64
+E25,Detected <*> MHz processor.,64
+E26,"Device: <*>, Temperature changed <*> Celsius to <*> Celsius since last report",64
+E27,DHCPACK on <*> to <*> via <*>,64
+E28,DHCPDISCOVER from <*> via <*>,128
+E29,DHCPOFFER on <*> to <*> via <*>,64
+E30,DHCPREQUEST for <*> (<*>) from <*> via <*>,128
+E31,Direct-Access ANSI SCSI revision: <*>,64
+E32,Disk quotas <*>,64
+E33,error: Bind to port <*> on <*> failed: Address already in use.,64
+E34,<*>: <*>: <*> Network Connection,64
+E35,eth0: <*>: NIC Link is Up <*> Mbps Full Duplex,64
+E36,fw version:[<*>] bios version:[<*>],64
+E37,Hash tables configured (established <*> bind <*>),64
+E38,HPET id: <*> base: <*>,64
+E39,INT_SRC_OVR (bus <*> bus_irq <*> global_irq <*> dfl dfl),64
+E40,INT_SRC_OVR (bus <*> bus_irq <*> global_irq <*> high level),64
+E41,Intel(R) Xeon(TM) CPU <*> stepping <*>,64
+E42,IOAPIC (id[<*>] address[<*>] gsi_base[<*>]),64
+E43,<*> used by override.,64
+E44,kernel time sync disabled <*>,64
+E45,kernel time sync enabled <*>,64
+E46,L2 cache: <*>,64
+E47,LAPIC (acpi_id[<*>] lapic_id[<*>] enabled),64
+E48,LAPIC_NMI (acpi_id[<*>] high edge lint[<*>]),64
+E49,Local APIC address <*>,64
+E50,"md driver <*> MAX_MD_DEVS=<*>, MD_SB_DISKS=<*>",64
+E51,MegaRAID Model: LD <*> RAID1 <*> Rev: <*>,64
+E52,Mounted <*> (<*> filesystem).,64
+E53,My unqualified host name (<*>) unknown; sleeping for retry,64
+E54,not allocating divert_blk for non-ethernet device <*>,64
+E55,Now running on #<*>#'s privileges.,64
+E56,PCI Hot Plug PCI Core version: <*>,64
+E57,"PCI interrupt <*> -> GSI <*> (level, low) -> IRQ <*>",64
+E58,PCI Interrupt Routing Table [<*>],64
+E59,PCI <*> Bridge [<*>] (<*>),64
+E60,PE/PV Model: <*> SCSI BP Rev: <*>,64
+E61,Physical Processor ID: <*>,64
+E62,probe new device <*>: bus <*>:slot <*>:func <*>,64
+E63,probe of <*> failed with error <*>,64
+E64,Probing PCI hardware (bus <*>),64
+E65,Processor [<*>] (supports C1),64
+E66,Processor ANSI SCSI revision: <*>,64
+E67,PS/<*> mouse device common for all mice,64
+E68,Reading included configuration file: <*> [file=<*>] [line=<*>],64
+E69,Received SNMP packet(s) from #<*>#,64
+E70,Registered protocol family <*>,64
+E71,removing <*>,64
+E72,"<*>=LABEL=/ initrd=<*> console=<*> console=<*>,<*> fastboot BOOT_IMAGE=<*>",64
+E73,"routing cache hash table of <*> buckets, <*>",64
+E74,RRD_update (<*>): illegal attempt to update using time <*> when last update time is <*> (minimum one second step),64
+E75,RSDP (<*> <*>) @ <*>,64
+E76,scanning scsi channel <*> [Phy <*>] for non-raid devices,64
+E77,scanning scsi channel <*> [virtual] for logical drives,64
+E78,Server listening on :: port <*>.,64
+E79,session closed for user <*>,64
+E80,session opened for user <*> by (uid=<*>),64
+E81,START: tftp pid=<*> from=<*>,64
+E82,Started working: <*> available service,64
+E83,Subsystem revision <*>,64
+E84,"synchronized to <*>, stratum <*>",64
+E85,syslog-ng version <*> starting,64
+E86,time reset +<*> s,64
+E87,"Trace cache: <*> uops, L1 D cache: <*>",64
+E88,Transparent bridge - <*>,64
+E89,unable to qualify my own domain name (<*>) -- using short name,64
+E90,Unknown cmd fd(<*>) cmd(<*>){<*>} arg(<*>) on <*>,64
+E91,"User #<*>#, coming from #<*>#, authenticated.",64
+E92,Using <*> MHz HPET timer.,64
+E93,Using configuration type <*>,64
+E94,Using MMCONFIG at <*>,64
+E95,xinetd Version <*> started with libwrap loadavg options compiled in.,128
+E96,<*>:USB HID core driver,64
+E97,Version <*> Starting,64
+E98,Warning: we failed to resolve data source name <*>,64
+E99,Warning: we failed to resolve trusted host name <*>,64

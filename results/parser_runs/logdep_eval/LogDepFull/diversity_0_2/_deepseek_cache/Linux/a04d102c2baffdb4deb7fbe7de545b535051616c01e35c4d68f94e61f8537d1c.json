@@ -1,0 +1,9 @@
+{
+  "seed": "BIOS-e820: aaalpha - bbalpha (reserved)",
+  "variants": [
+    "BIOS-e820: 0x100000 - 0x200000 (reserved)",
+    "BIOS-e820: 0xF0000 - 0x100000 (reserved)",
+    "BIOS-e820: 0x7FE00000 - 0x80000000 (reserved)",
+    "BIOS-e820: 0x9FC00000 - 0xA0000000 (reserved)"
+  ]
+}

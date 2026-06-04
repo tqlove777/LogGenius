@@ -1,0 +1,9 @@
+{
+  "seed": "PAM service(sshd) ignoring max retries; aaalpha > bbalpha",
+  "variants": [
+    "PAM service(sshd) ignoring max retries; cccbeta > ddbeta",
+    "PAM service(sshd) ignoring max retries; eegamma > ffgamma",
+    "PAM service(sshd) ignoring max retries; hhdelta > iidelta",
+    "PAM service(sshd) ignoring max retries; jjepsilon > kkepsilon"
+  ]
+}

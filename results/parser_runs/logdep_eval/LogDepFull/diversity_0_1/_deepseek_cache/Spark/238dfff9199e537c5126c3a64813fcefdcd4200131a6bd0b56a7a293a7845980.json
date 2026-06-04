@@ -1,0 +1,9 @@
+{
+  "seed": "Finished task aaalpha in stage bbalpha (TID ccalpha). ddalpha bytes result sent to driver",
+  "variants": [
+    "Finished task a1b2c3 in stage stage_x1 (TID 78901). 2048 bytes result sent to driver",
+    "Finished task task_xyz in stage stage_42 (TID tid_9876). 40960 bytes result sent to driver",
+    "Finished task node_7f in stage final_stage (TID 123abc). 1024 bytes result sent to driver",
+    "Finished task job_001 in stage stage_99 (TID 55aa). 512000 bytes result sent to driver"
+  ]
+}

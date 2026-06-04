@@ -1,0 +1,7 @@
+﻿jk2 init () Found child <*> in scoreboard slot <*> 64
+workerEnv init () ok <*> 64
+mod jk child workerEnv in error state <*> 64
+client <*> Directory index forbidden by rule <*> 64
+jk2 init () Can t find child <*> in scoreboard 64
+mod jk child init <*> 64
+

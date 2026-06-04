@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] Took bbalpha seconds to deallocate network for instance.",
+  "variants": [
+    "[instance: aabb01] Took 5.2 seconds to deallocate network for instance.",
+    "[instance: instance-xyz] Took 1.8 seconds to deallocate network for instance.",
+    "[instance: vm-42] Took 0.7 seconds to deallocate network for instance.",
+    "[instance: node-9f3a] Took 12.4 seconds to deallocate network for instance."
+  ]
+}

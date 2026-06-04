@@ -1,0 +1,9 @@
+{
+  "seed": "apic_id aaalpha, version bbalpha, address ccalpha, GSI ddalpha",
+  "variants": [
+    "apic_id a1beta, version b2beta, address c3beta, GSI d4beta",
+    "apic_id xyz_01, version ver_3.2, address 10.0.0.1, GSI gsi_99",
+    "apic_id node_7f, version release_1.4, address 192.168.1.100, GSI key_alpha",
+    "apic_id qwerty, version 2.1.0, address host-abc, GSI token_xyz"
+  ]
+}

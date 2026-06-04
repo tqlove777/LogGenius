@@ -1,0 +1,9 @@
+{
+  "seed": "Connecting to driver: spark://aaalpha",
+  "variants": [
+    "Connecting to driver: spark://bbbbeta",
+    "Connecting to driver: spark://gammag",
+    "Connecting to driver: spark://deltadelta",
+    "Connecting to driver: spark://epsilon"
+  ]
+}

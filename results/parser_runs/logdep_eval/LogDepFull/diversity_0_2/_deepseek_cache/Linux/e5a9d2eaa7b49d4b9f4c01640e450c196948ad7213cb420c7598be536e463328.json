@@ -1,0 +1,9 @@
+{
+  "seed": "Console: colour VGA+ aaalpha",
+  "variants": [
+    "Console: colour VGA+ bravobravo",
+    "Console: colour VGA+ gammagamma",
+    "Console: colour VGA+ deltadelta",
+    "Console: colour VGA+ epsilonepsilon"
+  ]
+}

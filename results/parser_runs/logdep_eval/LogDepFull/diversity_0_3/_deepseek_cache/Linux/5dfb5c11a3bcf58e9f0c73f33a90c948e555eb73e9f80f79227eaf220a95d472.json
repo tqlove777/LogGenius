@@ -1,0 +1,9 @@
+{
+  "seed": "CPU: L2 cache: aaalpha",
+  "variants": [
+    "CPU: L2 cache: betabeta",
+    "CPU: L2 cache: gammagamma",
+    "CPU: L2 cache: deltadelta",
+    "CPU: L2 cache: epsilonepsilon"
+  ]
+}

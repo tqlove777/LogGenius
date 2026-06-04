@@ -1,0 +1,9 @@
+{
+  "seed": "clusterAddMember (command aaalpha)",
+  "variants": [
+    "clusterAddMember (command bbbeta)",
+    "clusterAddMember (command gammag)",
+    "clusterAddMember (command delta1)",
+    "clusterAddMember (command epsilon_2)"
+  ]
+}

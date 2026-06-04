@@ -1,0 +1,9 @@
+{
+  "seed": "error: Bind to port aaalpha on bbalpha failed: Address already in use.",
+  "variants": [
+    "error: Bind to port 8080 on server1 failed: Address already in use.",
+    "error: Bind to port 443 on webhost2 failed: Address already in use.",
+    "error: Bind to port 3000 on appnode3 failed: Address already in use.",
+    "error: Bind to port 9090 on gateway4 failed: Address already in use."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha: from=bbalpha, size=ccalpha, class=ddalpha, nrcpts=eealpha, msgid=ffalpha, relay=#ggalpha#@localhost",
+  "variants": [
+    "aaalpha: from=bbeta, size=ccbeta, class=ddbeta, nrcpts=eebeta, msgid=ffbeta, relay=#ggbeta#@localhost",
+    "aaalpha: from=bbgamma, size=ccgamma, class=ddgamma, nrcpts=eegamma, msgid=ffgamma, relay=#gggamma#@localhost",
+    "aaalpha: from=bbdelta, size=ccdelta, class=dddelta, nrcpts=eedelta, msgid=ffdelta, relay=#ggdelta#@localhost",
+    "aaalpha: from=bbepsilon, size=ccepsilon, class=ddepsilon, nrcpts=eeepsilon, msgid=ffepsilon, relay=#ggepsilon#@localhost"
+  ]
+}

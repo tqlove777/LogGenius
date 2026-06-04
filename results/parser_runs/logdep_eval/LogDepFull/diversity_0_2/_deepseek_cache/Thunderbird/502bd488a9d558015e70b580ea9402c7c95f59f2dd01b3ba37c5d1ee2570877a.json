@@ -1,0 +1,9 @@
+{
+  "seed": "DHCPDISCOVER from aaalpha via eth1",
+  "variants": [
+    "DHCPDISCOVER from betabeta via eth1",
+    "DHCPDISCOVER from gammagamma via eth2",
+    "DHCPDISCOVER from deltadelta via eth0",
+    "DHCPDISCOVER from epsilonepsilon via eth3"
+  ]
+}

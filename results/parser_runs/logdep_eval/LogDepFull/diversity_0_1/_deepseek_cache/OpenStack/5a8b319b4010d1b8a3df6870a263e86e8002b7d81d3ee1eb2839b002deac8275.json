@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] During sync_power_state the instance has a pending task (spawning). Skip.",
+  "variants": [
+    "[instance: bbbeta] During sync_power_state the instance has a pending task (migrating). Skip.",
+    "[instance: ccgamma] During sync_power_state the instance has a pending task (resizing). Skip.",
+    "[instance: dddelta] During sync_power_state the instance has a pending task (rebooting). Skip.",
+    "[instance: eeepsilon] During sync_power_state the instance has a pending task (pausing). Skip."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "flingToHeight: vel=aaalpha, expand=bbalpha, target=ccalpha, collapseSpeedUpFactor=ddalpha, expandBecauseOfFalsing=eealpha",
+  "variants": [
+    "flingToHeight: vel=aa1, expand=bb2, target=cc3, collapseSpeedUpFactor=dd4, expandBecauseOfFalsing=ee5",
+    "flingToHeight: vel=xyz, expand=abc, target=def, collapseSpeedUpFactor=ghi, expandBecauseOfFalsing=jkl",
+    "flingToHeight: vel=1.5, expand=0.8, target=2.0, collapseSpeedUpFactor=3.2, expandBecauseOfFalsing=true",
+    "flingToHeight: vel=alpha01, expand=beta02, target=gamma03, collapseSpeedUpFactor=delta04, expandBecauseOfFalsing=epsilon05"
+  ]
+}

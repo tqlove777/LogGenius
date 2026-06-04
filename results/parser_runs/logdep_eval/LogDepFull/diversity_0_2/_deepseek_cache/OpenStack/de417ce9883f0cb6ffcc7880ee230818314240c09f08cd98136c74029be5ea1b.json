@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] memory limit: bbalpha MB, free: ccalpha MB",
+  "variants": [
+    "[instance: aabeta] memory limit: bbbeta MB, free: ccbetha MB",
+    "[instance: aagamma] memory limit: bbgamma MB, free: ccgamma MB",
+    "[instance: aadelta] memory limit: bbdelta MB, free: ccdelta MB",
+    "[instance: aaepsilon] memory limit: bbepsilon MB, free: ccepsilon MB"
+  ]
+}

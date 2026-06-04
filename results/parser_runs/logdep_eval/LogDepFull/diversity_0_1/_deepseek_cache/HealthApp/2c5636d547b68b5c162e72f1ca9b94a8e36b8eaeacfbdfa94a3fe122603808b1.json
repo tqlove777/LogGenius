@@ -1,0 +1,9 @@
+{
+  "seed": "getDiffTotalSteps= aaalpha##bbalpha",
+  "variants": [
+    "getDiffTotalSteps= betabeta##gammagamma",
+    "getDiffTotalSteps= deltaone##epsilontwo",
+    "getDiffTotalSteps= zetaalpha##etabeta",
+    "getDiffTotalSteps= thetaone##iotatwo"
+  ]
+}

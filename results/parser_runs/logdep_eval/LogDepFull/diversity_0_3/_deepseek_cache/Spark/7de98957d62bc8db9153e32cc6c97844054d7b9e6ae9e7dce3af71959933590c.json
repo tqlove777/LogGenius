@@ -1,0 +1,9 @@
+{
+  "seed": "Reading broadcast variable aaalpha took bbalpha ms",
+  "variants": [
+    "Reading broadcast variable bbbeta took 120 ms",
+    "Reading broadcast variable gamma took 45 ms",
+    "Reading broadcast variable delta1 took 300 ms",
+    "Reading broadcast variable epsilon_2 took 75 ms"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seed": "initUserPrivacy the userPrivacy is aaalpha",
+  "variants": [
+    "initUserPrivacy the userPrivacy is betabeta",
+    "initUserPrivacy the userPrivacy is gammagamma",
+    "initUserPrivacy the userPrivacy is deltadelta",
+    "initUserPrivacy the userPrivacy is epsilonepsilon"
+  ]
+}

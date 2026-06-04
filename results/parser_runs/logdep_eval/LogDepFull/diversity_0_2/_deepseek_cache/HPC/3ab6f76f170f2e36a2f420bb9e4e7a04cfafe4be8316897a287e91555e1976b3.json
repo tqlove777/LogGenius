@@ -1,0 +1,9 @@
+{
+  "seed": "halt (command aaalpha)",
+  "variants": [
+    "halt (command betabeta)",
+    "halt (command gammagamma)",
+    "halt (command delta123)",
+    "halt (command epsilon_42)"
+  ]
+}

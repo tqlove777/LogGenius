@@ -1,0 +1,9 @@
+{
+  "seed": "[instance: aaalpha] vcpu limit not specified, defaulting to unlimited",
+  "variants": [
+    "[instance: bbbrho] vcpu limit not specified, defaulting to unlimited",
+    "[instance: gammag] vcpu limit not specified, defaulting to unlimited",
+    "[instance: deltad] vcpu limit not specified, defaulting to unlimited",
+    "[instance: epsilone] vcpu limit not specified, defaulting to unlimited"
+  ]
+}

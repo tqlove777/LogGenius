@@ -1,0 +1,34 @@
+EventId,EventTemplate,Occurrences
+E1,******* GOODBYE <*> ********,64
+E2,Accepted socket connection from <*>,64
+E3,autopurge.purgeInterval set to <*>,64
+E4,autopurge.snapRetainCount set to <*>,64
+E5,Cannot open channel to <*> at election address <*>,64
+E6,Client attempting to establish new session at <*>,64
+E7,Client attempting to renew session <*> at <*>,64
+E8,Closed socket connection for client <*> (no session established for client),64
+E9,Closed socket connection for client <*> which had sessionid <*>,64
+E10,"Connection broken for id <*>, my id = <*>, error =",64
+E11,Connection request from old client <*>; will be dropped if server is in r-o mode,64
+E12,Established session <*> with negotiated timeout <*> for client <*>,64
+E13,Exception causing close of session <*> due to <*>: <*>,64
+E14,"Expiring session <*>, timeout of <*> exceeded",64
+E15,First is <*>,64
+E16,Follower sid: <*> : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@<*>,64
+E17,FOLLOWING - LEADER ELECTION TOOK - <*>,64
+E18,Got user-level KeeperException when processing sessionid:<*> type:<*> cxid:<*> zxid:<*> txntype:<*> reqpath:<*> Error Path:<*> Error:KeeperErrorCode = <*> for <*>,64
+E19,Have quorum of supporters; starting up and setting last processed zxid: <*>,64
+E20,"Have smaller server identifier, so dropping the connection: (<*>, <*>)",64
+E21,maxSessionTimeout set to <*>,64
+E22,minSessionTimeout set to <*>,64
+E23,My election bind port: <*>,64
+E24,"New election. My id = <*>, proposed zxid=<*>",64
+E25,Notification time out: <*>,64
+E26,"Notification: <*> (<*>), <*> (<*>), <*> (<*>), <*> (<*>), <*> (<*>), <*> (<*>), <*> (my state)",384
+E27,Processed session termination for sessionid: <*>,64
+E28,Reading snapshot <*>,64
+E29,Received connection request <*>,64
+E30,Revalidating client: <*>,64
+E31,Server environment:<*>,64
+E32,Snapshotting: <*> to <*>,64
+E33,tickTime set to <*>,64

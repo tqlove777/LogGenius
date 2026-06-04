@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Received signal aaalpha, code=bbalpha, errno=ccalpha, address=ddalpha",
+  "variants": [
+    "ciod: Received signal xyz123, code=abc456, errno=def789, address=ghi012",
+    "ciod: Received signal mnopqr, code=stuvwx, errno=yzabcd, address=efghij",
+    "ciod: Received signal 987654, code=321fed, errno=654cba, address=987zyx",
+    "ciod: Received signal signal_1, code=code_2, errno=errno_3, address=addr_4"
+  ]
+}

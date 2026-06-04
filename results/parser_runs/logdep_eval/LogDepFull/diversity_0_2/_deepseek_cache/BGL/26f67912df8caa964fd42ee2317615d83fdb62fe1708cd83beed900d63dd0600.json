@@ -1,0 +1,9 @@
+{
+  "seed": "ciod: Error loading aaalpha: program image too big, bbalpha > ccalpha",
+  "variants": [
+    "ciod: Error loading gamma: program image too big, delta > epsilon",
+    "ciod: Error loading zeta: program image too big, eta > theta",
+    "ciod: Error loading iota: program image too big, kappa > lambda",
+    "ciod: Error loading mu: program image too big, nu > xi"
+  ]
+}

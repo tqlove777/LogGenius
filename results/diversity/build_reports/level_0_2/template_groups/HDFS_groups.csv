@@ -1,0 +1,15 @@
+﻿dataset,target_score,activation_ratio,event_id,active,line_budget,target_entropy_per_active_slot,achieved_entropy_per_active_slot,value_counts,placeholder_count,template
+HDFS,0.2,0.2,E1,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,<*>:<*> Served block <*> to <*>
+HDFS,0.2,0.2,E2,1,64,0.277344,0.27656615188344,41 6 6 6 5,5,<*>:<*> Starting thread to transfer block <*> to <*>:<*>
+HDFS,0.2,0.2,E3,1,64,0.277344,0.27656615188344,41 6 6 6 5,4,<*>:<*>:Got exception while serving <*> to <*>:
+HDFS,0.2,0.2,E4,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,BLOCK* ask <*>:<*> to delete <*>
+HDFS,0.2,0.2,E5,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,BLOCK* ask <*>:<*> to replicate <*> to datanode(s) <*>:<*>
+HDFS,0.2,0.2,E6,0,64,0.277344,0.27656615188344,41 6 6 6 5,4,BLOCK* NameSystem.addStoredBlock: blockMap updated: <*>:<*> is added to <*> size <*>
+HDFS,0.2,0.2,E7,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,BLOCK* NameSystem.allocateBlock: <*> <*>
+HDFS,0.2,0.2,E8,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,BLOCK* NameSystem.delete: <*> is added to invalidSet of <*>:<*>
+HDFS,0.2,0.2,E9,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,Deleting block <*> file <*>
+HDFS,0.2,0.2,E10,0,64,0.277344,0.27656615188344,41 6 6 6 5,2,PacketResponder <*> for block <*> terminating
+HDFS,0.2,0.2,E11,0,64,0.277344,0.27656615188344,41 6 6 6 5,3,Received block <*> of size <*> from <*>
+HDFS,0.2,0.2,E12,0,64,0.277344,0.27656615188344,41 6 6 6 5,6,Received block <*> src: <*>:<*> dest: <*>:<*> of size <*>
+HDFS,0.2,0.2,E13,0,64,0.277344,0.27656615188344,41 6 6 6 5,5,Receiving block <*> src: <*>:<*> dest: <*>:<*>
+HDFS,0.2,0.2,E14,0,64,0.277344,0.27656615188344,41 6 6 6 5,1,Verification succeeded for <*>

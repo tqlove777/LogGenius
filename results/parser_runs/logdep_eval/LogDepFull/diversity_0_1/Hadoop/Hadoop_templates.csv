@@ -1,0 +1,77 @@
+<*> failures on node MININT <*> 64
+Added <*> to list of failed maps 64
+Adding <*> tokens and <*> secret keys for NM use for launching container 64
+Adding job token for <*> to jobTokenSecretManager 64
+adding path spec <*> 64
+Address change detected Old <*> New <*> 64
+All maps assigned Ramping up all remaining reduces <*> 64
+Assigned container <*> to <*> 64
+ATTEMPT START <*> 64
+Auth successful for <*> ( auth SIMPLE ) 64
+blacklistDisablePercent is <*> 64
+Connecting to ResourceManager at <*> 64
+Container complete event for unknown container id <*> 64
+Created MRAppMaster for application <*> 64
+Default file system hdfs <*> 64
+DefaultSpeculator addSpeculativeAttempt we are speculating <*> 64
+DFSOutputStream ResponseProcessor exception for block BP <*> 64
+Diagnostics report from <*> Container killed by the ApplicationMaster 64
+Done acknowledgement from <*> 64
+Error Recovery for block BP <*> in pipeline <*> bad datanode <*> 64
+Error writing History Event <*> 64
+Event Writer setup for JobId <*> File hdfs <*> 64
+Extract jar file <*> to <*> 64
+Failed to renew lease for <*> for <*> seconds Will retry shortly 64
+getResources () for <*> ask = <*> release = <*> newContainers = <*> finishedContainers = <*> resourcelimit = <memory <*> vCores <*> knownNMs = <*> 64
+Got allocated containers <*> 64
+Input size for job <*> = <*> Number of splits = <*> 64
+Instantiated MRClientService at MININT <*> 64
+IPC Server listener on <*> starting 64
+Jetty bound to port <*> 64
+<*> 192
+<*> Transitioned from INITED to SETUP 64
+<*> Transitioned from NEW to INITED 64
+<*> Transitioned from SETUP to RUNNING 64
+JOB CREATE <*> 64
+JVM with ID <*> asked for a task 64
+JVM with ID <*> given task <*> 64
+KILLING <*> 64
+Kind YARN AM RM TOKEN Service Ident ( appAttemptId application id id <*> cluster timestamp <*> attemptId <*> keyId <*> ) 64
+Launching <*> 64
+Logging to <*> ( <*> ) via <*> 64
+<*> <memory <*> vCores <*> 128
+maxContainerCapability <memory <*> vCores <*> 64
+maxTaskFailuresPerNode is <*> 64
+MRAppMaster launching normal non uberized multi container job <*> 64
+Not uberizing <*> because not enabled too many maps too much input 64
+Num completed Tasks <*> 64
+Number of reduces for job <*> = <*> 64
+Opening proxy <*> 64
+OutputCommitter set in config <*> 64
+Processing the event EventType <*> for container <*> taskAttempt <*> 64
+Progress of TaskAttempt <*> is <*> 64
+Recalculating schedule headroom = <memory <*> vCores <*> 64
+Received completed container <*> 64
+Reduce slow start threshold not met completedMapsForReduceSlowstart <*> 64
+Registering class <*> for class <*> 64
+Resolved <*> to <*> 64
+Retrying connect to server <*> Already tried <*> time ( s ) retry policy is RetryUpToMaximumCountWithFixedSleep ( maxRetries = <*> sleepTime = <*> MILLISECONDS ) 64
+Scheduled snapshot period at <*> second ( s ) 64
+Scheduling a redundant attempt for task <*> 64
+Shuffle port returned by ContainerManager for <*> 64
+Size of containertokens dob is <*> 64
+Slow ReadProcessor read fields took <*> ( threshold = <*> ) ack seqno <*> status SUCCESS status ERROR downstreamAckTimeNanos <*> targets <*> 64
+Started HttpServer2 SelectChannelConnectorWithSafeStartup <*> 64
+Starting Socket Reader <*> for port <*> 64
+Task cleanup failed for attempt <*> 64
+Task succeeded with attempt <*> 64
+TaskAttempt <*> using containerId <*> on NM <*> 64
+Thread Thread eventHandlingThread <*> main threw an Exception 64
+Upper limit on the thread pool size is <*> 64
+We launched <*> speculations Sleeping <*> milliseconds 64
+Web app <*> started at <*> 64
+The job <*> file on the remote FS is <*> 128
+<*> Task Transitioned from <*> to <*> 128
+<*> TaskAttempt Transitioned from <*> 448
+<*> TaskAttempt Transitioned from SUCCESS CONTAINER CLEANUP to SUCCEEDED 64
+<*> Task Transitioned from RUNNING to SUCCEEDED 64

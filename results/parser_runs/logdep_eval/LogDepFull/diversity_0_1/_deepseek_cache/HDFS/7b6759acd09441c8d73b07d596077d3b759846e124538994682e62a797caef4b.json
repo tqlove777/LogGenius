@@ -1,0 +1,9 @@
+{
+  "seed": "BLOCK* ask aaalpha:bbalpha to replicate ccalpha to datanode(s) ddalpha:eealpha",
+  "variants": [
+    "BLOCK* ask bbli:bbli to replicate ccli to datanode(s) ddli:eeli",
+    "BLOCK* ask aabeta:bbbeta to replicate ccbeta to datanode(s) ddbeta:eebeta",
+    "BLOCK* ask aagamma:bbgamma to replicate ccgamma to datanode(s) ddgamma:eegamma",
+    "BLOCK* ask aadelta:bbdelta to replicate ccdelta to datanode(s) dddelta:eedelta"
+  ]
+}

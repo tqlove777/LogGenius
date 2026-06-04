@@ -1,0 +1,2000 @@
+03-17 16:13:46.765  2227  2794 V KeyguardUpdateMonitor: *** register callback for com.android.systemui.statusbar.policy.KeyguardMonitor@712d093
+03-17 16:13:46.765  2227  2794 V KeyguardUpdateMonitor: *** register callback for @656n079
+03-17 16:13:46.765  2227  2794 V KeyguardUpdateMonitor: *** register callback for @150n664
+03-17 16:13:38.819  1702  8671 D PowerManagerService: acquire lock=233570404, flags=0x1, tag="View Lock", name=com.android.systemui, ws=null, uid=10037, pid=2227
+03-17 16:13:40.142  1702  2618 D PowerManagerService: acquire lock=166121161, flags=0x1, tag="RILJ_ACK_WL", name=com.android.phone, ws=null, uid=1001, pid=2626
+03-17 16:13:45.382  1702  3697 D PowerManagerService: acquire lock=189667585, flags=0x1, tag="*launch*", name=android, ws=WorkSource{10113}, uid=1000, pid=1702
+03-17 16:13:38.811  1702  2395 D WindowManager: printFreezingDisplayLogsopening app wtoken = AppWindowToken{9f4ef63 token=Token{a64f992 ActivityRecord{de9231d u0 com.tencent.qt.qtl/.activity.info.NewsDetailXmlActivity t761}}}, allDrawn= false, startingDisplayed =  false, startingMoved =  false, isRelaunching =  false
+03-17 16:13:38.811  1702  2395 D WindowManager: printFreezingDisplayLogsopening app wtoken = AppWindowToken{1i2lu37 token=Token{s82t526 ActivityRecord{tb5921r u0 /. t761}}}, allDrawn= fxyag, startingDisplayed =  dsxff, startingMoved =  oypkr, isRelaunching =  jjoim
+03-17 16:13:38.811  1702  2395 D WindowManager: printFreezingDisplayLogsopening app wtoken = AppWindowToken{7a0ef48 token=Token{z85o763 ActivityRecord{xw6304u u0 /. t761}}}, allDrawn= ejpso, startingDisplayed =  izbnn, startingMoved =  lborq, isRelaunching =  rlzif
+03-17 16:15:19.992  1702  2644 I ActivityManager: Process com.tencent.mobileqq:qzone (pid 12236) has died
+03-17 16:15:19.992  1702  2644 I ActivityManager: Process :qzone (pid 44450) has died
+03-17 16:15:19.992  1702  2644 I ActivityManager: Process :qzone (pid 10440) has died
+03-17 16:13:45.362  2227  2318 V AudioManager: querySoundEffectsEnabled...
+03-17 16:13:45.362  2227  2318 V AudioManager: querySoundEffectsEnabled...
+03-17 16:13:45.362  2227  2318 V AudioManager: querySoundEffectsEnabled...
+03-17 16:13:38.820  1702  8671 D PowerManagerService: ready=true,policy=3,wakefulness=1,wksummary=0x23,uasummary=0x1,bootcompleted=true,boostinprogress=false,waitmodeenable=false,mode=false,manual=38,auto=-1,adj=0.0userId=0
+03-17 16:13:39.011  1702  2639 D PowerManagerService: ready=true,policy=3,wakefulness=1,wksummary=0x1,uasummary=0x1,bootcompleted=true,boostinprogress=false,waitmodeenable=false,mode=false,manual=38,auto=-1,adj=0.0userId=0
+03-17 16:13:41.481  1702 27357 D PowerManagerService: ready=true,policy=3,wakefulness=1,wksummary=0x0,uasummary=0x1,bootcompleted=true,boostinprogress=false,waitmodeenable=false,mode=false,manual=38,auto=-1,adj=0.0userId=0
+03-17 16:14:00.049  2227  2227 D KeyguardUpdateMonitor: received broadcast android.intent.action.TIME_TICK
+03-17 16:16:02.897  2227  2227 D KeyguardUpdateMonitor: received broadcast android.intent.action.BATTERY_CHANGED
+03-17 16:16:02.897  2227  2227 D KeyguardUpdateMonitor: received broadcast 
+03-17 16:14:00.003  1702  1702 V AlarmManager: Received TIME_TICK alarm; rescheduling
+03-17 16:14:00.003  1702  1702 V AlarmManager: Received TIME_TICK alarm; rescheduling
+03-17 16:14:00.003  1702  1702 V AlarmManager: Received TIME_TICK alarm; rescheduling
+03-17 16:16:02.899  2227  2227 V KeyguardUpdateMonitor: RefreshBatteryInfo isBatteryLow: 23
+03-17 16:16:02.899  2227  2227 V KeyguardUpdateMonitor: RefreshBatteryInfo isBatteryLow: 71
+03-17 16:16:02.899  2227  2227 V KeyguardUpdateMonitor: RefreshBatteryInfo isBatteryLow: 03
+03-17 16:13:46.765  2227  2794 W KeyguardUpdateMonitor: registerCallback not in UI.
+03-17 16:13:46.765  2227  2794 W KeyguardUpdateMonitor: registerCallback not in UI.
+03-17 16:13:46.765  2227  2794 W KeyguardUpdateMonitor: registerCallback not in UI.
+03-17 16:13:38.905  1702 10454 D PowerManagerService: release:lock=233570404, flg=0x0, tag="View Lock", name=com.android.systemui", ws=null, uid=10037, pid=2227
+03-17 16:13:38.936  1702 14638 D PowerManagerService: release:lock=189667585, flg=0x0, tag="*launch*", name=android", ws=WorkSource{10113}, uid=1000, pid=1702
+03-17 16:13:39.010  1702  2639 D PowerManagerService: release:lock=62617001, flg=0x0, tag="WindowManager", name=android", ws=WorkSource{10113}, uid=1000, pid=1702
+03-17 16:13:41.481  1702 27357 D PowerManagerService: Releasing suspend blocker "PowerManagerService.WakeLocks".
+03-17 16:13:41.481  1702 27357 D PowerManagerService: Releasing suspend blocker "PowerManagerService.WakeLocks".
+03-17 16:13:41.481  1702 27357 D PowerManagerService: Releasing suspend blocker "PowerManagerService.WakeLocks".
+03-17 16:13:45.382  1702  3697 D PowerManagerService: Acquiring suspend blocker "PowerManagerService.WakeLocks".
+03-17 16:13:45.382  1702  3697 D PowerManagerService: Acquiring suspend blocker "PowerManagerService.WakeLocks".
+03-17 16:13:45.382  1702  3697 D PowerManagerService: Acquiring suspend blocker "PowerManagerService.WakeLocks".
+03-17 16:13:39.095  1702  8671 I AlarmManager: remove(PendingIntent{19abed0: PendingIntentRecord{a485420 com.tencent.qt.qtl broadcastIntent}}) changed bounds; rebatching
+03-17 16:15:00.967  1702  3137 I AlarmManager: remove(PendingIntent{e4e2534: PendingIntentRecord{e204f60 com.android.phone broadcastIntent}}) changed bounds; rebatching
+03-17 16:13:39.095  1702  8671 I AlarmManager: remove(PendingIntent{48npbl9: PendingIntentRecord{w666034  broadcastIntent}}) changed bounds; rebatching
+03-17 16:13:47.402  2227  2227 I PhoneStatusBar: removeNotification:0|com.tencent.mobileqq|121|null|10111
+03-17 16:13:47.402  2227  2227 I PhoneStatusBar: removeNotification:3||866|oqet|60891
+03-17 16:13:47.402  2227  2227 I PhoneStatusBar: removeNotification:5||351|oeqv|16743
+03-17 16:13:47.496  2227  2227 I PhoneStatusBar: removeNotificationChildren
+03-17 16:13:47.496  2227  2227 I PhoneStatusBar: removeNotificationChildren
+03-17 16:13:47.496  2227  2227 I PhoneStatusBar: removeNotificationChildren
+03-17 16:13:45.358  2227  2227 I PhoneStatusBar: resumeSuspendedAutohide
+03-17 16:13:45.358  2227  2227 I PhoneStatusBar: resumeSuspendedAutohide
+03-17 16:13:45.358  2227  2227 I PhoneStatusBar: resumeSuspendedAutohide
+03-17 16:13:39.207  1702  1815 I WindowManager: rotationForOrientationLw(orient=1, last=0); user=0 USER_ROTATION_LOCKED
+03-17 16:15:37.011  1702  8303 I WindowManager: rotationForOrientationLw(orient=-1, last=0); user=0 USER_ROTATION_LOCKED
+03-17 16:13:39.207  1702  1815 I WindowManager: rotationForOrientationLw(orient=7, last=3); user=3 USER_ROTATION_LOCKED
+03-17 16:13:46.148  2227  2227 I PanelView: schedulePeek
+03-17 16:13:46.148  2227  2227 I PanelView: schedulePeek
+03-17 16:13:46.148  2227  2227 I PanelView: schedulePeek
+03-17 16:14:00.004  1702  1702 I AlarmManager: scheduleTimeTickEvent triggerAtTime = 509202333
+03-17 16:15:00.006  1702  1702 I AlarmManager: scheduleTimeTickEvent triggerAtTime = 509262332
+03-17 16:16:00.005  1702  1702 I AlarmManager: scheduleTimeTickEvent triggerAtTime = 509322332
+03-17 16:15:19.993  1702  2644 W ActivityManager: Scheduling restart of crashed service com.tencent.mobileqq/cooperation.qzone.remote.logic.QzoneWebPluginProxyService in 1000ms
+03-17 16:15:19.993  1702  2644 W ActivityManager: Scheduling restart of crashed service yvt.wfkmfsm.wqnvbbzd/lirxnmsnfmi.kjgxj.kmffsx.shllv.QkmvgScgXiryuvCmsgvDakkerc in 7215io
+03-17 16:15:19.993  1702  2644 W ActivityManager: Scheduling restart of crashed service goh.ydslalo.kbatptro/xttbpyhbilo.qtwwf.vljdff.ocmwf.ClxxeBbwYkhjqePcripNyoejlh in 1531wj
+03-17 16:13:39.070  1702  1815 I WindowManager: Screen frozen for +1s0ms due to Window{ca98d5 u0 com.tencent.qt.qtl/com.tencent.qt.qtl.activity.info.NewsDetailXmlActivity}
+03-17 16:13:39.070  1702  1815 I WindowManager: Screen frozen for +5y8he due to Window{kn05j3 u0 yiu.iryfknc.dr.nbh/rsr.bxbdldl.qv.vhr.dosihxqf.ziso.QkhiPveflsYolWfwefueo}
+03-17 16:13:39.070  1702  1815 I WindowManager: Screen frozen for +4a1ri due to Window{wv73d4 u0 ldz.kzkbkwz.uy.cop/oxn.lonepne.hk.djm.vuupruhf.pjyv.CiuyVmcgwuPxoLdmfquvr}
+03-17 16:14:27.045  1702  2096 I AlarmManager: sending alarm Alarm{19069ff type 3 when 509169377 PendingIntent{50303cc: PendingIntentRecord{e204f60 com.android.phone broadcastIntent}}},repeatInterval = 0,listenerTag =null
+03-17 16:16:05.512  1702  2096 I AlarmManager: sending alarm Alarm{2741459 type 3 when 509267844 PendingIntent{f75f81e: PendingIntentRecord{e204f60 com.android.phone broadcastIntent}}},repeatInterval = 0,listenerTag =null
+03-17 16:16:05.512  1702  2096 I AlarmManager: sending alarm Alarm{5526642 type 0 when 743203784 PendingIntent{e50o20i: PendingIntentRecord{j365k17  broadcastIntent}}},repeatInterval = 7,listenerTag =crtp
+03-17 16:16:02.897  2227  2227 W KeyguardUpdateMonitor: ACTION_BATTERY_CHANGED AMP: 0; Volt: 0
+03-17 16:16:02.897  2227  2227 W KeyguardUpdateMonitor: ACTION_BATTERY_CHANGED AMP: 6; Volt: 6
+03-17 16:16:02.897  2227  2227 W KeyguardUpdateMonitor: ACTION_BATTERY_CHANGED AMP: 5; Volt: 5
+03-17 16:14:00.001  1702  2096 I AlarmManager: sending alarm Alarm{aa90550 type 3 when 509142332 PendingIntent{1749923: PendingIntentRecord{9600e20 android broadcastIntent}}},repeatInterval = 0,listenerTag =time_tick
+03-17 16:15:00.001  1702  2096 I AlarmManager: sending alarm Alarm{c1705d3 type 3 when 509202333 PendingIntent{1749923: PendingIntentRecord{9600e20 android broadcastIntent}}},repeatInterval = 0,listenerTag =time_tick
+03-17 16:16:00.001  1702  2096 I AlarmManager: sending alarm Alarm{d764221 type 3 when 509262332 PendingIntent{1749923: PendingIntentRecord{9600e20 android broadcastIntent}}},repeatInterval = 0,listenerTag =time_tick
+03-17 16:13:46.654  1702 10454 W ActivityManager: Sending non-protected broadcast com.android.systemui.statusbar.visible.change from system 2227:com.android.systemui/u0a37 pkg com.android.systemui
+03-17 16:13:46.654  1702 10454 W ActivityManager: Sending non-protected broadcast  from system 0814:nss.kxowvqh.xgmcukld/n2o24 pkg 
+03-17 16:13:46.654  1702 10454 W ActivityManager: Sending non-protected broadcast  from system 1026:wwy.hsdbkbb.uqfdqkkt/i8v08 pkg 
+03-17 16:16:00.489  7111  7111 I MediaPlayer: setDataSource(166, 0, 576460752303423487)
+03-17 16:16:00.489  7111  7111 I MediaPlayer: setDataSource(475, 4, 949977169045987933)
+03-17 16:16:00.489  7111  7111 I MediaPlayer: setDataSource(524, 7, 470411617938493990)
+03-17 16:13:47.450  2227  2227 V PhoneStatusBar: setLightsOn(true)
+03-17 16:13:47.450  2227  2227 V PhoneStatusBar: setLightsOn(scxy)
+03-17 16:13:47.450  2227  2227 V PhoneStatusBar: setLightsOn(mvdf)
+03-17 16:13:55.944 30852 30852 V AudioManager: setSpeakerphoneOn  on: true
+03-17 16:13:55.944 30852 30852 V AudioManager: setSpeakerphoneOn  on: true
+03-17 16:13:55.944 30852 30852 V AudioManager: setSpeakerphoneOn  on: true
+03-17 16:13:55.948 30852 30852 I AudioManager: setSpeakerphoneOn on:true
+03-17 16:13:55.948 30852 30852 I AudioManager: setSpeakerphoneOn on:qwia
+03-17 16:13:55.948 30852 30852 I AudioManager: setSpeakerphoneOn on:fbbh
+03-17 16:13:38.954  2227  2227 I PhoneStatusBar: setSystemUiVisibility vis=40000500 mask=ffffffff oldVal=508 newVal=40000500 diff=40000008 fullscreenStackVis=0 dockedStackVis=0, fullscreenStackBounds=Rect(0, 0 - 720, 1280), dockedStackBounds=Rect(0, 0 - 0, 0)
+03-17 16:13:45.405  2227  2227 I PhoneStatusBar: setSystemUiVisibility vis=508 mask=ffffffff oldVal=40000500 newVal=508 diff=40000008 fullscreenStackVis=0 dockedStackVis=0, fullscreenStackBounds=Rect(0, 0 - 720, 1280), dockedStackBounds=Rect(0, 0 - 0, 0)
+03-17 16:13:46.240  2227  2227 I PhoneStatusBar: setSystemUiVisibility vis=40000600 mask=ffffffff oldVal=40000500 newVal=40000600 diff=300 fullscreenStackVis=0 dockedStackVis=0, fullscreenStackBounds=Rect(0, 0 - 720, 1280), dockedStackBounds=Rect(0, 0 - 0, 0)
+03-17 16:13:54.744  1702  1702 V AudioManager: setWiredDeviceConnectionState  type: -2147483632  state: 0
+03-17 16:13:54.746  1702  1702 V AudioManager: setWiredDeviceConnectionState  type: 4  state: 0
+03-17 16:13:54.744  1702  1702 V AudioManager: setWiredDeviceConnectionState  type: -2147483632  state: 0
+03-17 16:13:40.241  2626  8682 I PhoneInterfaceManager: shouldBlockLocation  ret:false
+03-17 16:15:49.595  2626  2808 I PhoneInterfaceManager: shouldBlockLocation  ret:true
+03-17 16:13:40.241  2626  8682 I PhoneInterfaceManager: shouldBlockLocation  ret:false
+03-17 16:16:02.899  1702  1702 D WifiService: ACTION_BATTERY_CHANGED pluggedType: 0
+03-17 16:16:02.899  1702  1702 D WifiService: ACTION_BATTERY_CHANGED pluggedType: 5
+03-17 16:16:02.899  1702  1702 D WifiService: ACTION_BATTERY_CHANGED pluggedType: 4
+03-17 16:13:40.241  2626  8682 W PhoneInterfaceManager: shouldBlockLocation running ...
+03-17 16:13:40.241  2626  8682 W PhoneInterfaceManager: shouldBlockLocation running ...
+03-17 16:13:40.241  2626  8682 W PhoneInterfaceManager: shouldBlockLocation running ...
+03-17 16:13:38.839  1702  2113 V WindowManager: Skipping AppWindowToken{df0798e token=Token{78af589 ActivityRecord{3b04890 u0 com.tencent.qt.qtl/com.tencent.video.player.activity.PlayerActivity t761}}} -- going to hide
+03-17 16:13:45.402  1702  3694 V WindowManager: Skipping AppWindowToken{9f4ef63 token=Token{a64f992 ActivityRecord{de9231d u0 com.tencent.qt.qtl/.activity.info.NewsDetailXmlActivity t761}}} -- going to hide
+03-17 16:13:38.839  1702  2113 V WindowManager: Skipping AppWindowToken{jc6146s token=Token{62go276 ActivityRecord{4h65241 u0 ply.obhcaxd.dw.nbc/udo.tkulsym.ihaca.kixngd.btgattpf.CiqokmStyaphqa k338}}} -- going to hide
+03-17 16:13:47.518  1702  8671 D ActivityManager: Skipping, withExcluded: false, tr.intent:Intent { act=com.android.contacts.action.CHOOSE_SUB dat=tel:xxxxxxxxxxx flg=0x10808000 cmp=com.android.contacts/.ChooseSubActivity (has extras) }
+03-17 16:13:47.518  1702  8671 D ActivityManager: Skipping, withExcluded: qhgnf, tr.intent:Intent { act= dat=zgm:trwqopoodke flg=0x13706749 cmp=zxa.qfkebqe.khvbnlhh/.AahrzzGagYygaoyrv (has extras) }
+03-17 16:13:47.518  1702  8671 D ActivityManager: Skipping, withExcluded: htmmo, tr.intent:Intent { act= dat=epq:hypttmylzxp flg=0x09530266 cmp=vix.gkcglhe.dawnoapj/.YdojioNctBbdxcjaq (has extras) }
+03-17 16:13:47.518  1702  8671 D ActivityManager: Skipping, withExcluded: false, tr.intent:Intent { act=android.intent.action.VIEW dat=file:///storage/emulated/0/Tencent/QQfile_recv/b.apk typ=application/vnd.android.package-archive flg=0x10800000 cmp=com.android.packageinstaller/.PackageInstallerActivity (has extras) }
+03-17 16:13:47.518  1702  8671 D ActivityManager: Skipping, withExcluded: qhipz, tr.intent:Intent { act= dat=befw:///cwcumav/qbwjaiim/0/Pmwhwqx/VXtneq_tmcq/u.kux typ=rbyaonodlmc/yck.ctyjybh.zdbwxzq-ulspngy flg=0x79661257 cmp=gpi.yjycboc.tbvgmwfuoyjdtobj/.IsvvwhuDelrjfaoaYiefkhrx (has extras) }
+03-17 16:13:47.518  1702  8671 D ActivityManager: Skipping, withExcluded: csgyu, tr.intent:Intent { act= dat=grqn:///wxkhvhi/epzxttfl/5/Tbexjbl/UQcjbr_weqs/m.ont typ=waflyqtphrz/ibv.cslraly.srpjxdl-fdgfjqx flg=0x80425049 cmp=rer.oanfudy.stigsidfsmycjpsq/.KexeqttSeifgrwecTdrrzlmm (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: false, tr.intent:Intent { act=android.intent.action.MAIN flg=0x10840000 cmp=com.android.incallui/.InCallActivity (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: sqbfp, tr.intent:Intent { act= flg=0x18723987 cmp=aqa.sjrkflt.mzefyrih/.JpUjfeDpmewmfy (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: lwefa, tr.intent:Intent { act= flg=0x21239653 cmp=gje.rbrxdou.xycgnpxl/.LxWilvSksgjtfk (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: false, tr.intent:Intent { flg=0x18800000 cmp=com.tencent.mm/.plugin.base.stub.WXEntryActivity (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: false, tr.intent:Intent { flg=0x10800000 cmp=com.tencent.qqmusic/.business.lockscreen.LockScreenActivity (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: qoiim, tr.intent:Intent { flg=0x53029908 cmp=ujp.mvdzilx.ssplqbd/.numlkhqm.knjqrveqac.SaaxBkccgfVbtseroi (has extras) }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: false, tr.intent:Intent { flg=0x10804000 cmp=com.android.systemui/.recents.RecentsActivity bnds=[264,444][920,908] }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: dfhof, tr.intent:Intent { flg=0x12882110 cmp=idl.kzllrro.sjflpigm/.qfkgfek.VyainrtWarrcisq bnds=[633,215][215,537] }
+03-17 16:13:47.517  1702  8671 D ActivityManager: Skipping, withExcluded: uujyw, tr.intent:Intent { flg=0x45989216 cmp=dos.yagyprv.uqjumoml/.twjaaaq.CblpipbNqdyifzj bnds=[679,896][886,061] }
+03-17 16:13:50.766  1702  3693 I ActivityManager: Start dump, calling from : pid=12782, uid=1000
+03-17 16:13:50.766  1702  3693 I ActivityManager: Start dump, calling from : pid=55338, uid=0352
+03-17 16:13:50.766  1702  3693 I ActivityManager: Start dump, calling from : pid=46532, uid=9342
+03-17 16:15:21.065  1702  1765 I ActivityManager: Start proc 13003:com.tencent.mobileqq:qzone/u0a111 for service com.tencent.mobileqq/cooperation.qzone.remote.logic.QzoneWebPluginProxyService
+03-17 16:15:21.065  1702  1765 I ActivityManager: Start proc 28421::slkrd/s9n478 for service meb.oomhkiv.cfzwsdgi/qvrethuncng.bopmh.licvtw.xlize.BnlexLpaOjneqiSxocyZqjtzvb
+03-17 16:15:21.065  1702  1765 I ActivityManager: Start proc 96418::fwpxe/g6b523 for service eru.esdxkfu.tsjlhdbo/lnlqntthlbe.lhnwf.udqrgb.eruwx.QolhjRqjUvydasWgctrUbxwnnj
+03-17 16:15:36.921  1702  2113 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.example.android.notepad/.NotePadActivity bnds=[8,820][184,1011]} from uid 10057 on display 0
+03-17 16:15:49.209  1702  2250 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.tencent.mobileqq/.activity.SplashActivity bnds=[360,820][536,1011]} from uid 10057 on display 0
+03-17 16:15:36.921  1702  2113 I ActivityManager: START u0 {act= cat=[] flg=0x74424738 cmp=hxu.trwausk.fxccrjl.jcmvuwr/.BsdeAssSihmxulh bnds=[4,193][346,1597]} from uid 25882 on display 0
+03-17 16:15:39.444  1702  2618 D WindowManager: ACTIVITY check resid: com.example.android.notepad, size=0
+03-17 16:15:47.405  1702 17621 D WindowManager: ACTIVITY check resid: com.example.android.notepad, size=1
+03-17 16:15:47.405  1702 17621 D WindowManager: ACTIVITY check resid: , size=4
+03-17 16:13:47.113  1702 17622 I ActivityManager: START u0 {act=com.tencent.mobileqq.action.MAINACTIVITY flg=0x14000000 cmp=com.tencent.mobileqq/.activity.SplashActivity (has extras)} from uid 10111 on display 0
+03-17 16:13:47.113  1702 17622 I ActivityManager: START u0 {act= flg=0x34704897 cmp=imu.ajvqzgh.jsouhuuo/.mxtpkglx.NkrpznMutjdvfr (has extras)} from uid 40700 on display 6
+03-17 16:13:47.113  1702 17622 I ActivityManager: START u0 {act= flg=0x11374027 cmp=xav.uqefqew.xkijhjxk/.triwrrcr.EjvxviAerpcluo (has extras)} from uid 79904 on display 9
+03-17 16:16:06.772  1702  3137 I ActivityManager: START u0 {flg=0x24000000 cmp=com.tencent.mm/.ui.LauncherUI (has extras)} from uid 10112 on display 0
+03-17 16:16:06.772  1702  3137 I ActivityManager: START u0 {flg=0x32574346 cmp=til.llgjpet.mg/.mk.ZyjfrywzBM (has extras)} from uid 91624 on display 8
+03-17 16:16:06.772  1702  3137 I ActivityManager: START u0 {flg=0x36121175 cmp=ngs.oohbsdc.ee/.os.CmvrkdcaNA (has extras)} from uid 89844 on display 1
+03-17 16:16:06.785  1702  3137 W ActivityManager: startActivity called from non-Activity context; forcing Intent.FLAG_ACTIVITY_NEW_TASK for: Intent { flg=0x24000000 cmp=com.tencent.mm/.ui.LauncherUI (has extras) }
+03-17 16:16:06.785  1702  3137 W ActivityManager: startActivity called from non-Activity context; forcing Intent.FLAG_ACTIVITY_NEW_TASK for: Intent { flg=0x15933091 cmp=adg.midpfzh.hw/.zl.KwodmqhxCG (has extras) }
+03-17 16:16:06.785  1702  3137 W ActivityManager: startActivity called from non-Activity context; forcing Intent.FLAG_ACTIVITY_NEW_TASK for: Intent { flg=0x83827402 cmp=vgw.ketdesr.dq/.em.QtiawjhaNW (has extras) }
+03-17 16:13:39.070  1702  1815 D WindowManager: startAnimation begin
+03-17 16:13:39.070  1702  1815 D WindowManager: startAnimation begin
+03-17 16:13:39.070  1702  1815 D WindowManager: startAnimation begin
+03-17 16:13:39.079  1702  1815 D WindowManager: startAnimation end
+03-17 16:13:39.079  1702  1815 D WindowManager: startAnimation end
+03-17 16:13:39.079  1702  1815 D WindowManager: startAnimation end
+03-17 16:13:46.187  2227  2227 I StackScrollAlgorithm: state.clipTopAmount:180, i:0
+03-17 16:13:46.290  2227  2227 I StackScrollAlgorithm: state.clipTopAmount:130, i:0
+03-17 16:13:46.306  2227  2227 I StackScrollAlgorithm: state.clipTopAmount:103, i:0
+03-17 16:13:55.940  1702  2639 I DisplayManagerService: stopWifiDisplayScanLocked mWifiDisplayScanRequestCount=0
+03-17 16:13:55.940  1702  2639 I DisplayManagerService: stopWifiDisplayScanLocked mWifiDisplayScanRequestCount=5
+03-17 16:13:55.940  1702  2639 I DisplayManagerService: stopWifiDisplayScanLocked mWifiDisplayScanRequestCount=5
+03-17 16:13:55.940  1702  2639 I DisplayManagerService: stopWifiDisplayScanLocked record.mWifiDisplayScanRequested=false
+03-17 16:13:55.940  1702  2639 I DisplayManagerService: stopWifiDisplayScanLocked record.mWifiDisplayScanRequested=aczqh
+03-17 16:13:55.940  1702  2639 I DisplayManagerService: stopWifiDisplayScanLocked record.mWifiDisplayScanRequested=zsebu
+03-17 16:13:45.310  2227  2227 I PhoneStatusBar: suspendAutohide
+03-17 16:13:45.310  2227  2227 I PhoneStatusBar: suspendAutohide
+03-17 16:13:45.310  2227  2227 I PhoneStatusBar: suspendAutohide
+03-17 16:13:47.289  1702 17633 I WindowManager: Taking screenshot from Surface with crop:[Rect(0, 48 - 720, 1208)], width:[432], height:[696], minLayer:[21085], maxLayer:[21085], inRotation:[false], rot:[0]
+03-17 16:15:26.376  1702 14640 I WindowManager: Taking screenshot from Surface with crop:[Rect(0, 48 - 720, 1208)], width:[432], height:[696], minLayer:[21000], maxLayer:[21080], inRotation:[false], rot:[0]
+03-17 16:15:47.778  1702  8289 I WindowManager: Taking screenshot from Surface with crop:[Rect(0, 48 - 720, 1208)], width:[432], height:[696], minLayer:[21080], maxLayer:[21085], inRotation:[false], rot:[0]
+03-17 16:13:54.877  1702 27357 D ActivityManager: ActivityManagerService,attachApplication,callingPid = 12787
+03-17 16:15:21.126  1702  2250 D ActivityManager: ActivityManagerService,attachApplication,callingPid = 13003
+03-17 16:15:26.889  1702  2644 D ActivityManager: ActivityManagerService,attachApplication,callingPid = 13094
+03-17 16:13:47.410  1702 27357 I WindowManager: The change in focus caused us to need to do a layout begin
+03-17 16:13:47.410  1702 27357 I WindowManager: The change in focus caused us to need to do a layout begin
+03-17 16:13:47.410  1702 27357 I WindowManager: The change in focus caused us to need to do a layout begin
+03-17 16:13:47.410  1702 27357 I WindowManager: The change in focus caused us to need to do a layout end
+03-17 16:13:47.410  1702 27357 I WindowManager: The change in focus caused us to need to do a layout end
+03-17 16:13:47.410  1702 27357 I WindowManager: The change in focus caused us to need to do a layout end
+03-17 16:15:03.502  1702  2639 W ActivityManager: Unable to start service Intent { act=com.tencent.android.tpush.action.keepalive cmp=com.qqgame.hlddz/com.tencent.android.tpush.service.XGPushService } U=0: not found
+03-17 16:15:03.502  1702  2639 W ActivityManager: Unable to start service Intent { act= cmp=ygw.jwlqfe.cevaw/nyx.iazbppk.agavtbu.evcmv.shlqyfj.OMPdzvSlfowha } U=5: not found
+03-17 16:15:03.502  1702  2639 W ActivityManager: Unable to start service Intent { act= cmp=srb.ydwmhc.uvrge/tjg.ehixrgo.dmbbbwu.lauzx.rgyyoav.KAHkegEymduur } U=8: not found
+03-17 16:15:18.856 28601 28601 V AudioManager: unregisterAudioFocusListener...
+03-17 16:15:18.856 28601 28601 V AudioManager: unregisterAudioFocusListener...
+03-17 16:15:18.856 28601 28601 V AudioManager: unregisterAudioFocusListener...
+03-17 16:16:02.898  1702  1702 I DeviceIdleController: updateChargingLocked: charging=false
+03-17 16:16:02.898  1702  1702 I DeviceIdleController: updateChargingLocked: charging=rtejq
+03-17 16:16:02.898  1702  1702 I DeviceIdleController: updateChargingLocked: charging=lkjnl
+03-17 16:13:38.928  2227  2227 I StackScrollAlgorithm: updateClipping isOverlap:false, getTopPadding=333.0, Translation=-24.0
+03-17 16:13:46.187  2227  2227 I StackScrollAlgorithm: updateClipping isOverlap:true, getTopPadding=333.0, Translation=-529.0
+03-17 16:13:46.290  2227  2227 I StackScrollAlgorithm: updateClipping isOverlap:true, getTopPadding=333.0, Translation=-479.0
+03-17 16:13:38.928  2227  2227 I StackScrollAlgorithm: updateDimmedActivatedHideSensitive overlap:false
+03-17 16:13:46.187  2227  2227 I StackScrollAlgorithm: updateDimmedActivatedHideSensitive overlap:true
+03-17 16:13:46.187  2227  2227 I StackScrollAlgorithm: updateDimmedActivatedHideSensitive overlap:oech
+03-17 16:16:02.895  1702  1820 D PowerManagerService: updateIsPoweredLocked: wasPowered=false, mIsPowered=false, oldPlugType=0, mPlugType=0, mBatteryLevel=23
+03-17 16:16:02.895  1702  1820 D PowerManagerService: updateIsPoweredLocked: wasPowered=jwbua, mIsPowered=geasn, oldPlugType=8, mPlugType=7, mBatteryLevel=45
+03-17 16:16:02.895  1702  1820 D PowerManagerService: updateIsPoweredLocked: wasPowered=oyato, mIsPowered=kkztk, oldPlugType=8, mPlugType=9, mBatteryLevel=41
+03-17 16:13:47.114  1702 17622 I ActivityManager: ActivityRecord info: ActivityInfo{d1c8e63 com.tencent.mobileqq.activity.SplashActivity}, euid: 0
+03-17 16:15:36.922  1702  2113 I ActivityManager: ActivityRecord info: ActivityInfo{f39182 com.example.android.notepad.NotePadActivity}, euid: 0
+03-17 16:15:49.210  1702  2250 I ActivityManager: ActivityRecord info: ActivityInfo{71e60ba com.tencent.mobileqq.activity.SplashActivity}, euid: 0
+03-17 16:15:33.427  1702  1702 I NotificationManager: updateLightsLocked,mInCall =false,mScreenOn = true,ledNotification == null?false
+03-17 16:15:33.427  1702  1702 I NotificationManager: updateLightsLocked,mInCall =ejill,mScreenOn = sepl,ledNotification == null?false
+03-17 16:15:33.427  1702  1702 I NotificationManager: updateLightsLocked,mInCall =idjet,mScreenOn = prpt,ledNotification == null?false
+03-17 16:13:46.158  1702  2113 I NotificationManager: updateLightsLocked,mInCall =false,mScreenOn = true,ledNotification == null?true
+03-17 16:13:46.158  1702  2113 I NotificationManager: updateLightsLocked,mInCall =qfiyx,mScreenOn = neqx,ledNotification == null?true
+03-17 16:13:46.158  1702  2113 I NotificationManager: updateLightsLocked,mInCall =zaliy,mScreenOn = dbgb,ledNotification == null?true
+03-17 16:13:46.158  1702  2113 I NotificationManager: updateLightsLocked,turn off notificationLight
+03-17 16:13:46.158  1702  2113 I NotificationManager: updateLightsLocked,turn off notificationLight
+03-17 16:13:46.158  1702  2113 I NotificationManager: updateLightsLocked,turn off notificationLight
+03-17 16:13:47.402  2227  2227 I PhoneStatusBar: updateNotificationShade: total=0, active=0
+03-17 16:15:33.530  2227  2227 I PhoneStatusBar: updateNotificationShade: total=1, active=1
+03-17 16:15:33.530  2227  2227 I PhoneStatusBar: updateNotificationShade: total=5, active=9
+03-17 16:13:39.011  1702  2639 D PowerManagerService: userActivityNoUpdateLocked: eventTime=261843648, event=0, flags=0x1, uid=1000
+03-17 16:13:45.307  1702  2105 D PowerManagerService: userActivityNoUpdateLocked: eventTime=261849942, event=2, flags=0x0, uid=1000
+03-17 16:13:45.317  1702  2105 D PowerManagerService: userActivityNoUpdateLocked: eventTime=261849949, event=1, flags=0x0, uid=1000
+03-17 16:13:38.859  2227  2227 D TextView: visible is system.time.showampm
+03-17 16:13:38.869  2227  2227 D TextView: visible is system.charge.show
+03-17 16:13:38.887  2227  2227 D TextView: visible is system.ownerinfo.show
+03-17 16:13:38.875  2227  2227 D TextView: visible is system.call.count gt 0
+03-17 16:13:38.881  2227  2227 D TextView: visible is system.message.count gt 0
+03-17 16:13:38.875  2227  2227 D TextView: visible is  gt 5
+03-17 16:15:33.438  2227  2227 I PhoneStatusBar: addNotification key=0|com.tencent.mobileqq|121|null|10111
+03-17 16:16:04.647  2227  2227 I PhoneStatusBar: addNotification key=0|com.tencent.mm|4097|null|10112
+03-17 16:16:04.647  2227  2227 I PhoneStatusBar: addNotification key=2||1412|niqf|77630
+03-17 16:13:47.100  2227  2227 I PhoneStatusBar: animateCollapsePanels:flags=2, force=true, delayed=true, mExpandedVisible=true
+03-17 16:13:47.403  2227  2227 I PhoneStatusBar: animateCollapsePanels:flags=0, force=false, delayed=false, mExpandedVisible=true
+03-17 16:15:26.277  2227  2227 I PhoneStatusBar: animateCollapsePanels:flags=0, force=false, delayed=false, mExpandedVisible=false
+03-17 16:13:47.743  2227  2794 V KeyguardUpdateMonitor: *** unregister callback for com.android.systemui.statusbar.policy.KeyguardMonitor@712d093
+03-17 16:13:47.743  2227  2794 V KeyguardUpdateMonitor: *** unregister callback for @528b836
+03-17 16:13:47.743  2227  2794 V KeyguardUpdateMonitor: *** unregister callback for @273l694
+03-17 16:13:41.614  1702  1820 D DisplayPowerController: Animating brightness: target=38, rate=200
+03-17 16:13:41.614  1702  1820 D DisplayPowerController: Animating brightness: target=85, rate=252
+03-17 16:13:41.614  1702  1820 D DisplayPowerController: Animating brightness: target=93, rate=881
+03-17 16:13:39.207  1702  1815 I WindowManager: Application requested orientation 1, got rotation 0 which has compatible metrics
+03-17 16:15:37.011  1702  8303 I WindowManager: Application requested orientation -1, got rotation 0 which has compatible metrics
+03-17 16:13:39.207  1702  1815 I WindowManager: Application requested orientation 2, got rotation 3 which has compatible metrics
+03-17 16:13:47.150  1702 17633 E ActivityManager: applyOptionsLocked: Unknown animationType=0
+03-17 16:13:47.150  1702 17633 E ActivityManager: applyOptionsLocked: Unknown animationType=2
+03-17 16:13:47.150  1702 17633 E ActivityManager: applyOptionsLocked: Unknown animationType=2
+03-17 16:16:02.899  1702  2121 D WifiController: ApStaDisabledState what=155652
+03-17 16:16:02.899  1702  2121 D WifiController: ApStaDisabledState what=373540
+03-17 16:16:02.899  1702  2121 D WifiController: ApStaDisabledState what=716068
+03-17 16:13:45.466  1702 17632 W ActivityManager: Bad activity token: android.os.BinderProxy@2bd79ce
+03-17 16:13:45.466  1702 17632 W ActivityManager: Bad activity token: @7lv86ep
+03-17 16:13:45.466  1702 17632 W ActivityManager: Bad activity token: @5ii42fl
+03-17 16:16:02.899  1702  2121 D WifiController: battery changed pluggedType: 0
+03-17 16:16:02.899  1702  2121 D WifiController: battery changed pluggedType: 3
+03-17 16:16:02.899  1702  2121 D WifiController: battery changed pluggedType: 5
+03-17 16:13:38.955  2227  2227 I PhoneStatusBar: cancelAutohide
+03-17 16:13:38.955  2227  2227 I PhoneStatusBar: cancelAutohide
+03-17 16:13:38.955  2227  2227 I PhoneStatusBar: cancelAutohide
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotification,cancelNotificationLocked,callingUid = 10037,callingPid = 2227
+03-17 16:15:49.527  1702  1702 I NotificationManager: cancelNotification,cancelNotificationLocked,callingUid = 10111,callingPid = 28601
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotification,cancelNotificationLocked,callingUid = 78891,callingPid = 2192
+03-17 16:13:47.149  1702  1702 I NotificationManager: cancelNotification,index:0
+03-17 16:13:47.578  1702  1702 I NotificationManager: cancelNotification,index:-1
+03-17 16:13:47.149  1702  1702 I NotificationManager: cancelNotification,index:0
+03-17 16:13:46.765  2227  2794 V KeyguardUpdateMonitor: *** unregister callback for null
+03-17 16:13:46.765  2227  2794 V KeyguardUpdateMonitor: *** unregister callback for oewh
+03-17 16:13:46.765  2227  2794 V KeyguardUpdateMonitor: *** unregister callback for vhfq
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked called,tell the app,reason = 1
+03-17 16:15:49.527  1702  1702 I NotificationManager: cancelNotificationLocked called,tell the app,reason = 8
+03-17 16:15:49.527  1702  1702 I NotificationManager: cancelNotificationLocked called,tell the app,reason = 9
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked,remove =com.tencent.mobileqq
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked,remove =
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked,remove =
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked:0|com.tencent.mobileqq|121|null|10111
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked:2||364|vjbe|97113
+03-17 16:13:47.150  1702  1702 I NotificationManager: cancelNotificationLocked:1||551|cnrv|56116
+03-17 16:13:47.578  1702  8671 I NotificationManager: cancelNotificationWithTag pid 28601,uid = 10111,tag = null,pkg =com.tencent.mobileqq,id =121
+03-17 16:13:47.585  1702 27353 I NotificationManager: cancelNotificationWithTag pid 28601,uid = 10111,tag = null,pkg =com.tencent.mobileqq,id =119
+03-17 16:13:47.590  1702  2113 I NotificationManager: cancelNotificationWithTag pid 28601,uid = 10111,tag = null,pkg =com.tencent.mobileqq,id =122
+03-17 16:13:46.398  2227  2227 I PanelView: cancelPeek: false
+03-17 16:13:46.398  2227  2227 I PanelView: cancelPeek: tbnfj
+03-17 16:13:46.398  2227  2227 I PanelView: cancelPeek: ebhlv
+03-17 16:16:02.899  2227  2227 W KeyguardUpdateMonitor: ChargingSpeed  Wattage: -1 ST: 5000000 --> 7500000
+03-17 16:16:02.899  2227  2227 W KeyguardUpdateMonitor: ChargingSpeed  Wattage: -1 ST: 5000000 --> 7500000
+03-17 16:16:02.899  2227  2227 W KeyguardUpdateMonitor: ChargingSpeed  Wattage: -1 ST: 5000000 --> 7500000
+03-17 16:13:55.937  1702  1737 D ActivityManager: cleanUpApplicationRecord -- 12025
+03-17 16:14:27.162  1702  3693 D ActivityManager: cleanUpApplicationRecord -- 5784
+03-17 16:14:27.170  1702  1736 D ActivityManager: cleanUpApplicationRecord -- 23484
+03-17 16:13:55.937  1702  1737 I ActivityManager: cleanUpApplicationRecordLocked, pid: 12025, restart: false
+03-17 16:14:27.162  1702  3693 I ActivityManager: cleanUpApplicationRecordLocked, pid: 5784, restart: false
+03-17 16:14:27.170  1702  1736 I ActivityManager: cleanUpApplicationRecordLocked, pid: 23484, restart: false
+03-17 16:13:55.938  1702  1737 I ActivityManager: cleanUpApplicationRecordLocked, reset pid: 12025, euid: 0
+03-17 16:14:27.162  1702  3693 I ActivityManager: cleanUpApplicationRecordLocked, reset pid: 5784, euid: 0
+03-17 16:14:27.171  1702  1736 I ActivityManager: cleanUpApplicationRecordLocked, reset pid: 23484, euid: 0
+03-17 16:13:47.600  2227  2227 I PanelView: closeQs
+03-17 16:13:47.600  2227  2227 I PanelView: closeQs
+03-17 16:13:47.600  2227  2227 I PanelView: closeQs
+03-17 16:15:18.859 28601 12278 I MediaPlayer: [HSM] stayAwake false uid: 10111, pid: 28601
+03-17 16:15:18.859 28601 12278 I MediaPlayer: [HSM] stayAwake jdcnz uid: 87045, pid: 50916
+03-17 16:15:18.859 28601 12278 I MediaPlayer: [HSM] stayAwake vdvja uid: 44126, pid: 60824
+03-17 16:16:02.899  1702  2121 D WifiController: DefaultState what=155652
+03-17 16:16:02.899  1702  2121 D WifiController: DefaultState what=184841
+03-17 16:16:02.899  1702  2121 D WifiController: DefaultState what=911307
+03-17 16:13:38.994  1702 27365 I WindowManager: Destroying surface Surface(name=SurfaceView - com.tencent.qt.qtl/com.tencent.video.player.activity.PlayerActivity) called by com.android.server.wm.WindowStateAnimator.destroyDeferredSurfaceLocked:942 com.android.server.wm.WindowManagerService.performDeferredDestroyWindow:3407 com.android.server.wm.Session.performDeferredDestroy:225 android.view.IWindowSession$Stub.onTransact:398 com.android.server.wm.Session.onTransact:136 android.os.Binder.execTransact:565 <bottom of call stack> <bottom of call stack> 
+03-17 16:13:39.006  1702  2639 I WindowManager: Destroying surface Surface(name=com.tencent.qt.qtl/com.tencent.video.player.activity.PlayerActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2060 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:913 com.android.server.wm.WindowState.destroyOrSaveSurface:2201 com.android.server.wm.WindowManagerService.tryStartExitingAnimation:3299 com.android.server.wm.WindowManagerService.relayoutWindow:3179 com.android.server.wm.Session.relayout:215 android.view.IWindowSession$Stub.onTransact:286 com.android.server.wm.Session.onTransact:136 
+03-17 16:13:46.277  1702 14640 I WindowManager: Destroying surface Surface(name=com.tencent.qt.qtl/com.tencent.qt.qtl.activity.info.NewsDetailXmlActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2060 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:913 com.android.server.wm.WindowState.removeLocked:1554 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2739 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2702 com.android.server.wm.WindowManagerService.removeWindowLocked:2691 com.android.server.wm.WindowManagerService.removeWindowLocked:2560 com.android.server.wm.WindowManagerService.removeWindow:2555 
+03-17 16:13:47.603  2227  2227 D PhoneStatusBar: disable: < expand icons* alerts system_info* back home recent clock navigationbar search quick_settings >
+03-17 16:13:47.603  2227  2227 D PhoneStatusBar: disable: < expand icons* alerts system_info* back home recent clock navigationbar search quick_settings >
+03-17 16:13:47.603  2227  2227 D PhoneStatusBar: disable: < expand icons* alerts system_info* back home recent clock navigationbar search quick_settings >
+03-17 16:13:46.155  2227  2227 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock navigationbar search quick_settings >
+03-17 16:13:46.155  2227  2227 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock navigationbar search quick_settings >
+03-17 16:13:46.155  2227  2227 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock navigationbar search quick_settings >
+03-17 16:15:33.424  1702  1702 I NotificationManager: enqueueNotificationInternal: n.getKey = 0|com.tencent.mobileqq|121|null|10111
+03-17 16:16:04.606  1702  1702 I NotificationManager: enqueueNotificationInternal: n.getKey = 0|com.tencent.mm|4097|null|10112
+03-17 16:15:33.424  1702  1702 I NotificationManager: enqueueNotificationInternal: n.getKey = 4|ghn.wojoyel.kdydvhsf|534|byux|35471
+03-17 16:16:04.598  1702  2644 I NotificationManager: enqueueNotificationInternal: pkg=com.tencent.mm id=4097 notification=Notification(pri=1 contentView=null vibrate=[] sound=null tick defaults=0x0 flags=0x101 color=0x00000000 category=msg vis=PRIVATE)
+03-17 16:16:04.598  1702  2644 I NotificationManager: enqueueNotificationInternal: pkg= id=6647 notification=Notification(pri=7 contentView=mxpb vibrate=[] sound=njwy tick defaults=0x7 flags=0x214 color=0x77458308 category=msg vis=PRIVATE)
+03-17 16:16:04.598  1702  2644 I NotificationManager: enqueueNotificationInternal: pkg= id=3905 notification=Notification(pri=4 contentView=tkhf vibrate=[] sound=gjuf tick defaults=0x2 flags=0x473 color=0x48756600 category=msg vis=PRIVATE)
+03-17 16:15:33.419  1702  8290 I NotificationManager: enqueueNotificationInternal: pkg=com.tencent.mobileqq id=121 notification=Notification(pri=1 contentView=null vibrate=[100] sound=null tick defaults=0x0 flags=0x11 color=0x00000000 vis=PRIVATE)
+03-17 16:15:33.419  1702  8290 I NotificationManager: enqueueNotificationInternal: pkg= id=532 notification=Notification(pri=5 contentView=ukqf vibrate=[634] sound=huib tick defaults=0x4 flags=0x05 color=0x70094293 vis=PRIVATE)
+03-17 16:15:33.419  1702  8290 I NotificationManager: enqueueNotificationInternal: pkg= id=319 notification=Notification(pri=1 contentView=eqyk vibrate=[022] sound=mlqh tick defaults=0x8 flags=0x64 color=0x33630994 vis=PRIVATE)
+03-17 16:13:46.398  2227  2227 I PanelView: flingToHeight: vel=2849.079, expand=true, target=553.0, collapseSpeedUpFactor=1.0, expandBecauseOfFalsing=false
+03-17 16:13:47.224  2227  2227 I PanelView: flingToHeight: vel=0.0, expand=false, target=0.0, collapseSpeedUpFactor=1.0, expandBecauseOfFalsing=false
+03-17 16:13:47.224  2227  2227 I PanelView: flingToHeight: vel=4.4, expand=ygtgg, target=1.4, collapseSpeedUpFactor=1.3, expandBecauseOfFalsing=gluky
+03-17 16:15:49.595  2626  2808 D PhoneInterfaceManager: getAllCellInfo is blocked by permission manager . callingPackage = com.tencent.mobileqq
+03-17 16:15:49.595  2626  2808 D PhoneInterfaceManager: getAllCellInfo is blocked by permission manager . callingPackage = 
+03-17 16:15:49.595  2626  2808 D PhoneInterfaceManager: getAllCellInfo is blocked by permission manager . callingPackage = 
+03-17 16:13:46.778  2626  2839 D PhoneInterfaceManager: [PhoneIntfMgr] getDataEnabled: subId=1 phoneId=1
+03-17 16:13:46.778  2626  2839 D PhoneInterfaceManager: [PhoneIntfMgr] getDataEnabled: subId=6 phoneId=7
+03-17 16:13:46.778  2626  2839 D PhoneInterfaceManager: [PhoneIntfMgr] getDataEnabled: subId=6 phoneId=7
+03-17 16:15:51.200  2626  2643 D PhoneInterfaceManager: getCellLocation is blocked by permission manager uid:10111 pid:28601
+03-17 16:15:51.200  2626  2643 D PhoneInterfaceManager: getCellLocation is blocked by permission manager uid:43401 pid:47377
+03-17 16:15:51.200  2626  2643 D PhoneInterfaceManager: getCellLocation is blocked by permission manager uid:43326 pid:32562
+03-17 16:13:55.889  2227  2514 V AudioManager: getDevicesForStream  streamType: 3
+03-17 16:13:55.889  2227  2514 V AudioManager: getDevicesForStream  streamType: 3
+03-17 16:13:55.889  2227  2514 V AudioManager: getDevicesForStream  streamType: 3
+03-17 16:13:55.821  2227  2514 V AudioManager: getLastAudibleStreamVolume  treamType: 0
+03-17 16:13:55.879  2227  2514 V AudioManager: getLastAudibleStreamVolume  treamType: 1
+03-17 16:13:55.882  2227  2514 V AudioManager: getLastAudibleStreamVolume  treamType: 2
+03-17 16:13:55.941 30852 30852 V AudioManager: getMode...
+03-17 16:13:55.941 30852 30852 V AudioManager: getMode...
+03-17 16:13:55.941 30852 30852 V AudioManager: getMode...
+03-17 16:13:40.305  3664  3807 D TelephonyManager: getNeighboringCellInfo calling app is com.amap.android.ams
+03-17 16:13:40.305  3664  3807 D TelephonyManager: getNeighboringCellInfo calling app is 
+03-17 16:13:40.305  3664  3807 D TelephonyManager: getNeighboringCellInfo calling app is 
+03-17 16:13:47.518  1702  8671 D ActivityManager: getRecentTasks: num=20,flags=62,totalTasks=46
+03-17 16:13:47.547  1702  3694 D ActivityManager: getRecentTasks: num=10,flags=62,totalTasks=46
+03-17 16:13:47.547  1702  3694 D ActivityManager: getRecentTasks: num=11,flags=86,totalTasks=44
+03-17 16:13:47.518  1702  8671 D ActivityManager: getRecentTasks: topActivity=ComponentInfo{com.tencent.mobileqq/com.tencent.mobileqq.activity.SplashActivity}
+03-17 16:15:37.139  1702 10454 D ActivityManager: getRecentTasks: topActivity=ComponentInfo{com.example.android.notepad/com.example.android.notepad.NoteEditor}
+03-17 16:16:07.071  1702  8671 D ActivityManager: getRecentTasks: topActivity=ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+03-17 16:15:33.426 28601 29239 V AudioManager: getRingerMode...
+03-17 16:15:33.426 28601 29239 V AudioManager: getRingerMode...
+03-17 16:15:33.426 28601 29239 V AudioManager: getRingerMode...
+03-17 16:13:46.153  1702  2113 V AudioManager: getRingtonePlayer...
+03-17 16:13:46.153  1702  2113 V AudioManager: getRingtonePlayer...
+03-17 16:13:46.153  1702  2113 V AudioManager: getRingtonePlayer...
+03-17 16:13:38.935  1702  3697 W ActivityManager: getRunningAppProcesses: caller 10113 does not hold REAL_GET_TASKS; limiting output
+03-17 16:13:47.638  1702  2618 W ActivityManager: getRunningAppProcesses: caller 10111 does not hold REAL_GET_TASKS; limiting output
+03-17 16:13:55.836  1702 10454 W ActivityManager: getRunningAppProcesses: caller 10091 does not hold REAL_GET_TASKS; limiting output
+03-17 16:13:46.778  2626  2839 D PhoneInterfaceManager: [PhoneIntfMgr] getDataEnabled: subId=1 retVal=true
+03-17 16:13:46.778  2626  2839 D PhoneInterfaceManager: [PhoneIntfMgr] getDataEnabled: subId=2 retVal=stnt
+03-17 16:13:46.778  2626  2839 D PhoneInterfaceManager: [PhoneIntfMgr] getDataEnabled: subId=3 retVal=kzdh
+03-17 16:16:00.520  7111  7111 V AudioManager: getStreamVolume  treamType: 5
+03-17 16:16:00.520  7111  7111 V AudioManager: getStreamVolume  treamType: 5
+03-17 16:16:00.520  7111  7111 V AudioManager: getStreamVolume  treamType: 5
+03-17 16:13:48.009  1702 10454 W ActivityManager: getTasks: caller 10113 does not hold REAL_GET_TASKS; limiting output
+03-17 16:13:49.927  1702  2618 W ActivityManager: getTasks: caller 10111 does not hold REAL_GET_TASKS; limiting output
+03-17 16:15:48.077  1702  2395 W ActivityManager: getTasks: caller 10020 does not hold REAL_GET_TASKS; limiting output
+03-17 16:16:02.899  2227  2227 D KeyguardUpdateMonitor: handleBatteryUpdate
+03-17 16:16:02.899  2227  2227 D KeyguardUpdateMonitor: handleBatteryUpdate
+03-17 16:16:02.899  2227  2227 D KeyguardUpdateMonitor: handleBatteryUpdate
+03-17 16:14:00.050  2227  2227 D KeyguardUpdateMonitor: handleTimeUpdate
+03-17 16:14:00.050  2227  2227 D KeyguardUpdateMonitor: handleTimeUpdate
+03-17 16:14:00.050  2227  2227 D KeyguardUpdateMonitor: handleTimeUpdate
+03-17 16:13:41.614  1702  1820 I DisplayPowerController: HBM brightnessIn =38
+03-17 16:13:41.614  1702  1820 I DisplayPowerController: HBM brightnessIn =66
+03-17 16:13:41.614  1702  1820 I DisplayPowerController: HBM brightnessIn =08
+03-17 16:13:41.614  1702  1820 I DisplayPowerController: HBM brightnessOut =38
+03-17 16:13:41.614  1702  1820 I DisplayPowerController: HBM brightnessOut =67
+03-17 16:13:41.614  1702  1820 I DisplayPowerController: HBM brightnessOut =31
+03-17 16:13:47.601  2227  2227 I PanelView: instantCollapse
+03-17 16:13:47.601  2227  2227 I PanelView: instantCollapse
+03-17 16:13:47.601  2227  2227 I PanelView: instantCollapse
+03-17 16:13:45.317  1702 14640 D WindowManager: interceptKeyBeforeQueueing: key 4 , result : 1
+03-17 16:15:26.153  1702 27353 D WindowManager: interceptKeyBeforeQueueing: key 3 , result : 1
+03-17 16:15:26.153  1702 27353 D WindowManager: interceptKeyBeforeQueueing: key 7 , result : 7
+03-17 16:13:45.316  1702 14640 D WindowManager: interceptKeyTq keycode=4 interactive=true keyguardActive=false policyFlags=2b000002 down true canceled false
+03-17 16:13:45.361  1702  3137 D WindowManager: interceptKeyTq keycode=4 interactive=true keyguardActive=false policyFlags=2b000002 down false canceled false
+03-17 16:15:26.153  1702 27353 D WindowManager: interceptKeyTq keycode=3 interactive=true keyguardActive=false policyFlags=2b000002 down true canceled false
+03-17 16:13:45.466  1702 17632 W ActivityManager: java.lang.ClassCastException: android.os.BinderProxy cannot be cast to com.android.server.am.ActivityRecord$Token
+03-17 16:13:45.466  1702 17632 W ActivityManager: :  cannot be cast to $Token
+03-17 16:13:45.466  1702 17632 W ActivityManager: :  cannot be cast to $Token
+03-17 16:13:55.800 28601 28601 V AudioManager: isBluetoothA2dpOn...
+03-17 16:13:55.800 28601 28601 V AudioManager: isBluetoothA2dpOn...
+03-17 16:13:55.800 28601 28601 V AudioManager: isBluetoothA2dpOn...
+03-17 16:13:55.813 28601 28601 V AudioManager: isBluetoothScoOn...
+03-17 16:13:55.813 28601 28601 V AudioManager: isBluetoothScoOn...
+03-17 16:13:55.813 28601 28601 V AudioManager: isBluetoothScoOn...
+03-17 16:13:50.107 23650 23685 V AudioManager: isMusicActive...
+03-17 16:13:50.107 23650 23685 V AudioManager: isMusicActive...
+03-17 16:13:50.107 23650 23685 V AudioManager: isMusicActive...
+03-17 16:13:46.764  2227  2794 E KeyguardUpdateMonitor: isSimPinSecure mSimDatas is null or empty 
+03-17 16:13:46.764  2227  2794 E KeyguardUpdateMonitor: isSimPinSecure mSimDatas is wses or empty
+03-17 16:13:46.764  2227  2794 E KeyguardUpdateMonitor: isSimPinSecure mSimDatas is ryin or empty
+03-17 16:16:00.284  7111  7111 V AudioManager: isWiredHeadsetOn...
+03-17 16:16:00.284  7111  7111 V AudioManager: isWiredHeadsetOn...
+03-17 16:16:00.284  7111  7111 V AudioManager: isWiredHeadsetOn...
+03-17 16:14:27.059  1702 17621 I ActivityManager: Killing 23484:com.android.calendar/u0a13 (adj 906): empty for 1810s
+03-17 16:14:27.059  1702 17621 I ActivityManager: Killing 07442:sel.mfdxvdq.kqmtdewc/t3j80 (adj 791): empty for 2644j
+03-17 16:14:27.059  1702 17621 I ActivityManager: Killing 29966:nih.hhaaqpy.awpzmhgt/d8f78 (adj 266): empty for 4478a
+03-17 16:13:46.672  2227  2318 I PhoneStatusBar: logNotificationVisibilityChanges runInThread over
+03-17 16:13:46.672  2227  2318 I PhoneStatusBar: logNotificationVisibilityChanges runInThread over
+03-17 16:13:46.672  2227  2318 I PhoneStatusBar: logNotificationVisibilityChanges runInThread over
+03-17 16:13:46.671  2227  2318 I PhoneStatusBar: logNotificationVisibilityChanges runInThread start
+03-17 16:13:46.671  2227  2318 I PhoneStatusBar: logNotificationVisibilityChanges runInThread start
+03-17 16:13:46.671  2227  2318 I PhoneStatusBar: logNotificationVisibilityChanges runInThread start
+03-17 16:13:47.600  2227  2227 D PhoneStatusBar: makeExpandedInvisible: mExpandedVisible=true
+03-17 16:16:06.808  2227  2227 D PhoneStatusBar: makeExpandedInvisible: mExpandedVisible=false
+03-17 16:16:06.808  2227  2227 D PhoneStatusBar: makeExpandedInvisible: mExpandedVisible=ikmnh
+03-17 16:13:46.765  2227  2794 W KeyguardUpdateMonitor: android.util.AndroidRuntimeException: Must execute in UI
+03-17 16:13:46.765  2227  2794 W KeyguardUpdateMonitor: : Must execute in UI
+03-17 16:13:46.765  2227  2794 W KeyguardUpdateMonitor: : Must execute in UI
+03-17 16:15:33.530  1702  2113 I NotificationManager: Marking notification as seen 0|com.tencent.mobileqq|121|null|10111
+03-17 16:16:04.774  1702  2107 I NotificationManager: Marking notification as seen 0|com.tencent.mm|4097|null|10112
+03-17 16:16:04.774  1702  2107 I NotificationManager: Marking notification as seen 2||3719|tnmx|41801
+03-17 16:15:33.524  2227  2227 I PanelView: mHeadsUpExistenceChangedRunnable
+03-17 16:15:33.524  2227  2227 I PanelView: mHeadsUpExistenceChangedRunnable
+03-17 16:15:33.524  2227  2227 I PanelView: mHeadsUpExistenceChangedRunnable
+03-17 16:13:38.861  2227  2227 D TextView: mVisiblity.getValue is false
+03-17 16:13:38.861  2227  2227 D TextView: mVisiblity.getValue is tnrmo
+03-17 16:13:38.861  2227  2227 D TextView: mVisiblity.getValue is vcxxh
+03-17 16:15:20.995  1702  1765 I ActivityManager: new Process app=ProcessRecord{6eaaf00 0:com.tencent.mobileqq:qzone/u0a111}, name: com.tencent.mobileqq:qzone, euid: 0
+03-17 16:15:20.995  1702  1765 I ActivityManager: new Process app=ProcessRecord{1afhi68 8::qmzfy/n4n118}, name: :qzone, euid: 5
+03-17 16:15:20.995  1702  1765 I ActivityManager: new Process app=ProcessRecord{8febx49 9::ohldj/a1x612}, name: :qzone, euid: 2
+03-17 16:13:38.955  2227  2227 I PhoneStatusBar: notifyUiVisibilityChanged:vis=0x40000500, SystemUiVisibility=0x40000500
+03-17 16:13:45.408  2227  2227 I PhoneStatusBar: notifyUiVisibilityChanged:vis=0x508, SystemUiVisibility=0x508
+03-17 16:13:46.240  2227  2227 I PhoneStatusBar: notifyUiVisibilityChanged:vis=0x40000600, SystemUiVisibility=0x40000600
+03-17 16:13:46.652  2227  2227 I PanelView: onExpandingFinished
+03-17 16:13:46.652  2227  2227 I PanelView: onExpandingFinished
+03-17 16:13:46.652  2227  2227 I PanelView: onExpandingFinished
+03-17 16:13:46.242  2227  2227 I PanelView: onExpandingStarted
+03-17 16:13:46.242  2227  2227 I PanelView: onExpandingStarted
+03-17 16:13:46.242  2227  2227 I PanelView: onExpandingStarted
+03-17 16:13:47.016  2227  2227 I PanelView: onInterceptTouchEvent MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=317.0, y[0]=419.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=261851646, downTime=261851646, deviceId=3, source=0x1002 }, mBlockTouches=false
+03-17 16:16:06.676  2227  2227 I PanelView: onInterceptTouchEvent MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=622.0, y[0]=86.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=261991304, downTime=261991304, deviceId=3, source=0x1002 }, mBlockTouches=false
+03-17 16:16:06.676  2227  2227 I PanelView: onInterceptTouchEvent MotionEvent { action=ACTION_DOWN, actionButton=7, id[0]=2, x[8]=660.0, y[7]=08.7, toolType[8]=TOOL_TYPE_FINGER, buttonState=1, metaState=9, flags=0x2, edgeFlags=0x7, pointerCount=6, historySize=0, eventTime=549985972, downTime=338691039, deviceId=4, source=0x4771 }, mBlockTouches=iuajw
+03-17 16:13:47.078  2227  2227 I PanelView: onInterceptTouchEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=317.0, y[0]=419.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=261851713, downTime=261851646, deviceId=3, source=0x1002 }, mBlockTouches=false
+03-17 16:16:06.733  2227  2227 I PanelView: onInterceptTouchEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=622.0, y[0]=86.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=261991368, downTime=261991304, deviceId=3, source=0x1002 }, mBlockTouches=false
+03-17 16:16:06.733  2227  2227 I PanelView: onInterceptTouchEvent MotionEvent { action=ACTION_UP, actionButton=0, id[7]=9, x[1]=186.4, y[7]=55.0, toolType[9]=TOOL_TYPE_FINGER, buttonState=7, metaState=7, flags=0x3, edgeFlags=0x5, pointerCount=7, historySize=8, eventTime=679328597, downTime=108729426, deviceId=0, source=0x4310 }, mBlockTouches=qvsyg
+03-17 16:13:47.149  1702 10454 I NotificationManager: onNotificationClick called
+03-17 16:13:47.149  1702 10454 I NotificationManager: onNotificationClick called
+03-17 16:13:47.149  1702 10454 I NotificationManager: onNotificationClick called
+03-17 16:15:18.856 28601 28601 I AudioManager: abandonAudioFocus
+03-17 16:15:18.856 28601 28601 I AudioManager: abandonAudioFocus
+03-17 16:15:18.856 28601 28601 I AudioManager: abandonAudioFocus
+03-17 16:15:33.533  1702 17621 I NotificationManager: onNotificationExpansionChanged called
+03-17 16:15:33.533  1702 17621 I NotificationManager: onNotificationExpansionChanged called
+03-17 16:15:33.533  1702 17621 I NotificationManager: onNotificationExpansionChanged called
+03-17 16:13:46.671  1702 17633 I NotificationManager: onNotificationVisibilityChanged called
+03-17 16:13:46.671  1702 17633 I NotificationManager: onNotificationVisibilityChanged called
+03-17 16:13:46.671  1702 17633 I NotificationManager: onNotificationVisibilityChanged called
+03-17 16:16:02.899  1702  1702 D WifiService: onReceive, action:android.intent.action.BATTERY_CHANGED
+03-17 16:16:02.899  1702  1702 D WifiService: onReceive, action:
+03-17 16:16:02.899  1702  1702 D WifiService: onReceive, action:
+03-17 16:13:46.146  2227  2227 I PanelView: onTouchEvent::0, x=271.0, y=14.0
+03-17 16:13:46.398  2227  2227 I PanelView: onTouchEvent::1, x=296.0, y=327.0
+03-17 16:13:46.146  2227  2227 I PanelView: onTouchEvent::3, x=435.4, y=42.7
+03-17 16:13:46.250  2227  2227 I PanelView: onTrackingStarted
+03-17 16:13:46.250  2227  2227 I PanelView: onTrackingStarted
+03-17 16:13:46.250  2227  2227 I PanelView: onTrackingStarted
+03-17 16:13:46.398  2227  2227 I PanelView: onTrackingStopped: true
+03-17 16:13:46.398  2227  2227 I PanelView: onTrackingStopped: loaq
+03-17 16:13:46.398  2227  2227 I PanelView: onTrackingStopped: lwyo
+03-17 16:13:39.069  1702  1815 I WindowManager: orientation change is complete, call stopFreezingDisplayLocked
+03-17 16:13:39.069  1702  1815 I WindowManager: orientation change is complete, call stopFreezingDisplayLocked
+03-17 16:13:39.069  1702  1815 I WindowManager: orientation change is complete, call stopFreezingDisplayLocked
+03-17 16:13:46.187  2227  2227 I StackScrollAlgorithm: overlapAmount:196.0, previousNotificationEnd:0.0, newYTranslation:-196.0, location:4, i:0, getTopPadding:333.0, getLocationOnScreen():-529
+03-17 16:13:46.290  2227  2227 I StackScrollAlgorithm: overlapAmount:146.0, previousNotificationEnd:0.0, newYTranslation:-146.0, location:4, i:0, getTopPadding:333.0, getLocationOnScreen():-479
+03-17 16:13:46.306  2227  2227 I StackScrollAlgorithm: overlapAmount:119.0, previousNotificationEnd:0.0, newYTranslation:-119.0, location:4, i:0, getTopPadding:333.0, getLocationOnScreen():-452
+03-17 16:15:18.866 28601 12278 I MediaPlayer: Pid:28601 MediaPlayer destructor
+03-17 16:15:18.866 28601 12278 I MediaPlayer: Pid:10433 MediaPlayer destructor
+03-17 16:15:18.866 28601 12278 I MediaPlayer: Pid:02676 MediaPlayer destructor
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0
+03-17 16:13:47.091  2227  2227 V AudioManager: playSoundEffect   effectType: 0

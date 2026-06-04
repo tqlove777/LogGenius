@@ -1,0 +1,9 @@
+{
+  "seed": "Expiring session aaalpha, timeout of bbalpha exceeded",
+  "variants": [
+    "Expiring session beta123, timeout of gamma456 exceeded",
+    "Expiring session session_xyz, timeout of timeout_987 exceeded",
+    "Expiring session SID-001, timeout of TTL-500 exceeded",
+    "Expiring session user_42, timeout of idle_limit_600 exceeded"
+  ]
+}

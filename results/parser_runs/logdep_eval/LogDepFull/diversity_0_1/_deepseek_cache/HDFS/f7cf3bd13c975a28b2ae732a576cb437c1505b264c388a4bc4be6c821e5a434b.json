@@ -1,0 +1,9 @@
+{
+  "seed": "aaalpha:bbalpha:Got exception while serving ccalpha to ddalpha:",
+  "variants": [
+    "aaalpha:bbalpha:Got exception while serving ccbeta to ddbeta",
+    "aaalpha:bbalpha:Got exception while serving ccgamma to ddgamma",
+    "aaalpha:bbalpha:Got exception while serving ccdelta to dddelta",
+    "aaalpha:bbalpha:Got exception while serving ccepsilon to ddepisilon"
+  ]
+}

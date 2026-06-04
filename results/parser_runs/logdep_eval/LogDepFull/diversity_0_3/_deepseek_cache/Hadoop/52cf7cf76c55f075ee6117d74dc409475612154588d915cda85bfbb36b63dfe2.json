@@ -1,0 +1,9 @@
+{
+  "seed": "Error Recovery for block BP-aaalpha:bbalpha in pipeline ccalpha:ddalpha, eealpha:ffalpha: bad datanode ggalpha:hhalpha",
+  "variants": [
+    "Error Recovery for block BP-123456:789012 in pipeline host1:3000, node2:4000: bad datanode node3:5000",
+    "Error Recovery for block BP-xyz:abc123 in pipeline serverA:8080, serverB:9090: bad datanode serverC:7000",
+    "Error Recovery for block BP-987654:321098 in pipeline nodeX:5001, nodeY:6001: bad datanode nodeZ:8001",
+    "Error Recovery for block BP-def456:ghi789 in pipeline host2:443, host3:8443: bad datanode host4:3306"
+  ]
+}

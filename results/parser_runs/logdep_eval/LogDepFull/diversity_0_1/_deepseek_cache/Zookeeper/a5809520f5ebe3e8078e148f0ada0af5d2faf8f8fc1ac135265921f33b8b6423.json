@@ -1,0 +1,9 @@
+{
+  "seed": "Cannot open channel to aaalpha at election address bbalpha:ccalpha",
+  "variants": [
+    "Cannot open channel to beta01 at election address gamma02:delta03",
+    "Cannot open channel to gammasrv at election address deltasrv:epsilon01",
+    "Cannot open channel to alphahost at election address bravohost:charlie02",
+    "Cannot open channel to node5 at election address node6:port8080"
+  ]
+}
